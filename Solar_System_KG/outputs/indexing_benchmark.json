@@ -1,0 +1,227 @@
+{
+  "indexes_created": [
+    {
+      "name": "idx_agency_name",
+      "labelsOrTypes": [
+        "SpaceAgency"
+      ],
+      "properties": [
+        "name"
+      ],
+      "state": "ONLINE"
+    },
+    {
+      "name": "idx_astronomer_name",
+      "labelsOrTypes": [
+        "Astronomer"
+      ],
+      "properties": [
+        "name"
+      ],
+      "state": "ONLINE"
+    },
+    {
+      "name": "idx_dwarf_name",
+      "labelsOrTypes": [
+        "DwarfPlanet"
+      ],
+      "properties": [
+        "name"
+      ],
+      "state": "ONLINE"
+    },
+    {
+      "name": "idx_mission_launch",
+      "labelsOrTypes": [
+        "SpaceMission"
+      ],
+      "properties": [
+        "launch_year"
+      ],
+      "state": "ONLINE"
+    },
+    {
+      "name": "idx_mission_name",
+      "labelsOrTypes": [
+        "SpaceMission"
+      ],
+      "properties": [
+        "name"
+      ],
+      "state": "ONLINE"
+    },
+    {
+      "name": "idx_moon_discovery",
+      "labelsOrTypes": [
+        "Moon"
+      ],
+      "properties": [
+        "discovery_year"
+      ],
+      "state": "ONLINE"
+    },
+    {
+      "name": "idx_moon_name",
+      "labelsOrTypes": [
+        "Moon"
+      ],
+      "properties": [
+        "name"
+      ],
+      "state": "ONLINE"
+    },
+    {
+      "name": "idx_moon_qid",
+      "labelsOrTypes": [
+        "Moon"
+      ],
+      "properties": [
+        "wikidata_id"
+      ],
+      "state": "ONLINE"
+    },
+    {
+      "name": "idx_planet_name",
+      "labelsOrTypes": [
+        "Planet"
+      ],
+      "properties": [
+        "name"
+      ],
+      "state": "ONLINE"
+    },
+    {
+      "name": "idx_planet_order",
+      "labelsOrTypes": [
+        "Planet"
+      ],
+      "properties": [
+        "order_from_sun"
+      ],
+      "state": "ONLINE"
+    },
+    {
+      "name": "idx_planet_qid",
+      "labelsOrTypes": [
+        "Planet"
+      ],
+      "properties": [
+        "wikidata_id"
+      ],
+      "state": "ONLINE"
+    },
+    {
+      "name": "idx_planet_type",
+      "labelsOrTypes": [
+        "Planet"
+      ],
+      "properties": [
+        "planet_type"
+      ],
+      "state": "ONLINE"
+    },
+    {
+      "name": "idx_region_name",
+      "labelsOrTypes": [
+        "Region"
+      ],
+      "properties": [
+        "name"
+      ],
+      "state": "ONLINE"
+    },
+    {
+      "name": "idx_star_name",
+      "labelsOrTypes": [
+        "Star"
+      ],
+      "properties": [
+        "name"
+      ],
+      "state": "ONLINE"
+    }
+  ],
+  "total_db_hits_before": 321,
+  "total_db_hits_after": 168,
+  "overall_db_hits_reduction_pct": 47.7,
+  "comparisons": [
+    {
+      "id": "Q1",
+      "name": "Exact Moon Lookup + Inferred Orbit",
+      "cypher": "MATCH (m:Moon {name: 'Europa'})-[r:ORBITS_SUN_INDIRECTLY]->(s:Star) RETURN m.name AS moon, s.name AS star, r.via_body AS via_body, r.inferred AS inferred",
+      "rows": 1,
+      "before_operator": "NodeByLabelScan",
+      "after_operator": "NodeIndexSeek",
+      "before_db_hits": 32,
+      "after_db_hits": 9,
+      "db_hits_reduction_pct": 71.9,
+      "before_median_ms": 1.959,
+      "after_median_ms": 1.345
+    },
+    {
+      "id": "Q2",
+      "name": "Range Filter on Moon Discovery Year + Wikidata Discoverer",
+      "cypher": "MATCH (m:Moon)-[r:DISCOVERED_BY]->(a:Astronomer) WHERE m.discovery_year >= 1610 AND m.discovery_year <= 1700 RETURN m.name AS moon, m.discovery_year AS year, a.name AS discoverer, r.source AS source ORDER BY m.discovery_year",
+      "rows": 7,
+      "before_operator": "NodeByLabelScan",
+      "after_operator": "NodeIndexSeek + NodeIndexSeekByRange",
+      "before_db_hits": 88,
+      "after_db_hits": 56,
+      "db_hits_reduction_pct": 36.4,
+      "before_median_ms": 3.292,
+      "after_median_ms": 1.349
+    },
+    {
+      "id": "Q3",
+      "name": "Planet Type Equality Filter + Moon Count",
+      "cypher": "MATCH (p:Planet {planet_type: 'Gas Giant'}) OPTIONAL MATCH (m:Moon)-[:ORBITS]->(p) RETURN p.name AS planet, p.known_moons_total AS total_moons, count(m) AS modeled_moons",
+      "rows": 2,
+      "before_operator": "NodeByLabelScan",
+      "after_operator": "NodeIndexSeek",
+      "before_db_hits": 42,
+      "after_db_hits": 28,
+      "db_hits_reduction_pct": 33.3,
+      "before_median_ms": 1.865,
+      "after_median_ms": 1.315
+    },
+    {
+      "id": "Q4",
+      "name": "SpaceMission Lookup + Chained Inferred Region",
+      "cypher": "MATCH (ms:SpaceMission {name: 'Apollo 11'})-[r:EXPLORED_REGION]->(reg:Region) RETURN ms.name AS mission, reg.name AS region, r.inferred AS inferred, r.chained_from_inferred AS chained",
+      "rows": 1,
+      "before_operator": "NodeByLabelScan",
+      "after_operator": "NodeIndexSeek",
+      "before_db_hits": 26,
+      "after_db_hits": 9,
+      "db_hits_reduction_pct": 65.4,
+      "before_median_ms": 2.127,
+      "after_median_ms": 1.053
+    },
+    {
+      "id": "Q5",
+      "name": "5-Hop Path-Finding Between Indexed Endpoints",
+      "cypher": "MATCH p = shortestPath((ms:SpaceMission {name: 'Apollo 11'})-[:ORBITS|EXPLORED*..8]-(m:Moon {name: 'Charon'})) RETURN [n IN nodes(p) | n.name] AS path_nodes, length(p) AS hops",
+      "rows": 1,
+      "before_operator": "NodeByLabelScan",
+      "after_operator": "NodeIndexSeek",
+      "before_db_hits": 80,
+      "after_db_hits": 36,
+      "db_hits_reduction_pct": 55.0,
+      "before_median_ms": 2.04,
+      "after_median_ms": 1.276
+    },
+    {
+      "id": "Q6",
+      "name": "Wikidata Astronomer Lookup -> Discovered Moons",
+      "cypher": "MATCH (m:Moon)-[r:DISCOVERED_BY]->(a:Astronomer {name: 'Galileo Galilei'}) RETURN a.name AS astronomer, collect(m.name) AS moons, r.source AS source",
+      "rows": 1,
+      "before_operator": "NodeByLabelScan",
+      "after_operator": "NodeIndexSeek",
+      "before_db_hits": 53,
+      "after_db_hits": 30,
+      "db_hits_reduction_pct": 43.4,
+      "before_median_ms": 1.41,
+      "after_median_ms": 2.023
+    }
+  ]
+}

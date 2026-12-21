@@ -1,0 +1,750 @@
+{
+  "retrieved_utc": "2026-12-18T18:16:34Z",
+  "sparql_endpoint": "https://query.wikidata.org/sparql",
+  "linked_entities_count": 32,
+  "astronomers_count": 14,
+  "agencies_count": 3,
+  "discovered_by_edges_count": 19,
+  "operated_by_edges_count": 9,
+  "entities": [
+    {
+      "name": "Sun",
+      "label": "Star",
+      "qid": "Q525",
+      "disambiguation": "Verified via P31=G-type main-sequence star (excluded UK newspaper 'The Sun' Q208875 and Sun Microsystems Q14647).",
+      "wikidata_label": "Sun",
+      "wikidata_description": "star at the centre of the Solar System",
+      "properties": {
+        "surface_gravity_ms2": 274.0,
+        "density_kgm3": 162200.0
+      },
+      "discovered_by": [],
+      "operated_by": []
+    },
+    {
+      "name": "Mercury",
+      "label": "Planet",
+      "qid": "Q308",
+      "disambiguation": "Verified via P31=inferior/inner planet (excluded chemical element mercury Q925 and Roman deity Q1150).",
+      "wikidata_label": "Mercury",
+      "wikidata_description": "first planet from the Sun and smallest among all, tellurian and with extreme temperatures",
+      "properties": {
+        "orbital_eccentricity": 0.2056,
+        "surface_gravity_ms2": 3.7278,
+        "density_kgm3": 5427.0
+      },
+      "discovered_by": [],
+      "operated_by": []
+    },
+    {
+      "name": "Venus",
+      "label": "Planet",
+      "qid": "Q313",
+      "disambiguation": "Verified via P31=inner planet (excluded Roman goddess Venus Q47652).",
+      "wikidata_label": "Venus",
+      "wikidata_description": "second planet from the Sun, tellurian and very similar to Earth",
+      "properties": {
+        "orbital_eccentricity": 0.0068,
+        "surface_gravity_ms2": 8.9,
+        "density_kgm3": 5243.0
+      },
+      "discovered_by": [],
+      "operated_by": []
+    },
+    {
+      "name": "Earth",
+      "label": "Planet",
+      "qid": "Q2",
+      "disambiguation": "Verified via P31=terrestrial planet (excluded classical element earth and soil).",
+      "wikidata_label": "Earth",
+      "wikidata_description": "third planet from the Sun in the Solar System",
+      "properties": {
+        "orbital_eccentricity": 0.0167,
+        "surface_gravity_ms2": 9.798,
+        "density_kgm3": 5513.0
+      },
+      "discovered_by": [],
+      "operated_by": []
+    },
+    {
+      "name": "Mars",
+      "label": "Planet",
+      "qid": "Q111",
+      "disambiguation": "Verified via P31=superior/inner planet (excluded Roman god Mars Q112 and Mars Inc. Q220780).",
+      "wikidata_label": "Mars",
+      "wikidata_description": "fourth planet from the Sun, tellurian and orange-red due to iron oxide",
+      "properties": {
+        "orbital_eccentricity": 0.0934,
+        "surface_gravity_ms2": 3.71,
+        "density_kgm3": 3933.5
+      },
+      "discovered_by": [],
+      "operated_by": []
+    },
+    {
+      "name": "Jupiter",
+      "label": "Planet",
+      "qid": "Q319",
+      "disambiguation": "Verified via P31=gas giant (excluded Roman god Jupiter Q4649).",
+      "wikidata_label": "Jupiter",
+      "wikidata_description": "fifth planet in the Solar System and largest among all; gaseous giant mainly composed of hydrogen and helium",
+      "properties": {
+        "orbital_eccentricity": 0.0484,
+        "surface_gravity_ms2": 23.1,
+        "density_kgm3": 1326.0
+      },
+      "discovered_by": [],
+      "operated_by": []
+    },
+    {
+      "name": "Saturn",
+      "label": "Planet",
+      "qid": "Q193",
+      "disambiguation": "Verified via P31=gas giant (excluded Roman god Q134388 and Sega Saturn console).",
+      "wikidata_label": "Saturn",
+      "wikidata_description": "sixth planet in the Solar System, with a ring system mainly composed of ice particles",
+      "properties": {
+        "orbital_eccentricity": 0.0539,
+        "surface_gravity_ms2": 8.96,
+        "density_kgm3": 867.0
+      },
+      "discovered_by": [],
+      "operated_by": []
+    },
+    {
+      "name": "Uranus",
+      "label": "Planet",
+      "qid": "Q324",
+      "disambiguation": "Verified via P31=ice giant (excluded Greek primordial deity Uranus Q79999).",
+      "wikidata_label": "Uranus",
+      "wikidata_description": "seventh planet in the Solar System, mainly composed of hydrogen and helium",
+      "properties": {
+        "orbital_eccentricity": 0.0473,
+        "surface_gravity_ms2": 8.7,
+        "density_kgm3": 1271.0,
+        "discovery_date_wikidata": "1781-03-13"
+      },
+      "discovered_by": [
+        {
+          "qid": "Q14277",
+          "name": "William Herschel"
+        }
+      ],
+      "operated_by": []
+    },
+    {
+      "name": "Neptune",
+      "label": "Planet",
+      "qid": "Q332",
+      "disambiguation": "Verified via P31=ice giant (excluded Roman god Neptune Q3954).",
+      "wikidata_label": "Neptune",
+      "wikidata_description": "eighth and farthest planet from the Sun in the Solar System, mainly composed of ice and rock",
+      "properties": {
+        "orbital_eccentricity": 0.0095,
+        "surface_gravity_ms2": 11.0,
+        "density_kgm3": 1638.0,
+        "discovery_date_wikidata": "1846-09-23"
+      },
+      "discovered_by": [
+        {
+          "qid": "Q20015",
+          "name": "John Couch Adams"
+        },
+        {
+          "qid": "Q104154",
+          "name": "Urbain Le Verrier"
+        },
+        {
+          "qid": "Q76431",
+          "name": "Johann Gottfried Galle"
+        },
+        {
+          "qid": "Q155013",
+          "name": "Heinrich Louis d'Arrest"
+        }
+      ],
+      "operated_by": []
+    },
+    {
+      "name": "Ceres",
+      "label": "DwarfPlanet",
+      "qid": "Q596",
+      "disambiguation": "Verified via P31=dwarf planet in Asteroid Belt (excluded Roman goddess Ceres Q32102).",
+      "wikidata_label": "Ceres",
+      "wikidata_description": "dwarf planet in the asteroid belt",
+      "properties": {
+        "orbital_eccentricity": 0.0796,
+        "density_kgm3": 2162.0,
+        "discovery_date_wikidata": "1801-01-01"
+      },
+      "discovered_by": [
+        {
+          "qid": "Q14280",
+          "name": "Giuseppe Piazzi"
+        }
+      ],
+      "operated_by": []
+    },
+    {
+      "name": "Pluto",
+      "label": "DwarfPlanet",
+      "qid": "Q339",
+      "disambiguation": "Verified via P31=dwarf planet (excluded Disney character Pluto Q19037 and Roman deity Q152262).",
+      "wikidata_label": "Pluto",
+      "wikidata_description": "dwarf planet in the Kuiper belt",
+      "properties": {
+        "orbital_eccentricity": 0.2488,
+        "surface_gravity_ms2": 0.62,
+        "density_kgm3": 1850.0,
+        "discovery_date_wikidata": "1930-02-18"
+      },
+      "discovered_by": [
+        {
+          "qid": "Q190232",
+          "name": "Clyde Tombaugh"
+        }
+      ],
+      "operated_by": []
+    },
+    {
+      "name": "Moon",
+      "label": "Moon",
+      "qid": "Q405",
+      "disambiguation": "Verified via P397=Earth (excluded generic 'natural satellite' class Q2537 and 2009 film 'Moon' Q26751).",
+      "wikidata_label": "Moon",
+      "wikidata_description": "Earth's only natural satellite",
+      "properties": {
+        "orbital_eccentricity": 0.0567,
+        "surface_gravity_ms2": 1.62,
+        "density_kgm3": 3344.0
+      },
+      "discovered_by": [],
+      "operated_by": []
+    },
+    {
+      "name": "Phobos",
+      "label": "Moon",
+      "qid": "Q7547",
+      "disambiguation": "Verified via P397=Mars (excluded Greek deity Phobos Q105019).",
+      "wikidata_label": "Phobos",
+      "wikidata_description": "natural satellite of Mars",
+      "properties": {
+        "orbital_eccentricity": 0.0151,
+        "surface_gravity_ms2": 0.0057,
+        "density_kgm3": 1876.0,
+        "discovery_date_wikidata": "1877-08-18"
+      },
+      "discovered_by": [
+        {
+          "qid": "Q106559",
+          "name": "Asaph Hall"
+        }
+      ],
+      "operated_by": []
+    },
+    {
+      "name": "Deimos",
+      "label": "Moon",
+      "qid": "Q7548",
+      "disambiguation": "Verified via P397=Mars (excluded Greek deity Deimos Q106240).",
+      "wikidata_label": "Deimos",
+      "wikidata_description": "moon of Mars",
+      "properties": {
+        "orbital_eccentricity": 0.0002,
+        "surface_gravity_ms2": 0.003,
+        "density_kgm3": 1470.0,
+        "discovery_date_wikidata": "1877-08-12"
+      },
+      "discovered_by": [
+        {
+          "qid": "Q106559",
+          "name": "Asaph Hall"
+        }
+      ],
+      "operated_by": []
+    },
+    {
+      "name": "Io",
+      "label": "Moon",
+      "qid": "Q3123",
+      "disambiguation": "Verified via P397=Jupiter (excluded Greek mythological nymph Io Q179014).",
+      "wikidata_label": "Io",
+      "wikidata_description": "innermost of the 4 Galilean moons of Jupiter",
+      "properties": {
+        "orbital_eccentricity": 0.0041,
+        "surface_gravity_ms2": 1.796,
+        "density_kgm3": 3528.0,
+        "discovery_date_wikidata": "1610-01-07"
+      },
+      "discovered_by": [
+        {
+          "qid": "Q307",
+          "name": "Galileo Galilei"
+        }
+      ],
+      "operated_by": []
+    },
+    {
+      "name": "Europa",
+      "label": "Moon",
+      "qid": "Q3143",
+      "disambiguation": "Verified via P397=Jupiter (excluded continent Europe Q46 and mythological Europa Q165170).",
+      "wikidata_label": "Europa",
+      "wikidata_description": "Galilean moon of Jupiter",
+      "properties": {
+        "orbital_eccentricity": 0.009,
+        "surface_gravity_ms2": 1.314,
+        "density_kgm3": 3013.0,
+        "discovery_date_wikidata": "1610-01-07"
+      },
+      "discovered_by": [
+        {
+          "qid": "Q76684",
+          "name": "Simon Marius"
+        },
+        {
+          "qid": "Q307",
+          "name": "Galileo Galilei"
+        }
+      ],
+      "operated_by": []
+    },
+    {
+      "name": "Ganymede",
+      "label": "Moon",
+      "qid": "Q3169",
+      "disambiguation": "Verified via P397=Jupiter (excluded mythological hero Ganymede Q131581).",
+      "wikidata_label": "Ganymede",
+      "wikidata_description": "Galilean moon of Jupiter",
+      "properties": {
+        "orbital_eccentricity": 0.0013,
+        "surface_gravity_ms2": 1.428,
+        "density_kgm3": 1936.0,
+        "discovery_date_wikidata": "1610-01-07"
+      },
+      "discovered_by": [
+        {
+          "qid": "Q307",
+          "name": "Galileo Galilei"
+        }
+      ],
+      "operated_by": []
+    },
+    {
+      "name": "Callisto",
+      "label": "Moon",
+      "qid": "Q3134",
+      "disambiguation": "Verified via P397=Jupiter (excluded mythological nymph Callisto Q193005).",
+      "wikidata_label": "Callisto",
+      "wikidata_description": "second largest Galilean moon of Jupiter and third largest in the solar system",
+      "properties": {
+        "orbital_eccentricity": 0.0074,
+        "surface_gravity_ms2": 1.235,
+        "density_kgm3": 1834.4,
+        "discovery_date_wikidata": "1610-01-07"
+      },
+      "discovered_by": [
+        {
+          "qid": "Q307",
+          "name": "Galileo Galilei"
+        }
+      ],
+      "operated_by": []
+    },
+    {
+      "name": "Titan",
+      "label": "Moon",
+      "qid": "Q2565",
+      "disambiguation": "Verified via P397=Saturn (excluded Greek Titans Q45713 and Titan rocket family).",
+      "wikidata_label": "Titan",
+      "wikidata_description": "largest moon of Saturn",
+      "properties": {
+        "orbital_eccentricity": 0.0288,
+        "surface_gravity_ms2": 1.354,
+        "density_kgm3": 1880.0,
+        "discovery_date_wikidata": "1655-03-25"
+      },
+      "discovered_by": [
+        {
+          "qid": "Q39599",
+          "name": "Christiaan Huygens"
+        }
+      ],
+      "operated_by": []
+    },
+    {
+      "name": "Enceladus",
+      "label": "Moon",
+      "qid": "Q3303",
+      "disambiguation": "Verified via P397=Saturn (excluded mythological giant Enceladus Q190150).",
+      "wikidata_label": "Enceladus",
+      "wikidata_description": "natural satellite orbiting Saturn",
+      "properties": {
+        "orbital_eccentricity": 0.0047,
+        "discovery_date_wikidata": "1789-08-28"
+      },
+      "discovered_by": [
+        {
+          "qid": "Q14277",
+          "name": "William Herschel"
+        }
+      ],
+      "operated_by": []
+    },
+    {
+      "name": "Rhea",
+      "label": "Moon",
+      "qid": "Q15050",
+      "disambiguation": "Verified via P397=Saturn (excluded Greek Titaness Rhea Q108280 and flightless bird genus Q19184).",
+      "wikidata_label": "Rhea",
+      "wikidata_description": "moon of Saturn",
+      "properties": {
+        "orbital_eccentricity": 0.001,
+        "surface_gravity_ms2": 0.26,
+        "density_kgm3": 1237.0,
+        "discovery_date_wikidata": "1672-12-23"
+      },
+      "discovered_by": [
+        {
+          "qid": "Q14279",
+          "name": "Giovanni Domenico Cassini"
+        }
+      ],
+      "operated_by": []
+    },
+    {
+      "name": "Triton",
+      "label": "Moon",
+      "qid": "Q3359",
+      "disambiguation": "Verified via P397=Neptune (excluded Greek sea god Triton Q161259).",
+      "wikidata_label": "Triton",
+      "wikidata_description": "largest moon of Neptune",
+      "properties": {
+        "orbital_eccentricity": 0.0,
+        "surface_gravity_ms2": 0.779,
+        "density_kgm3": 2061.0,
+        "discovery_date_wikidata": "1846-10-10"
+      },
+      "discovered_by": [
+        {
+          "qid": "Q110869",
+          "name": "William Lassell"
+        }
+      ],
+      "operated_by": []
+    },
+    {
+      "name": "Charon",
+      "label": "Moon",
+      "qid": "Q6604",
+      "disambiguation": "Verified via P397=Pluto (excluded mythological ferryman Charon Q6612).",
+      "wikidata_label": "Charon",
+      "wikidata_description": "largest natural satellite of Pluto",
+      "properties": {
+        "orbital_eccentricity": 0.0001,
+        "surface_gravity_ms2": 0.288,
+        "density_kgm3": 1700.0,
+        "discovery_date_wikidata": "1978-06-22"
+      },
+      "discovered_by": [
+        {
+          "qid": "Q315845",
+          "name": "James W. Christy"
+        }
+      ],
+      "operated_by": []
+    },
+    {
+      "name": "Apollo 11",
+      "label": "SpaceMission",
+      "qid": "Q43653",
+      "disambiguation": "Verified via P31=human spaceflight / lunar landing (excluded 2019 documentary film Q59551535).",
+      "wikidata_label": "Apollo 11",
+      "wikidata_description": "first Moon landing and fifth crewed flight of the United States Apollo program",
+      "properties": {
+        "launch_date_wikidata": "1969-07-16",
+        "launch_mass_kg": 49734.6,
+        "launch_site_wikidata": "Kennedy Space Center Launch Complex 39A"
+      },
+      "discovered_by": [],
+      "operated_by": [
+        {
+          "qid": "Q23548",
+          "name": "NASA"
+        }
+      ]
+    },
+    {
+      "name": "Mariner 10",
+      "label": "SpaceMission",
+      "qid": "Q59131",
+      "disambiguation": "Verified via Wikipedia wikibase_item & P31=space probe (excluded flight spare Q123496887).",
+      "wikidata_label": "Mariner 10",
+      "wikidata_description": "American space probe",
+      "properties": {
+        "launch_date_wikidata": "1973-11-03",
+        "cospar_id": "1973-085A",
+        "launch_mass_kg": 502.9,
+        "launch_site_wikidata": "Cape Canaveral Launch Complex 36"
+      },
+      "discovered_by": [],
+      "operated_by": [
+        {
+          "qid": "Q189325",
+          "name": "JPL"
+        }
+      ]
+    },
+    {
+      "name": "Voyager 1",
+      "label": "SpaceMission",
+      "qid": "Q48469",
+      "disambiguation": "Verified via P31=space probe & P247 COSPAR ID 1977-084A.",
+      "wikidata_label": "Voyager 1",
+      "wikidata_description": "space probe launched by NASA to study the outer Solar System, furthest spacecraft from Earth",
+      "properties": {
+        "launch_date_wikidata": "1977-09-05",
+        "cospar_id": "1977-084A",
+        "launch_mass_kg": 815.0,
+        "launch_site_wikidata": "Cape Canaveral Space Launch Complex 41"
+      },
+      "discovered_by": [],
+      "operated_by": [
+        {
+          "qid": "Q23548",
+          "name": "NASA"
+        }
+      ]
+    },
+    {
+      "name": "Voyager 2",
+      "label": "SpaceMission",
+      "qid": "Q48475",
+      "disambiguation": "Verified via Wikipedia wikibase_item, P31=space probe & P247 COSPAR ID 1977-076A.",
+      "wikidata_label": "Voyager 2",
+      "wikidata_description": "space probe launched by NASA to study the outer Solar System, second furthest spacecraft from Earth after Voyager 1",
+      "properties": {
+        "launch_date_wikidata": "1977-08-20",
+        "cospar_id": "1977-076A",
+        "launch_mass_kg": 815.0,
+        "launch_site_wikidata": "Cape Canaveral Space Launch Complex 41"
+      },
+      "discovered_by": [],
+      "operated_by": [
+        {
+          "qid": "Q23548",
+          "name": "NASA"
+        }
+      ]
+    },
+    {
+      "name": "Galileo",
+      "label": "SpaceMission",
+      "qid": "Q105425030",
+      "disambiguation": "Verified via Wikipedia wikibase_item (NASA space probe to Jupiter; excluded astronomer Galileo Galilei Q307, Galileo project Q182008, and EU GNSS Q193701).",
+      "wikidata_label": "Galileo",
+      "wikidata_description": "NASA robotic space probe that studied the Jupiter system, as well as asteroids Gaspra and Ida",
+      "properties": {
+        "launch_date_wikidata": "1989-10-18",
+        "cospar_id": "1989-084B",
+        "launch_mass_kg": 2223.0,
+        "launch_site_wikidata": "Kennedy Space Center Launch Complex 39B"
+      },
+      "discovered_by": [],
+      "operated_by": [
+        {
+          "qid": "Q189325",
+          "name": "JPL"
+        }
+      ]
+    },
+    {
+      "name": "Cassini-Huygens",
+      "label": "SpaceMission",
+      "qid": "Q165585",
+      "disambiguation": "Verified via Wikipedia wikibase_item (Saturn mission; distinguished from Huygens lander Q182994).",
+      "wikidata_label": "Cassini−Huygens",
+      "wikidata_description": "NASA space mission sent to the Saturn system",
+      "properties": {
+        "launch_date_wikidata": "1997-10-15",
+        "launch_mass_kg": 5712.0,
+        "launch_site_wikidata": "Cape Canaveral Space Launch Complex 40"
+      },
+      "discovered_by": [],
+      "operated_by": []
+    },
+    {
+      "name": "MESSENGER",
+      "label": "SpaceMission",
+      "qid": "Q182539",
+      "disambiguation": "Verified via Wikipedia wikibase_item (NASA Mercury orbiter; excluded Lois Lowry novel Q3794663 and Facebook Messenger Q151935).",
+      "wikidata_label": "MESSENGER",
+      "wikidata_description": "seventh mission of the Discovery program; orbital reconnaissance of the planet Mercury (2004–2015)",
+      "properties": {
+        "launch_date_wikidata": "2004-08-03",
+        "cospar_id": "2004-030A",
+        "launch_mass_kg": 1107.9,
+        "launch_site_wikidata": "Cape Canaveral Space Launch Complex 17B"
+      },
+      "discovered_by": [],
+      "operated_by": [
+        {
+          "qid": "Q249373",
+          "name": "Applied Physics Laboratory"
+        },
+        {
+          "qid": "Q23548",
+          "name": "NASA"
+        }
+      ]
+    },
+    {
+      "name": "New Horizons",
+      "label": "SpaceMission",
+      "qid": "Q48461",
+      "disambiguation": "Verified via P31=space probe to Pluto (excluded musical albums and video games).",
+      "wikidata_label": "New Horizons",
+      "wikidata_description": "NASA probe that visited Pluto and Kuiper belt object 486958 Arrokoth",
+      "properties": {
+        "launch_date_wikidata": "2006-01-19",
+        "cospar_id": "2006-001A",
+        "launch_mass_kg": 478.0,
+        "launch_site_wikidata": "Cape Canaveral Space Launch Complex 41"
+      },
+      "discovered_by": [],
+      "operated_by": [
+        {
+          "qid": "Q23548",
+          "name": "NASA"
+        }
+      ]
+    },
+    {
+      "name": "Juno",
+      "label": "SpaceMission",
+      "qid": "Q48546",
+      "disambiguation": "Verified via P31=space probe to Jupiter (excluded Roman goddess Q125046, 2007 film Q215826, and asteroid 3 Juno Q107556).",
+      "wikidata_label": "Juno",
+      "wikidata_description": "NASA spacecraft orbiting the planet Jupiter",
+      "properties": {
+        "launch_date_wikidata": "2011-08-05",
+        "cospar_id": "2011-040A",
+        "launch_mass_kg": 3625.0,
+        "launch_site_wikidata": "Cape Canaveral Space Launch Complex 41"
+      },
+      "discovered_by": [],
+      "operated_by": [
+        {
+          "qid": "Q189325",
+          "name": "JPL"
+        }
+      ]
+    }
+  ],
+  "astronomers": [
+    {
+      "qid": "Q106559",
+      "name": "Asaph Hall",
+      "birth_year": 1829,
+      "nationality": "United States"
+    },
+    {
+      "qid": "Q39599",
+      "name": "Christiaan Huygens",
+      "birth_year": 1629,
+      "nationality": "Dutch Republic"
+    },
+    {
+      "qid": "Q190232",
+      "name": "Clyde Tombaugh",
+      "birth_year": 1906,
+      "nationality": "United States"
+    },
+    {
+      "qid": "Q307",
+      "name": "Galileo Galilei",
+      "birth_year": 1564,
+      "nationality": "Grand Duchy of Tuscany"
+    },
+    {
+      "qid": "Q14279",
+      "name": "Giovanni Domenico Cassini",
+      "birth_year": 1625,
+      "nationality": null
+    },
+    {
+      "qid": "Q14280",
+      "name": "Giuseppe Piazzi",
+      "birth_year": 1746,
+      "nationality": null
+    },
+    {
+      "qid": "Q155013",
+      "name": "Heinrich Louis d'Arrest",
+      "birth_year": 1822,
+      "nationality": "Kingdom of Prussia"
+    },
+    {
+      "qid": "Q315845",
+      "name": "James W. Christy",
+      "birth_year": 1938,
+      "nationality": "United States"
+    },
+    {
+      "qid": "Q76431",
+      "name": "Johann Gottfried Galle",
+      "birth_year": 1812,
+      "nationality": "Kingdom of Prussia"
+    },
+    {
+      "qid": "Q20015",
+      "name": "John Couch Adams",
+      "birth_year": 1819,
+      "nationality": "United Kingdom of Great Britain and Ireland"
+    },
+    {
+      "qid": "Q76684",
+      "name": "Simon Marius",
+      "birth_year": 1573,
+      "nationality": "Principality of Ansbach"
+    },
+    {
+      "qid": "Q104154",
+      "name": "Urbain Le Verrier",
+      "birth_year": 1811,
+      "nationality": "France"
+    },
+    {
+      "qid": "Q14277",
+      "name": "William Herschel",
+      "birth_year": 1738,
+      "nationality": "United Kingdom of Great Britain and Ireland"
+    },
+    {
+      "qid": "Q110869",
+      "name": "William Lassell",
+      "birth_year": 1799,
+      "nationality": "United Kingdom"
+    }
+  ],
+  "agencies": [
+    {
+      "qid": "Q249373",
+      "name": "Applied Physics Laboratory",
+      "full_name": "Applied Physics Laboratory",
+      "country": "United States"
+    },
+    {
+      "qid": "Q189325",
+      "name": "JPL",
+      "full_name": "Jet Propulsion Laboratory",
+      "country": "United States"
+    },
+    {
+      "qid": "Q23548",
+      "name": "NASA",
+      "full_name": "National Aeronautics and Space Administration",
+      "country": "United States"
+    }
+  ]
+}

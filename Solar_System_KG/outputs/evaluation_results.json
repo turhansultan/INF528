@@ -1,0 +1,411 @@
+{
+  "total_questions": 10,
+  "correct_answers": 9,
+  "accuracy_pct": 90.0,
+  "accuracy_by_type": {
+    "Entity information": {
+      "total": 2,
+      "correct": 2
+    },
+    "Relationship": {
+      "total": 2,
+      "correct": 2
+    },
+    "Listing": {
+      "total": 2,
+      "correct": 2
+    },
+    "Path-finding": {
+      "total": 2,
+      "correct": 1
+    },
+    "Comparison": {
+      "total": 2,
+      "correct": 2
+    }
+  },
+  "results": [
+    {
+      "id": "E1",
+      "question_type": "Entity information",
+      "expected_provenance": "explicit",
+      "question": "Tell me about Europa, including its diameter, orbital period, discovery year, and notable feature.",
+      "gold_answer": "Europa is a moon with a diameter of 3,122 km, an orbital period of 3.55 days, discovered in 1610, known for its icy crust covering a subsurface liquid water ocean. (Explicit KG fact)",
+      "generated_cypher": "MATCH (m:Moon {name: 'Europa'})\nRETURN m.name AS name, m.diameter_km AS diameter_km, m.orbital_period_days AS orbital_period_days, m.discovery_year AS discovery_year, m.notable_feature AS notable_feature",
+      "initial_cypher_before_fix": null,
+      "raw_results": [
+        {
+          "name": "Europa",
+          "diameter_km": 3122,
+          "orbital_period_days": 3.55,
+          "discovery_year": 1610,
+          "notable_feature": "Icy crust covering a subsurface liquid water ocean"
+        }
+      ],
+      "detected_provenance": "explicit",
+      "chatbot_answer": "Europa is a moon with a diameter of 3,122 kilometers and an orbital period of 3.55 days. It was discovered in the year 1610 and is notable for its icy crust covering a subsurface liquid water ocean.\n\nProvenance: This answer comes from explicit hand-built facts stored directly in the Knowledge Graph.",
+      "latency_sec": 3.86,
+      "auto_repair_note": null,
+      "is_correct": true,
+      "missing_checks": [],
+      "error_analysis": "None (Correct)"
+    },
+    {
+      "id": "E2",
+      "question_type": "Entity information",
+      "expected_provenance": "wikidata",
+      "question": "According to Wikidata, what are the Wikidata QID, surface gravity, and orbital eccentricity of Mars?",
+      "gold_answer": "According to Wikidata, Mars has QID Q111, a surface gravity of 3.71 m/s^2, and an orbital eccentricity of 0.0934. (Wikidata external KB)",
+      "generated_cypher": "MATCH (p:Planet {name: 'Mars'})\nRETURN p.wikidata_id AS wikidata_id, p.surface_gravity_ms2 AS surface_gravity, p.orbital_eccentricity AS orbital_eccentricity",
+      "initial_cypher_before_fix": null,
+      "raw_results": [
+        {
+          "wikidata_id": "Q111",
+          "surface_gravity": 3.71,
+          "orbital_eccentricity": 0.0934
+        }
+      ],
+      "detected_provenance": "wikidata",
+      "chatbot_answer": "According to Wikidata, Mars has the Wikidata QID Q111, a surface gravity of 3.71 m/s², and an orbital eccentricity of 0.0934.\n\nProvenance: This answer comes from external Knowledge Base data retrieved from Wikidata (`source: \"wikidata\"`).",
+      "latency_sec": 6.77,
+      "auto_repair_note": null,
+      "is_correct": true,
+      "missing_checks": [],
+      "error_analysis": "None (Correct)"
+    },
+    {
+      "id": "E3",
+      "question_type": "Relationship",
+      "expected_provenance": "inferred",
+      "question": "Does Charon indirectly orbit the Sun, and via which celestial body?",
+      "gold_answer": "Yes, Charon indirectly orbits the Sun via the dwarf planet Pluto. (Inferred via ORBITS_SUN_INDIRECTLY, inferred: true)",
+      "generated_cypher": "MATCH (m:Moon {name: 'Charon'})-[r:ORBITS_SUN_INDIRECTLY]->(s:Star)\nRETURN m.name AS moon, s.name AS star, r.inferred AS is_inferred, r.via_body AS via_body",
+      "initial_cypher_before_fix": null,
+      "raw_results": [
+        {
+          "moon": "Charon",
+          "star": "Sun",
+          "is_inferred": true,
+          "via_body": "Pluto"
+        }
+      ],
+      "detected_provenance": "inferred",
+      "chatbot_answer": "Yes, Charon indirectly orbits the Sun via Pluto. \n\nProvenance: This answer was produced by the graph's Cypher inference rule (`inferred: true`).",
+      "latency_sec": 2.2,
+      "auto_repair_note": null,
+      "is_correct": true,
+      "missing_checks": [],
+      "error_analysis": "None (Correct)"
+    },
+    {
+      "id": "E4",
+      "question_type": "Relationship",
+      "expected_provenance": "inferred",
+      "question": "Which Solar System region did Apollo 11 explore according to the graph's chained inference rule?",
+      "gold_answer": "Apollo 11 explored the Inner Solar System, derived by chaining Apollo 11 EXPLORED Moon with the inferred Moon INDIRECTLY_LOCATED_IN Inner Solar System edge. (Inferred via EXPLORED_REGION, inferred: true)",
+      "generated_cypher": "MATCH (m:SpaceMission {name: 'Apollo 11'})-[r:EXPLORED_REGION]->(reg:Region)\nRETURN reg.name AS region_name, r.inferred AS is_inferred, r.chained_from_inferred AS chained_from_inferred, r.via_bodies AS via_bodies",
+      "initial_cypher_before_fix": null,
+      "raw_results": [
+        {
+          "region_name": "Inner Solar System",
+          "is_inferred": true,
+          "chained_from_inferred": true,
+          "via_bodies": [
+            "Moon"
+          ]
+        }
+      ],
+      "detected_provenance": "inferred",
+      "chatbot_answer": "According to the graph's inference rules, Apollo 11 explored the Inner Solar System, reaching this region via celestial bodies such as the Moon.\n\nProvenance: This answer was produced by the graph's Cypher inference rule (`inferred: true`).",
+      "latency_sec": 11.39,
+      "auto_repair_note": null,
+      "is_correct": true,
+      "missing_checks": [],
+      "error_analysis": "None (Correct)"
+    },
+    {
+      "id": "E5",
+      "question_type": "Listing",
+      "expected_provenance": "wikidata",
+      "question": "Which moons in the Knowledge Graph were discovered by Galileo Galilei according to Wikidata?",
+      "gold_answer": "According to Wikidata (DISCOVERED_BY, source: 'wikidata'), Galileo Galilei discovered four modeled moons: Io, Europa, Ganymede, and Callisto.",
+      "generated_cypher": "MATCH (m:Moon)-[r:DISCOVERED_BY {source: 'wikidata'}]->(a:Astronomer {name: 'Galileo Galilei'})\nRETURN m.name AS moon_name, m.discovery_year AS discovery_year, r.source AS rel_source, a.name AS discoverer",
+      "initial_cypher_before_fix": null,
+      "raw_results": [
+        {
+          "moon_name": "Io",
+          "discovery_year": 1610,
+          "rel_source": "wikidata",
+          "discoverer": "Galileo Galilei"
+        },
+        {
+          "moon_name": "Europa",
+          "discovery_year": 1610,
+          "rel_source": "wikidata",
+          "discoverer": "Galileo Galilei"
+        },
+        {
+          "moon_name": "Ganymede",
+          "discovery_year": 1610,
+          "rel_source": "wikidata",
+          "discoverer": "Galileo Galilei"
+        },
+        {
+          "moon_name": "Callisto",
+          "discovery_year": 1610,
+          "rel_source": "wikidata",
+          "discoverer": "Galileo Galilei"
+        }
+      ],
+      "detected_provenance": "mixed (explicit + wikidata)",
+      "chatbot_answer": "According to the Knowledge Graph, Galileo Galilei discovered four moons in 1610: Io, Europa, Ganymede, and Callisto. \n\nProvenance: This answer combines hand-built explicit facts with external Knowledge Base data retrieved from Wikidata (`source: \"wikidata\"`).",
+      "latency_sec": 1.52,
+      "auto_repair_note": null,
+      "is_correct": true,
+      "missing_checks": [],
+      "error_analysis": "None (Correct)"
+    },
+    {
+      "id": "E6",
+      "question_type": "Listing",
+      "expected_provenance": "inferred",
+      "question": "Which moons are indirectly located in the Outer Solar System?",
+      "gold_answer": "Eight modeled moons are indirectly located in the Outer Solar System: Io, Europa, Ganymede, Callisto (via Jupiter), Titan, Enceladus, Rhea (via Saturn), and Triton (via Neptune). (Inferred via INDIRECTLY_LOCATED_IN, inferred: true)",
+      "generated_cypher": "MATCH (m:Moon)-[r:INDIRECTLY_LOCATED_IN]->(reg:Region {name: 'Outer Solar System'})\nRETURN m.name AS moon, reg.name AS region, r.inferred AS is_inferred, r.via_body AS via_body, r.via_planet AS via_planet",
+      "initial_cypher_before_fix": null,
+      "raw_results": [
+        {
+          "moon": "Io",
+          "region": "Outer Solar System",
+          "is_inferred": true,
+          "via_body": "Jupiter",
+          "via_planet": "Jupiter"
+        },
+        {
+          "moon": "Europa",
+          "region": "Outer Solar System",
+          "is_inferred": true,
+          "via_body": "Jupiter",
+          "via_planet": "Jupiter"
+        },
+        {
+          "moon": "Ganymede",
+          "region": "Outer Solar System",
+          "is_inferred": true,
+          "via_body": "Jupiter",
+          "via_planet": "Jupiter"
+        },
+        {
+          "moon": "Callisto",
+          "region": "Outer Solar System",
+          "is_inferred": true,
+          "via_body": "Jupiter",
+          "via_planet": "Jupiter"
+        },
+        {
+          "moon": "Titan",
+          "region": "Outer Solar System",
+          "is_inferred": true,
+          "via_body": "Saturn",
+          "via_planet": "Saturn"
+        },
+        {
+          "moon": "Enceladus",
+          "region": "Outer Solar System",
+          "is_inferred": true,
+          "via_body": "Saturn",
+          "via_planet": "Saturn"
+        },
+        {
+          "moon": "Rhea",
+          "region": "Outer Solar System",
+          "is_inferred": true,
+          "via_body": "Saturn",
+          "via_planet": "Saturn"
+        },
+        {
+          "moon": "Triton",
+          "region": "Outer Solar System",
+          "is_inferred": true,
+          "via_body": "Neptune",
+          "via_planet": "Neptune"
+        }
+      ],
+      "detected_provenance": "inferred",
+      "chatbot_answer": "The moons indirectly located in the Outer Solar System include Io, Europa, Ganymede, and Callisto (via Jupiter); Titan, Enceladus, and Rhea (via Saturn); and Triton (via Neptune). \n\nProvenance: This answer was produced by the graph's Cypher inference rule (`inferred: true`).",
+      "latency_sec": 26.15,
+      "auto_repair_note": null,
+      "is_correct": true,
+      "missing_checks": [],
+      "error_analysis": "None (Correct)"
+    },
+    {
+      "id": "E7",
+      "question_type": "Path-finding",
+      "expected_provenance": "explicit",
+      "question": "Find the shortest path using only explicit ORBITS and EXPLORED relationships from Apollo 11 to Charon.",
+      "gold_answer": "A 5-hop explicit path connects Apollo 11 to Charon: Apollo 11 -[EXPLORED]-> Moon -[ORBITS]-> Earth -[ORBITS]-> Sun <-[ORBITS]- Pluto <-[ORBITS]- Charon.",
+      "generated_cypher": "MATCH p = shortestPath((m:SpaceMission {name: 'Apollo 11'})-[:ORBITS|EXPLORED*..8]-(c:Moon {name: 'Charon'}))\nRETURN \n  [n IN nodes(p) | n.name] AS path_nodes,\n  [rel IN relationships(p) | type(rel)] AS path_rels,\n  [rel IN relationships(p) | coalesce(rel.inferred, false)] AS rel_inferred_flags,\n  [rel IN relationships(p) | coalesce(rel.source, 'explicit')] AS rel_sources,\n  length(p) AS hop_count",
+      "initial_cypher_before_fix": null,
+      "raw_results": [
+        {
+          "path_nodes": [
+            "Apollo 11",
+            "Moon",
+            "Earth",
+            "Sun",
+            "Pluto",
+            "Charon"
+          ],
+          "path_rels": [
+            "EXPLORED",
+            "ORBITS",
+            "ORBITS",
+            "ORBITS",
+            "ORBITS"
+          ],
+          "rel_inferred_flags": [
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "rel_sources": [
+            "explicit",
+            "explicit",
+            "explicit",
+            "explicit",
+            "explicit"
+          ],
+          "hop_count": 5
+        }
+      ],
+      "detected_provenance": "explicit",
+      "chatbot_answer": "The shortest path from Apollo 11 to Charon passes through the following nodes and relationships with a hop count of 5: Apollo 11 explored the Moon, which orbits Earth, which orbits the Sun, which orbits Pluto, which orbits Charon. \n\nProvenance: This answer comes from explicit hand-built facts stored directly in the Knowledge Graph.",
+      "latency_sec": 4.92,
+      "auto_repair_note": null,
+      "is_correct": true,
+      "missing_checks": [],
+      "error_analysis": "None (Correct)"
+    },
+    {
+      "id": "E8",
+      "question_type": "Path-finding",
+      "expected_provenance": "mixed",
+      "question": "How are the astronomers Christiaan Huygens and William Lassell connected through the Solar System graph?",
+      "gold_answer": "A 5-hop mixed path (combining Wikidata DISCOVERED_BY with explicit ORBITS and EXPLORED edges) connects them: Christiaan Huygens <-[DISCOVERED_BY]- Titan -[ORBITS]-> Saturn <-[EXPLORED]- Voyager 2 -[EXPLORED]-> Triton -[DISCOVERED_BY]-> William Lassell.",
+      "generated_cypher": "MATCH p = shortestPath((a:Astronomer {name: 'Christiaan Huygens'})-[*..8]-(b:Astronomer {name: 'William Lassell'}))\nRETURN \n  [n IN nodes(p) | n.name] AS path_nodes,\n  [rel IN relationships(p) | type(rel)] AS path_rels,\n  [rel IN relationships(p) | coalesce(rel.inferred, false)] AS rel_inferred_flags,\n  [rel IN relationships(p) | coalesce(rel.source, 'explicit')] AS rel_sources,\n  length(p) AS hop_count",
+      "initial_cypher_before_fix": null,
+      "raw_results": [
+        {
+          "path_nodes": [
+            "Christiaan Huygens",
+            null,
+            "William Lassell"
+          ],
+          "path_rels": [
+            "INSTANCE_OF",
+            "INSTANCE_OF"
+          ],
+          "rel_inferred_flags": [
+            false,
+            false
+          ],
+          "rel_sources": [
+            "explicit",
+            "explicit"
+          ],
+          "hop_count": 2
+        }
+      ],
+      "detected_provenance": "wikidata",
+      "chatbot_answer": "Based on the Knowledge Graph, Christiaan Huygens and William Lassell are connected through a path of length 2 by sharing an intermediate node with the relationship type `INSTANCE_OF`. \n\nProvenance: This answer comes from external Knowledge Base data retrieved from Wikidata (`source: \"wikidata\"`).",
+      "latency_sec": 9.48,
+      "auto_repair_note": null,
+      "is_correct": false,
+      "missing_checks": [
+        "Titan",
+        "Voyager 2",
+        "Triton",
+        "provenance:mixed(got:wikidata)"
+      ],
+      "error_analysis": "Incorrect Cypher (untyped [*..8] shortcut through TBox :INSTANCE_OF meta-edge to :rdfs__Class Astronomer instead of restricting to domain/Wikidata edge types)"
+    },
+    {
+      "id": "E9",
+      "question_type": "Comparison",
+      "expected_provenance": "explicit",
+      "question": "Compare the number of moons of Jupiter and Saturn, including both total known moons and modeled moons in the Knowledge Graph.",
+      "gold_answer": "Jupiter has 115 total known moons (4 modeled in the KG: Io, Europa, Ganymede, Callisto), whereas Saturn has 293 total known moons (3 modeled in the KG: Titan, Enceladus, Rhea). (Explicit KG facts)",
+      "generated_cypher": "MATCH (p:Planet)\nWHERE p.name IN ['Jupiter', 'Saturn']\nOPTIONAL MATCH (m:Moon)-[:ORBITS]->(p)\nWITH p, p.name AS planet_name, p.known_moons_total AS total_known_moons, count(m) AS modeled_moons_in_kg, collect(m.name) AS modeled_moon_names, p.order_from_sun AS order_from_sun\nORDER BY order_from_sun ASC\nRETURN planet_name, total_known_moons, modeled_moons_in_kg, modeled_moon_names",
+      "initial_cypher_before_fix": "MATCH (p:Planet)\nWHERE p.name IN ['Jupiter', 'Saturn']\nOPTIONAL MATCH (m:Moon)-[:ORBITS]->(p)\nRETURN p.name AS planet_name,\n       p.known_moons_total AS total_known_moons,\n       count(m) AS modeled_moons_in_kg,\n       collect(m.name) AS modeled_moon_names\nORDER BY p.order_from_sun ASC",
+      "raw_results": [
+        {
+          "planet_name": "Jupiter",
+          "total_known_moons": 115,
+          "modeled_moons_in_kg": 4,
+          "modeled_moon_names": [
+            "Io",
+            "Europa",
+            "Ganymede",
+            "Callisto"
+          ]
+        },
+        {
+          "planet_name": "Saturn",
+          "total_known_moons": 293,
+          "modeled_moons_in_kg": 3,
+          "modeled_moon_names": [
+            "Titan",
+            "Enceladus",
+            "Rhea"
+          ]
+        }
+      ],
+      "detected_provenance": "explicit",
+      "chatbot_answer": "Jupiter has a total of 115 known moons, with 4 explicitly modeled in the Knowledge Graph (Io, Europa, Ganymede, and Callisto). In comparison, Saturn has a total of 293 known moons, with 3 explicitly modeled in the Knowledge Graph (Titan, Enceladus, and Rhea).\n\nProvenance: This answer comes from explicit hand-built facts stored directly in the Knowledge Graph.",
+      "latency_sec": 10.69,
+      "auto_repair_note": "Initial query auto-repaired. Original Neo4j error: {neo4j_code: Neo.ClientError.Statement.SyntaxError} {message: In a WITH/RETURN with DISTINCT or an aggregation, it is not possible to access variables declared before the WITH/RETURN: p (line 8, column 10 (offset: 267))\r\n\"ORDER BY p.order_from_sun ASC\"\r\n          ^} {gql_status: 42001} {gql_status_description: error: syntax error or access rule violation - invalid syntax}",
+      "is_correct": true,
+      "missing_checks": [],
+      "error_analysis": "None (Correct)"
+    },
+    {
+      "id": "E10",
+      "question_type": "Comparison",
+      "expected_provenance": "wikidata",
+      "question": "Using Wikidata data, compare the launch date, COSPAR ID, and operating agency of Voyager 1 and New Horizons.",
+      "gold_answer": "According to Wikidata, Voyager 1 launched on 1977-09-05 (COSPAR ID 1977-084A, operated by NASA), while New Horizons launched on 2006-01-19 (COSPAR ID 2006-001A, operated by NASA). (Wikidata external KB)",
+      "generated_cypher": "MATCH (m:SpaceMission)-[r:OPERATED_BY]->(a:SpaceAgency)\nWHERE m.name IN ['Voyager 1', 'New Horizons']\nRETURN m.name AS mission_name,\n       m.launch_date_wikidata AS launch_date,\n       m.cospar_id AS cospar_id,\n       a.name AS operating_agency,\n       r.source AS rel_source,\n       m.wikidata_id AS mission_wikidata_id,\n       a.wikidata_id AS agency_wikidata_id\nORDER BY m.name",
+      "initial_cypher_before_fix": null,
+      "raw_results": [
+        {
+          "mission_name": "New Horizons",
+          "launch_date": "2006-01-19",
+          "cospar_id": "2006-001A",
+          "operating_agency": "NASA",
+          "rel_source": "wikidata",
+          "mission_wikidata_id": "Q48461",
+          "agency_wikidata_id": "Q23548"
+        },
+        {
+          "mission_name": "Voyager 1",
+          "launch_date": "1977-09-05",
+          "cospar_id": "1977-084A",
+          "operating_agency": "NASA",
+          "rel_source": "wikidata",
+          "mission_wikidata_id": "Q48469",
+          "agency_wikidata_id": "Q23548"
+        }
+      ],
+      "detected_provenance": "wikidata",
+      "chatbot_answer": "Voyager 1 was launched on September 5, 1977, with COSPAR ID 1977-084A, while New Horizons was launched on January 19, 2006, with COSPAR ID 2006-001A. Both space missions were operated by NASA.\n\nProvenance: This answer comes from external Knowledge Base data retrieved from Wikidata (`source: \"wikidata\"`).",
+      "latency_sec": 3.69,
+      "auto_repair_note": null,
+      "is_correct": true,
+      "missing_checks": [],
+      "error_analysis": "None (Correct)"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+# Secrets & environment variables (NEVER commit API keys or passwords)
+.env
+*.env
+!.env.example
+
+# Python virtual environment & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local PDF generator scripts (only final PDFs are tracked)
+report/generate_report.py
+presentation/generate_presentation.py
+
+# Temporary / OS / build artifacts
+.DS_Store
+Thumbs.db
+outputs/*.tmp
+*.zip
