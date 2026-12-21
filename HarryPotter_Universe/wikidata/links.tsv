@@ -1,0 +1,82 @@
+id	name	class	qid	wikidata_label	wikidata_description	method
+harry	Harry Potter	Student	Q3244512	Harry Potter	main character of the book, film and video game series of the same name	manual: two in-universe items share the label; Q3244512 is the character, the other is the book series (Q8337)
+ron	Ron Weasley	Student	Q173998	Ron Weasley	fictional character of Harry Potter series	exact label
+hermione	Hermione Granger	Student	Q174009	Hermione Granger	fictional character from the Harry Potter stories	exact label
+neville	Neville Longbottom	Student	Q190366	Neville Longbottom	fictional character in the Harry Potter universe	exact label
+fred	Fred Weasley	Student	Q13359612	Fred Weasley	fictional character of the Harry Potter series	exact label
+george	George Weasley	Student	Q13359613	George Weasley	fictional character of the Harry Potter series	exact label
+ginny	Ginny Weasley	Student	Q187923	Ginny Weasley	fictional character in J. K. Rowling's Harry Potter series	exact label
+percy	Percy Weasley	Student	Q3284911	Percy Weasley	fictional character from Harry Potter	exact label
+draco	Draco Malfoy	Student	Q179641	Draco Malfoy	fictional character of the Harry Potter series	exact label
+vincent	Vincent Crabbe	Student	Q3224418	Vincent Crabbe	fictional character of the Harry Potter series	exact label
+gregory	Gregory Goyle	Student	Q15242205	Gregory Goyle	fictional character of the Harry Potter series	exact label
+cho	Cho Chang	Student	Q840305	Cho Chang	Harry Potter character	exact label
+luna	Luna Lovegood	Student	Q190282	Luna Lovegood	fictional character in the Harry Potter universe	exact label
+cedric	Cedric Diggory	Student	Q841669	Cedric Diggory	wizard in the Harry Potter universe	exact label
+justin	Justin Finch-Fletchley	Student	Q5956830	Justin Finch-Fletchley	fictional character of the Harry Potter series	exact label
+seamus	Seamus Finnigan	Student	Q3221958	Seamus Finnigan	fictional character of the Harry Potter series	exact label
+dean	Dean Thomas	Student	Q3226215	Dean Thomas	wizard in the Harry Potter universe	exact label
+parvati	Parvati Patil	Student	Q3221667	Parvati Patil	fictional character of the Harry Potter series	exact label
+padma	Padma Patil	Student	Q3350144	Padma Patil	fictional character of the Harry Potter series	exact label
+terry	Terry Boot	Student	Q10380489	Terry Boot	character from Harry Potter	exact label
+oliver	Oliver Wood	Student	Q3306068	Oliver Wood	fictional character of the Harry Potter series	exact label
+lee	Lee Jordan	Student	Q4199500	Lee Jordan	fictional character in the Harry Potter universe	exact label
+pansy	Pansy Parkinson	Student	Q3432058	Pansy Parkinson	fictional Slytherin in Harry Potter	exact label
+blaise	Blaise Zabini	Student	Q6024003	Blaise Zabini	fictional character in the Harry Potter series	exact label
+ernie	Ernie Macmillan	Student	Q11285688	Ernie Macmillan	fictional character in the Harry Potter universe	exact label
+hannah	Hannah Abbott	Student	Q5891802	Hannah Abbott	fictional character in the Harry Potter series	exact label
+susan	Susan Bones	Student	Q6136284	Susan Bones		exact label
+dumbledore	Albus Dumbledore	Headmaster	Q712548	Albus Dumbledore	fictional character from Harry Potter	exact label
+snape	Severus Snape	Headmaster	Q176772	Severus Snape	fictional character in the Harry Potter series	exact label
+umbridge	Dolores Umbridge	Headmaster	Q716941	Dolores Umbridge	Harry Potter character	exact label
+mcgonagall	Minerva McGonagall	Staff	Q192179	Minerva McGonagall	fictional character in the Harry Potter universe	exact label
+flitwick	Filius Flitwick	Staff	Q1256952	Filius Flitwick	wizard in the Harry Potter universe	exact label
+sprout	Pomona Sprout	Staff	Q1254860	Pomona Sprout	wizard in the Harry Potter universe	exact label
+hagrid	Rubeus Hagrid	Staff	Q177439	Rubeus Hagrid	fictional character from J. K. Rowling's Harry Potter series	exact label
+slughorn	Horace Slughorn	Staff	Q1637813	Horace Slughorn	wizard in the Harry Potter universe	exact label
+lupin	Remus Lupin	Staff	Q208657	Remus Lupin	fictional character from the Harry Potter universe	exact label
+quirrell	Quirinus Quirrell	Staff	Q1258661	Quirinus Quirrell	wizard in the Harry Potter universe	exact label
+lockhart	Gilderoy Lockhart	Staff	Q1114418	Gilderoy Lockhart	wizard in the Harry Potter universe	exact label
+james	James Potter	Person	Q717594	James Potter	character in the Harry Potter franchise	exact label
+lily	Lily Potter	Person	Q754837	Lily Potter	fictional character of the Harry Potter series	exact label
+sirius	Sirius Black	Person	Q713701	Sirius Black	fictional character in J. K. Rowling's Harry Potter novels	exact label
+peter	Peter Pettigrew	Person	Q1000118	Peter Pettigrew	fictional character of the Harry Potter series	exact label
+arthur	Arthur Weasley	Person	Q7881262	Arthur Weasley	fictional character in the Harry Potter universe	exact label
+molly	Molly Weasley	Person	Q3255012	Molly Weasley	fictional character in the Harry Potter universe	exact label
+bill	Bill Weasley	Person	Q3174865	Bill Weasley	ficitonal character in the Harry Potter universe	exact label
+charlie	Charlie Weasley	Person	Q3430858	Charlie Weasley		exact label
+pollux	Pollux Black	Person	Q13090126	Pollux Black		exact label
+walburga	Walburga Black	Person	Q6594826	Walburga Black	fictional wizard from Harry Potter universe, mother of Sirius Black	exact label
+orion	Orion Black	Person	Q6052969	Orion Black		exact label
+cygnus	Cygnus Black	Person	Q15272723	Cygnus Black III		manual: three Wizarding World items are named Cygnus Black; only Cygnus Black III is the son of Pollux and father of Bellatrix, Andromeda and Narcissa (checked with P22/P40 on Wikidata)
+regulus	Regulus Black	Person	Q1770841	Regulus Black		exact label
+bellatrix	Bellatrix Lestrange	Person	Q1057918	Bellatrix Lestrange	fictional character of the Harry Potter series	exact label
+andromeda	Andromeda Tonks	Person	Q3278614	Andromeda Tonks	character in the Harry Potter series of novels and films	exact label
+narcissa	Narcissa Malfoy	Person	Q1250338	Narcissa Malfoy	fictional character of the Harry Potter series	exact label
+lucius	Lucius Malfoy	Person	Q842178	Lucius Malfoy	fictional character of the Harry Potter series	exact label
+tonks	Nymphadora Tonks	Person	Q715312	Nymphadora Tonks	fictional wizard	exact label
+teddy	Teddy Lupin	Person	Q3740888	Ted Lupin	Harry Potter character	manual: Wikidata label is 'Ted Lupin'; description and P22/P25 (Remus Lupin, Nymphadora Tonks) match our node
+scorpius	Scorpius Malfoy	Person	Q2838011	Scorpius Malfoy	fictional Harry Potter character	exact label
+voldemort	Lord Voldemort	Person	Q176132	Lord Voldemort	main antagonist of J. K. Rowling's Harry Potter series	manual: Q63885714 is a musical-theatre character outside the Wizarding World; alias search 'Tom Riddle' returns Q2182794, Voldemort's Muggle father
+godric	Godric Gryffindor	Founder	Q3349480	Godric Gryffindor	fictitious character, in the Harry Potter universe	exact label
+helga	Helga Hufflepuff	Founder	Q3080574	Helga Hufflepuff	witch in the Harry Potter universe	exact label
+rowena	Rowena Ravenclaw	Founder	Q2674728	Rowena Ravenclaw	fictional witch in the Harry Potter franchise, one of the four founders of Hogwarts, creator of Rowena Ravenclaw's diadem, mother of Helena Ravenclaw	exact label
+salazar	Salazar Slytherin	Founder	Q928596	Salazar Slytherin	wizard in the Harry Potter universe	exact label
+nick	Nearly Headless Nick	Ghost	Q3735046	Nearly Headless Nick	wizard in the Harry Potter universe	exact label
+baron	Bloody Baron	Ghost	Q15241967	Bloody Baron	ghost in Harry Potter	exact label
+friar	Fat Friar	Ghost	Q5864615	The Fat Friar	ghost in Harry Potter	first in-universe hit
+greylady	Grey Lady	Ghost	Q5893672	Helena Ravenclaw	fictional ghost from Harry Potter franchise	manual: Wikidata files the Grey Lady under her living name; all other 'Grey Lady' hits are ships, films or places
+hogwarts	Hogwarts	School	Q174097	Hogwarts	fictional Scottish school of magic from the Harry Potter universe	exact label
+gryffindor	Gryffindor	House	Q842408	Gryffindor	fictional Hogwarts school house in the Harry Potter universe	exact label
+slytherin	Slytherin	House	Q3185264	Slytherin	fictional Howgarts school house in the Harry Potter universe	exact label
+ravenclaw	Ravenclaw	House	Q3187163	Ravenclaw	one of four Hogwarts houses in the Harry Potter universe	exact label
+hufflepuff	Hufflepuff	House	Q3185275	Hufflepuff	fictional Howgarts school house in the Harry Potter universe	exact label
+order	Order of the Phoenix	Organization	Q178453	Order of the Phoenix	fictional secret organisation from Harry Potter	exact label
+deatheaters	Death Eaters	Organization	Q181291	Death Eater	fictional characters in the Harry Potter series of novels and films	first in-universe hit
+da	Dumbledore's Army	Organization	Q190125	Dumbledore's Army	fictional student organisation in the Harry Potter series	exact label
+potions	Potions	Subject	Q1503547	potions	fictional class in Harry Potter	exact label
+transfiguration	Transfiguration	Subject	Q10384139	transfiguration		exact label
+charms	Charms	Subject	Q12012684	charms	fictional class at Hogwarts	exact label
+herbology	Herbology	Subject	Q15730475	herbology	a school subject in the Harry Potter world	exact label
+dada	Defence Against the Dark Arts	Subject	Q10264736	Defense Against the Dark Arts	fictional class in Harry Potter	first in-universe hit
+comc	Care of Magical Creatures	Subject	Q14513915	Care of Magical Creatures	fictional class at Hogwarts	exact label

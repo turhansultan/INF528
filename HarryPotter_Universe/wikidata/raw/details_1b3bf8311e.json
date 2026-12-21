@@ -1,0 +1,890 @@
+{
+ "head": {
+  "vars": [
+   "item",
+   "desc",
+   "genderLabel",
+   "birthplaceLabel",
+   "familyLabel",
+   "founderLabel",
+   "inception",
+   "works"
+  ]
+ },
+ "results": {
+  "bindings": [
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q842408"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "fictional Hogwarts school house in the Harry Potter universe"
+    },
+    "founderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Godric Gryffindor"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "1"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3185264"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "fictional Howgarts school house in the Harry Potter universe"
+    },
+    "founderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Salazar Slytherin"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "1"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3185275"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "fictional Howgarts school house in the Harry Potter universe"
+    },
+    "founderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Helga Hufflepuff"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "1"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3187163"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "one of four Hogwarts houses in the Harry Potter universe"
+    },
+    "founderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rowena Ravenclaw"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "2"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q712548"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "fictional character from Harry Potter"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "6"
+    },
+    "genderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "male"
+    },
+    "birthplaceLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Mould-on-the-Wold"
+    },
+    "familyLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Dumbledore family"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q713701"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "fictional character in J. K. Rowling's Harry Potter novels"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "4"
+    },
+    "genderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "male"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q715312"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "fictional wizard"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "2"
+    },
+    "genderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "female"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q716941"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Harry Potter character"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "2"
+    },
+    "genderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "female"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q717594"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "character in the Harry Potter franchise"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "7"
+    },
+    "genderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "male"
+    },
+    "birthplaceLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "England"
+    },
+    "familyLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Potter family"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q754837"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "fictional character of the Harry Potter series"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "6"
+    },
+    "genderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "female"
+    },
+    "birthplaceLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Midlands"
+    },
+    "familyLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Potter family"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q840305"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Harry Potter character"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "2"
+    },
+    "genderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "female"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q841669"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "wizard in the Harry Potter universe"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "3"
+    },
+    "genderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "male"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q842178"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "fictional character of the Harry Potter series"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "3"
+    },
+    "genderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "male"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3080574"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "witch in the Harry Potter universe"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "1"
+    },
+    "genderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "female"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3174865"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "ficitonal character in the Harry Potter universe"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "1"
+    },
+    "genderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "male"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3221667"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "fictional character of the Harry Potter series"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "5"
+    },
+    "genderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "female"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3221958"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "fictional character of the Harry Potter series"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "2"
+    },
+    "genderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "male"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3224418"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "fictional character of the Harry Potter series"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "4"
+    },
+    "genderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "male"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3226215"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "wizard in the Harry Potter universe"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "1"
+    },
+    "genderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "male"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3244512"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "main character of the book, film and video game series of the same name"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "11"
+    },
+    "genderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "male"
+    },
+    "birthplaceLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Godric's Hollow"
+    },
+    "familyLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Potter family"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3255012"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "fictional character in the Harry Potter universe"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "2"
+    },
+    "genderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "female"
+    },
+    "familyLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Weasley family"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3278614"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "character in the Harry Potter series of novels and films"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "1"
+    },
+    "genderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "female"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3284911"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "fictional character from Harry Potter"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "6"
+    },
+    "genderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "male"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3306068"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "fictional character of the Harry Potter series"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "4"
+    },
+    "genderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "male"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3349480"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "fictitious character, in the Harry Potter universe"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "1"
+    },
+    "genderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "male"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3350144"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "fictional character of the Harry Potter series"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "7"
+    },
+    "genderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "female"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3430858"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "1"
+    },
+    "genderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "male"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3432058"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "fictional Slytherin in Harry Potter"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "2"
+    },
+    "genderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "female"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3735046"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "wizard in the Harry Potter universe"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "1"
+    },
+    "genderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "male"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3740888"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Harry Potter character"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "1"
+    },
+    "genderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "male"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q4199500"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "fictional character in the Harry Potter universe"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "2"
+    },
+    "genderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "male"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q5864615"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "ghost in Harry Potter"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "2"
+    },
+    "genderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "male"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q5891802"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "fictional character in the Harry Potter series"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "1"
+    },
+    "genderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "female"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q5893672"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "fictional ghost from Harry Potter franchise"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "4"
+    },
+    "genderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "female"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q5956830"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "fictional character of the Harry Potter series"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "2"
+    },
+    "genderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "male"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q6024003"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "fictional character in the Harry Potter series"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "1"
+    },
+    "genderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "male"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q6052969"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "1"
+    },
+    "genderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "male"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q6136284"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "1"
+    },
+    "genderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "female"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q6594826"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "fictional wizard from Harry Potter universe, mother of Sirius Black"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "1"
+    },
+    "genderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "female"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q7881262"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "fictional character in the Harry Potter universe"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "2"
+    },
+    "genderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "male"
+    }
+   }
+  ]
+ },
+ "retrieved": "2026-12-18T16:03:15Z",
+ "query": "\nSELECT ?item ?desc ?genderLabel ?birthplaceLabel ?familyLabel ?founderLabel ?inception\n       (COUNT(DISTINCT ?work) AS ?works) WHERE {\n  VALUES ?item { wd:Q3080574 wd:Q3174865 wd:Q3185264 wd:Q3185275 wd:Q3187163 wd:Q3221667 wd:Q3221958 wd:Q3224418 wd:Q3226215 wd:Q3244512 wd:Q3255012 wd:Q3278614 wd:Q3284911 wd:Q3306068 wd:Q3349480 wd:Q3350144 wd:Q3430858 wd:Q3432058 wd:Q3735046 wd:Q3740888 wd:Q4199500 wd:Q5864615 wd:Q5891802 wd:Q5893672 wd:Q5956830 wd:Q6024003 wd:Q6052969 wd:Q6136284 wd:Q6594826 wd:Q712548 wd:Q713701 wd:Q715312 wd:Q716941 wd:Q717594 wd:Q754837 wd:Q7881262 wd:Q840305 wd:Q841669 wd:Q842178 wd:Q842408 }\n  OPTIONAL { ?item schema:description ?desc FILTER(lang(?desc) = \"en\") }\n  OPTIONAL { ?item wdt:P21 ?gender . ?gender rdfs:label ?genderLabel FILTER(lang(?genderLabel) = \"en\") }\n  OPTIONAL { ?item wdt:P19 ?birthplace . ?birthplace rdfs:label ?birthplaceLabel FILTER(lang(?birthplaceLabel) = \"en\") }\n  OPTIONAL { ?item wdt:P53 ?family . ?family rdfs:label ?familyLabel FILTER(lang(?familyLabel) = \"en\") }\n  OPTIONAL { ?item wdt:P112 ?founder . ?founder rdfs:label ?founderLabel FILTER(lang(?founderLabel) = \"en\") }\n  OPTIONAL { ?item wdt:P571 ?inception }\n  OPTIONAL { ?item wdt:P1441 ?work }\n} GROUP BY ?item ?desc ?genderLabel ?birthplaceLabel ?familyLabel ?founderLabel ?inception\n"
+}

@@ -1,0 +1,82 @@
+id	class	name	alias	entry_year	quidditch_position	source	entry_year_source
+harry	Student	Harry Potter		1991	Seeker	P1	P9
+ron	Student	Ron Weasley		1991	Keeper	P1	P9
+hermione	Student	Hermione Granger		1991		P1	P9
+neville	Student	Neville Longbottom		1991		P1	P9
+fred	Student	Fred Weasley		1989	Beater	P2	P9
+george	Student	George Weasley		1989	Beater	P2	P9
+ginny	Student	Ginny Weasley		1992	Seeker	P2	P9
+percy	Student	Percy Weasley		1987		P2	P9
+draco	Student	Draco Malfoy		1991	Seeker	P3	P9
+vincent	Student	Vincent Crabbe		1991		P3	P9
+gregory	Student	Gregory Goyle		1991		P3	P9
+cho	Student	Cho Chang		1990	Seeker	P4	P9
+luna	Student	Luna Lovegood		1992		P4	P9
+cedric	Student	Cedric Diggory		1989	Seeker	P5	P9
+justin	Student	Justin Finch-Fletchley		1991		P5	P9
+seamus	Student	Seamus Finnigan		1991		P9	P9
+dean	Student	Dean Thomas		1991		P9	P9
+parvati	Student	Parvati Patil		1991		P9	P9
+padma	Student	Padma Patil		1991		P9	P9
+terry	Student	Terry Boot		1991		P9	P9
+oliver	Student	Oliver Wood		1987	Keeper	P9	P9
+lee	Student	Lee Jordan		1989		P9	P9
+pansy	Student	Pansy Parkinson		1991		P9	P9
+blaise	Student	Blaise Zabini		1991		P9	P9
+ernie	Student	Ernie Macmillan		1991		P9	P9
+hannah	Student	Hannah Abbott		1991		P9	P9
+susan	Student	Susan Bones		1991		P9	P9
+dumbledore	Headmaster	Albus Dumbledore				P7	
+snape	Headmaster	Severus Snape				P7	
+umbridge	Headmaster	Dolores Umbridge				P8	
+mcgonagall	Staff	Minerva McGonagall				P7	
+flitwick	Staff	Filius Flitwick				P7	
+sprout	Staff	Pomona Sprout				P7	
+hagrid	Staff	Rubeus Hagrid				P7	
+slughorn	Staff	Horace Slughorn				P7	
+lupin	Staff	Remus Lupin				P8	
+quirrell	Staff	Quirinus Quirrell				P8	
+lockhart	Staff	Gilderoy Lockhart				P8	
+james	Person	James Potter				P11	
+lily	Person	Lily Potter	Lily Evans			P11	
+sirius	Person	Sirius Black				P11	
+peter	Person	Peter Pettigrew				P11	
+arthur	Person	Arthur Weasley				P12	
+molly	Person	Molly Weasley				P12	
+bill	Person	Bill Weasley				P12	
+charlie	Person	Charlie Weasley				P12	
+pollux	Person	Pollux Black				P13	
+walburga	Person	Walburga Black				P13	
+orion	Person	Orion Black				P13	
+cygnus	Person	Cygnus Black				P13	
+regulus	Person	Regulus Black				P13	
+bellatrix	Person	Bellatrix Lestrange				P13	
+andromeda	Person	Andromeda Tonks				P13	
+narcissa	Person	Narcissa Malfoy				P13	
+lucius	Person	Lucius Malfoy				P13	
+tonks	Person	Nymphadora Tonks				P13	
+teddy	Person	Teddy Lupin				P13	
+scorpius	Person	Scorpius Malfoy				P13	
+voldemort	Person	Lord Voldemort	Tom Riddle			P6	
+godric	Founder	Godric Gryffindor				P6	
+helga	Founder	Helga Hufflepuff				P6	
+rowena	Founder	Rowena Ravenclaw				P6	
+salazar	Founder	Salazar Slytherin				P6	
+nick	Ghost	Nearly Headless Nick				P6	
+baron	Ghost	Bloody Baron				P6	
+friar	Ghost	Fat Friar				P6	
+greylady	Ghost	Grey Lady	Helena Ravenclaw			P6	
+hogwarts	School	Hogwarts	Hogwarts School of Witchcraft and Wizardry			P6	
+gryffindor	House	Gryffindor				P1	
+slytherin	House	Slytherin				P3	
+ravenclaw	House	Ravenclaw				P4	
+hufflepuff	House	Hufflepuff				P5	
+order	Organization	Order of the Phoenix				P11	
+deatheaters	Organization	Death Eaters				P11	
+da	Organization	Dumbledore's Army				P10	
+potions	Subject	Potions				P7	
+transfiguration	Subject	Transfiguration				P7	
+charms	Subject	Charms				P7	
+herbology	Subject	Herbology				P7	
+dada	Subject	Defence Against the Dark Arts				P8	
+comc	Subject	Care of Magical Creatures				P7	

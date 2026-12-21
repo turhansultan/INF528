@@ -1,0 +1,221 @@
+{
+ "head": {
+  "vars": [
+   "item",
+   "label",
+   "desc",
+   "ord",
+   "franchises",
+   "types"
+  ]
+ },
+ "results": {
+  "bindings": [
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q80817"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Harry Potter and the Order of the Phoenix"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "2003 fantasy novel by J. K. Rowling"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "0"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q30739117"
+    },
+    "types": {
+     "type": "literal",
+     "value": "literary work"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q178453"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Order of the Phoenix"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "fictional secret organisation from Harry Potter"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "1"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q30739117"
+    },
+    "types": {
+     "type": "literal",
+     "value": "organisation in Harry Potter series; fictional resistance movement; group of fictional characters; fictional secret society"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1536485"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Order of the Phoenix"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Greek order of merit"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "2"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "order"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q322240"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Order of the Phoenix"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hohenlohe"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "3"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "order of chivalry"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3885320"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Order of the Phoenix"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "order of knighthood in the Kingdom of Tonga"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "4"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "state decoration"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3356349"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Order of the Phoenix members"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Wikimedia list article"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "5"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "Wikimedia list article"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1174283"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Order of the Phoenix"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Wikimedia disambiguation page"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "6"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "Wikimedia disambiguation page"
+    }
+   }
+  ]
+ },
+ "retrieved": "2026-12-18T15:57:48Z",
+ "query": "\nSELECT ?item ?label ?desc ?ord (GROUP_CONCAT(DISTINCT ?franchise; separator=\" \") AS ?franchises)\n       (GROUP_CONCAT(DISTINCT ?typeLabel; separator=\"; \") AS ?types) WHERE {\n  SERVICE wikibase:mwapi {\n    bd:serviceParam wikibase:endpoint \"www.wikidata.org\"; wikibase:api \"EntitySearch\";\n                    mwapi:search \"Order of the Phoenix\"; mwapi:language \"en\"; mwapi:limit \"12\" .\n    ?item wikibase:apiOutputItem mwapi:item . ?ord wikibase:apiOrdinal true . }\n  OPTIONAL { ?item rdfs:label ?label FILTER(lang(?label) = \"en\") }\n  OPTIONAL { ?item schema:description ?desc FILTER(lang(?desc) = \"en\") }\n  OPTIONAL { ?item wdt:P8345 ?franchise }\n  OPTIONAL { ?item wdt:P31 ?type . ?type rdfs:label ?typeLabel FILTER(lang(?typeLabel) = \"en\") }\n} GROUP BY ?item ?label ?desc ?ord ORDER BY ?ord\n"
+}

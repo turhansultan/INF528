@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harry Potter · INF 528</title>
+<link rel="icon" href="/castle.svg">
+<link rel="stylesheet" href="/style.css">
+<script defer src="/dagre.min.js"></script>
+<script defer src="/i18n.js"></script>
+<script defer src="/graph.js"></script>
+<script defer src="/app.js"></script>
+</head>
+<body>
+<header><nav>
+ <strong><i data-icon="book"></i><span data-i="brand"></span></strong>
+ <small id="status" role="status"></small>
+ <button id="eval" disabled><i data-icon="graph"></i><span data-i="eval"></span></button>
+ <button id="history"><i data-icon="clock"></i><span data-i="history"></span></button>
+ <button id="key"><i data-icon="key"></i><span id="keytext"></span></button>
+ <select data-label="language" id="lang">
+  <option lang="tr" value="tr">Türkçe</option>
+  <option lang="en" value="en">English</option>
+  <option lang="fr" value="fr">Français</option>
+ </select>
+</nav></header>
+<div class="scene"><section>
+ <label>INF 528 &nbsp; ◇ &nbsp; GraphRAG</label>
+ <h1>Harry Potter<br><em data-i="heading"></em></h1>
+ <p data-i="intro"></p>
+</section></div>
+<main>
+ <form id="ask" novalidate>
+  <textarea id="q" required maxlength="1200" data-label="question"></textarea>
+  <div class="bar">
+   <span id="model"></span>
+   <select id="schema" data-label="schema">
+    <option value="1" data-i="prunedSchema"></option>
+    <option value="0" data-i="fullSchema"></option>
+    <option value="2" data-i="compareSchemas"></option>
+   </select>
+   <button class="gold" id="send" disabled><span id="action"></span><i data-icon="arrow"></i></button>
+  </div>
+  <div id="fee"></div>
+ </form>
+ <div role="status" id="notice"></div>
+ <article hidden id="result"></article>
+ <div class="heading"><h2 data-i="examples"></h2><button id="all" hidden></button></div>
+ <div id="filters"></div><div id="examples"></div>
+ <footer data-i="footer"></footer>
+</main>
+<dialog id="modal" aria-labelledby="title"><button id="close" data-label="close">×</button><h2 id="title"></h2><div id="body"></div></dialog>
+</body></html>

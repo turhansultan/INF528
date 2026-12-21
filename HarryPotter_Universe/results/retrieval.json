@@ -1,0 +1,344 @@
+{
+  "method": "Gold Cypher on Neo4j. No GPT call. This is not chatbot accuracy.",
+  "passed": 15,
+  "queries": [
+    {
+      "id": "E1",
+      "values": [
+        {
+          "house": "Ravenclaw",
+          "entry_year": 1992
+        }
+      ],
+      "source": "Explicit",
+      "rules": [],
+      "edges": 1,
+      "path": null,
+      "external_facts": []
+    },
+    {
+      "id": "E2",
+      "values": [
+        {
+          "subject": "Defence Against the Dark Arts"
+        },
+        {
+          "subject": "Potions"
+        }
+      ],
+      "source": "Explicit",
+      "rules": [],
+      "edges": 2,
+      "path": null,
+      "external_facts": []
+    },
+    {
+      "id": "E3",
+      "values": [
+        {
+          "actor": "Daniel Radcliffe"
+        }
+      ],
+      "source": "Wikidata",
+      "rules": [],
+      "edges": 1,
+      "path": null,
+      "external_facts": [
+        [
+          "Harry Potter",
+          "PORTRAYED_BY",
+          "Daniel Radcliffe"
+        ]
+      ]
+    },
+    {
+      "id": "R1",
+      "values": [
+        {
+          "relation": "COUSIN_OF",
+          "via": [
+            "Narcissa Malfoy & Andromeda Tonks"
+          ]
+        }
+      ],
+      "source": "Inferred",
+      "rules": [
+        "R2"
+      ],
+      "edges": 1,
+      "path": null,
+      "external_facts": []
+    },
+    {
+      "id": "R2",
+      "values": [
+        {
+          "sibling": "Charlie Weasley"
+        },
+        {
+          "sibling": "Fred Weasley"
+        },
+        {
+          "sibling": "George Weasley"
+        },
+        {
+          "sibling": "Ginny Weasley"
+        },
+        {
+          "sibling": "Percy Weasley"
+        },
+        {
+          "sibling": "Ron Weasley"
+        }
+      ],
+      "source": "Inferred",
+      "rules": [
+        "R1"
+      ],
+      "edges": 6,
+      "path": null,
+      "external_facts": []
+    },
+    {
+      "id": "R3",
+      "values": [
+        {
+          "house": "Hufflepuff",
+          "head": "Pomona Sprout"
+        }
+      ],
+      "source": "Explicit",
+      "rules": [],
+      "edges": 2,
+      "path": null,
+      "external_facts": []
+    },
+    {
+      "id": "P1",
+      "values": [
+        {
+          "path": [
+            "Teddy Lupin",
+            "Nymphadora Tonks",
+            "Andromeda Tonks",
+            "Cygnus Black",
+            "Narcissa Malfoy",
+            "Draco Malfoy"
+          ],
+          "types": [
+            "CHILD_OF",
+            "CHILD_OF",
+            "CHILD_OF",
+            "CHILD_OF",
+            "CHILD_OF"
+          ]
+        }
+      ],
+      "source": "Explicit",
+      "rules": [],
+      "edges": 5,
+      "path": "5 hops: Teddy Lupin -[CHILD_OF]-> Nymphadora Tonks -[CHILD_OF]-> Andromeda Tonks -[CHILD_OF]-> Cygnus Black <-[CHILD_OF]- Narcissa Malfoy <-[CHILD_OF]- Draco Malfoy",
+      "external_facts": []
+    },
+    {
+      "id": "P2",
+      "values": [
+        {
+          "path": [
+            "Gregory Goyle",
+            "Draco Malfoy",
+            "Narcissa Malfoy",
+            "Andromeda Tonks",
+            "Nymphadora Tonks",
+            "Remus Lupin"
+          ],
+          "types": [
+            "FRIEND_OF",
+            "CHILD_OF",
+            "SIBLING_OF",
+            "CHILD_OF",
+            "MARRIED_TO"
+          ]
+        }
+      ],
+      "source": "Explicit + Inferred",
+      "rules": [
+        "R1"
+      ],
+      "edges": 5,
+      "path": "5 hops: Gregory Goyle -[FRIEND_OF]- Draco Malfoy -[CHILD_OF]-> Narcissa Malfoy -[SIBLING_OF, R1]- Andromeda Tonks <-[CHILD_OF]- Nymphadora Tonks -[MARRIED_TO]- Remus Lupin",
+      "external_facts": []
+    },
+    {
+      "id": "P3",
+      "values": [
+        {
+          "path": [
+            "Ginny Weasley",
+            "Harry Potter",
+            "Sirius Black",
+            "James Potter",
+            "Lily Potter"
+          ],
+          "types": [
+            "MARRIED_TO",
+            "GODFATHER_OF",
+            "FRIEND_OF",
+            "MARRIED_TO"
+          ]
+        }
+      ],
+      "source": "Explicit",
+      "rules": [],
+      "edges": 4,
+      "path": "4 hops: Ginny Weasley -[MARRIED_TO]- Harry Potter <-[GODFATHER_OF]- Sirius Black -[FRIEND_OF]- James Potter -[MARRIED_TO]- Lily Potter",
+      "external_facts": []
+    },
+    {
+      "id": "L1",
+      "values": [
+        {
+          "teacher": "Dolores Umbridge"
+        },
+        {
+          "teacher": "Gilderoy Lockhart"
+        },
+        {
+          "teacher": "Quirinus Quirrell"
+        },
+        {
+          "teacher": "Remus Lupin"
+        },
+        {
+          "teacher": "Severus Snape"
+        }
+      ],
+      "source": "Explicit",
+      "rules": [],
+      "edges": 5,
+      "path": null,
+      "external_facts": []
+    },
+    {
+      "id": "L2",
+      "values": [
+        {
+          "member": "Cho Chang"
+        },
+        {
+          "member": "Luna Lovegood"
+        },
+        {
+          "member": "Padma Patil"
+        },
+        {
+          "member": "Terry Boot"
+        }
+      ],
+      "source": "Explicit",
+      "rules": [],
+      "edges": 8,
+      "path": null,
+      "external_facts": []
+    },
+    {
+      "id": "L3",
+      "values": [
+        {
+          "person": "Peter Pettigrew"
+        },
+        {
+          "person": "Severus Snape"
+        }
+      ],
+      "source": "Explicit",
+      "rules": [],
+      "edges": 4,
+      "path": null,
+      "external_facts": []
+    },
+    {
+      "id": "C1",
+      "values": [
+        {
+          "house": "Gryffindor",
+          "members": 11
+        },
+        {
+          "house": "Hufflepuff",
+          "members": 5
+        }
+      ],
+      "source": "Explicit + Wikidata",
+      "rules": [],
+      "edges": 32,
+      "path": null,
+      "external_facts": [
+        [
+          "Nymphadora Tonks",
+          "BELONGS_TO",
+          "Dumbledore's Army"
+        ]
+      ]
+    },
+    {
+      "id": "C2",
+      "values": [
+        {
+          "student": "Cedric Diggory",
+          "entry_year": 1989
+        },
+        {
+          "student": "Cho Chang",
+          "entry_year": 1990
+        }
+      ],
+      "source": "Explicit",
+      "rules": [],
+      "edges": 0,
+      "path": null,
+      "external_facts": []
+    },
+    {
+      "id": "C3",
+      "values": [
+        {
+          "house": "Slytherin",
+          "death_eaters": 7,
+          "names": [
+            "Bellatrix Lestrange",
+            "Draco Malfoy",
+            "Lord Voldemort",
+            "Lucius Malfoy",
+            "Narcissa Malfoy",
+            "Regulus Black",
+            "Severus Snape"
+          ]
+        },
+        {
+          "house": "Gryffindor",
+          "death_eaters": 1,
+          "names": [
+            "Peter Pettigrew"
+          ]
+        }
+      ],
+      "source": "Explicit + Wikidata",
+      "rules": [],
+      "edges": 16,
+      "path": null,
+      "external_facts": [
+        [
+          "Narcissa Malfoy",
+          "BELONGS_TO",
+          "Death Eaters"
+        ],
+        [
+          "Lord Voldemort",
+          "BELONGS_TO",
+          "Death Eaters"
+        ]
+      ]
+    }
+  ]
+}

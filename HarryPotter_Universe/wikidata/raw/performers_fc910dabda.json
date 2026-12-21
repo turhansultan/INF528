@@ -1,0 +1,575 @@
+{
+ "head": {
+  "vars": [
+   "item",
+   "actor",
+   "actorLabel"
+  ]
+ },
+ "results": {
+  "bindings": [
+   {
+    "actor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q19190"
+    },
+    "actorLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rupert Grint"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q173998"
+    }
+   },
+   {
+    "actor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q28493"
+    },
+    "actorLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Ralph Fiennes"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q176132"
+    }
+   },
+   {
+    "actor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q39476"
+    },
+    "actorLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Emma Watson"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q174009"
+    }
+   },
+   {
+    "actor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q106481"
+    },
+    "actorLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Alan Rickman"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q176772"
+    }
+   },
+   {
+    "actor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q55294"
+    },
+    "actorLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Kenneth Branagh"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1114418"
+    }
+   },
+   {
+    "actor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105466"
+    },
+    "actorLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Bonnie Wright"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q187923"
+    }
+   },
+   {
+    "actor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q105682"
+    },
+    "actorLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Tom Felton"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q179641"
+    }
+   },
+   {
+    "actor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108270"
+    },
+    "actorLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Warwick Davis"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1256952"
+    }
+   },
+   {
+    "actor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q111230"
+    },
+    "actorLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Matthew Lewis"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q190366"
+    }
+   },
+   {
+    "actor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q121288"
+    },
+    "actorLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Clayton Nemrow"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q176132"
+    }
+   },
+   {
+    "actor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q170428"
+    },
+    "actorLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Helena Bonham Carter"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1057918"
+    }
+   },
+   {
+    "actor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q211730"
+    },
+    "actorLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Evanna Lynch"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q190282"
+    }
+   },
+   {
+    "actor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q212790"
+    },
+    "actorLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "David Thewlis"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q208657"
+    }
+   },
+   {
+    "actor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q231310"
+    },
+    "actorLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Helen McCrory"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1250338"
+    }
+   },
+   {
+    "actor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q234128"
+    },
+    "actorLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Miriam Margolyes"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1254860"
+    }
+   },
+   {
+    "actor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q185079"
+    },
+    "actorLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Jim Broadbent"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1637813"
+    }
+   },
+   {
+    "actor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q287824"
+    },
+    "actorLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Timothy Spall"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1000118"
+    }
+   },
+   {
+    "actor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q296008"
+    },
+    "actorLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Robbie Coltrane"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q177439"
+    }
+   },
+   {
+    "actor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q336486"
+    },
+    "actorLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Ian Hart"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1258661"
+    }
+   },
+   {
+    "actor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q336486"
+    },
+    "actorLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Ian Hart"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q176132"
+    }
+   },
+   {
+    "actor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q360046"
+    },
+    "actorLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Christian Coulson"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q176132"
+    }
+   },
+   {
+    "actor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q363400"
+    },
+    "actorLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Nick Frost"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q177439"
+    }
+   },
+   {
+    "actor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q459422"
+    },
+    "actorLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Joshua Herdman"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q15242205"
+    }
+   },
+   {
+    "actor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q553037"
+    },
+    "actorLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Richard Bremmer"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q176132"
+    }
+   },
+   {
+    "actor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q922135"
+    },
+    "actorLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Terence Bayler"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q15241967"
+    }
+   },
+   {
+    "actor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q943790"
+    },
+    "actorLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Frank Dillane"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q176132"
+    }
+   },
+   {
+    "actor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1335213"
+    },
+    "actorLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hero Fiennes Tiffin"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q176132"
+    }
+   },
+   {
+    "actor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1401230"
+    },
+    "actorLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "James Phelps"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q13359612"
+    }
+   },
+   {
+    "actor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2152183"
+    },
+    "actorLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Bertie Gilbert"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2838011"
+    }
+   },
+   {
+    "actor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3638128"
+    },
+    "actorLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Benedict Clarke"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q176772"
+    }
+   },
+   {
+    "actor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q5451051"
+    },
+    "actorLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Fiona Glascott"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q192179"
+    }
+   },
+   {
+    "actor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10863062"
+    },
+    "actorLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Oliver Phelps"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q13359613"
+    }
+   },
+   {
+    "actor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q11762818"
+    },
+    "actorLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Louis Doyle"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q11285688"
+    }
+   },
+   {
+    "actor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q28146823"
+    },
+    "actorLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Morgana Ignis"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q176772"
+    }
+   },
+   {
+    "actor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q28556212"
+    },
+    "actorLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Paul Stanko"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q208657"
+    }
+   },
+   {
+    "actor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q28556723"
+    },
+    "actorLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Zachary David"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1000118"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q192179"
+    },
+    "actor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q172653"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q176132"
+    },
+    "actor": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q254022"
+    }
+   }
+  ]
+ },
+ "retrieved": "2026-12-18T16:03:12Z",
+ "query": "\nSELECT ?item ?actor ?actorLabel WHERE {\n  VALUES ?item { wd:Q1000118 wd:Q10264736 wd:Q10380489 wd:Q10384139 wd:Q1057918 wd:Q1114418 wd:Q11285688 wd:Q12012684 wd:Q1250338 wd:Q1254860 wd:Q1256952 wd:Q1258661 wd:Q13090126 wd:Q13359612 wd:Q13359613 wd:Q14513915 wd:Q1503547 wd:Q15241967 wd:Q15242205 wd:Q15272723 wd:Q15730475 wd:Q1637813 wd:Q173998 wd:Q174009 wd:Q174097 wd:Q176132 wd:Q176772 wd:Q1770841 wd:Q177439 wd:Q178453 wd:Q179641 wd:Q181291 wd:Q187923 wd:Q190125 wd:Q190282 wd:Q190366 wd:Q192179 wd:Q208657 wd:Q2674728 wd:Q2838011 }\n  ?item wdt:P175 ?actor .\n  ?actor wdt:P31 wd:Q5 .\n  OPTIONAL { ?actor rdfs:label ?actorLabel FILTER(lang(?actorLabel) = \"en\") }\n}\n"
+}

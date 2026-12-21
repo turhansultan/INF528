@@ -1,0 +1,366 @@
+{
+ "head": {
+  "vars": [
+   "item",
+   "label",
+   "desc",
+   "ord",
+   "franchises",
+   "types"
+  ]
+ },
+ "results": {
+  "bindings": [
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q12012684"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "charms"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "fictional class at Hogwarts"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "0"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q30739117"
+    },
+    "types": {
+     "type": "literal",
+     "value": "schools subject at Hogwarts"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q17583611"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Czary"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Lied composed by Frédéric Chopin"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "1"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "musical work/composition"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q74262370"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Charms"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "family name"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "2"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "family name"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q18159870"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Charms"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "1963 single by Bobby Vee"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "3"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "single"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q60189586"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Charms of the Cynical Reason : Tricksters in Soviet and Post-Soviet Culture"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "non-fiction book"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "4"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "version, edition or translation"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q141759519"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Charms"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Greek 1960s pop band"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "5"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "musical group"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q56324405"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Charms"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Italian candy"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "6"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "candy"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q110652679"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Charms"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "1995 song by The Philosopher Kings"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "7"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "song"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q136205447"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Charms"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "play written by Kyrylo Topolya"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "8"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "literary work"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q12359056"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Charms for the Easy Life"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "2002 film directed by  Joan Micklin Silver"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "9"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "film"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q29864307"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Charms of Country Life"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "painting by François Boucher"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "10"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "painting"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q109921682"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Charms and Counter-charms"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "1848 novel by Maria Jane McIntosh"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "11"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "literary work"
+    }
+   }
+  ]
+ },
+ "retrieved": "2026-12-18T15:57:56Z",
+ "query": "\nSELECT ?item ?label ?desc ?ord (GROUP_CONCAT(DISTINCT ?franchise; separator=\" \") AS ?franchises)\n       (GROUP_CONCAT(DISTINCT ?typeLabel; separator=\"; \") AS ?types) WHERE {\n  SERVICE wikibase:mwapi {\n    bd:serviceParam wikibase:endpoint \"www.wikidata.org\"; wikibase:api \"EntitySearch\";\n                    mwapi:search \"Charms\"; mwapi:language \"en\"; mwapi:limit \"12\" .\n    ?item wikibase:apiOutputItem mwapi:item . ?ord wikibase:apiOrdinal true . }\n  OPTIONAL { ?item rdfs:label ?label FILTER(lang(?label) = \"en\") }\n  OPTIONAL { ?item schema:description ?desc FILTER(lang(?desc) = \"en\") }\n  OPTIONAL { ?item wdt:P8345 ?franchise }\n  OPTIONAL { ?item wdt:P31 ?type . ?type rdfs:label ?typeLabel FILTER(lang(?typeLabel) = \"en\") }\n} GROUP BY ?item ?label ?desc ?ord ORDER BY ?ord\n"
+}

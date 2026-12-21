@@ -1,0 +1,14 @@
+{
+  "run": "20261220T202553Z-9fec6c1a",
+  "model": "gpt-6-luna",
+  "service_tier": "flex",
+  "language": "tr",
+  "started_utc": "2026-12-20T20:25:53.709678+00:00",
+  "fingerprint": "a3ba3a368820b5bd137990a6320eab14ec3148047335c1934d5f7a394e3c2b87",
+  "complete": true,
+  "order": "Question order fixed. First mode alternates.",
+  "observed_tiers": [
+    "flex"
+  ],
+  "finished_utc": "2026-12-20T20:31:52.429060+00:00"
+}

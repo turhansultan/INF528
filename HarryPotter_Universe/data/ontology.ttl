@@ -1,0 +1,159 @@
+@prefix hp: <https://example.org/hp#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+hp:Actor a rdfs:Class ;
+    rdfs:label "Actor" ;
+    rdfs:subClassOf hp:Entity .
+
+hp:Character a rdfs:Class ;
+    rdfs:label "Character" ;
+    rdfs:subClassOf hp:Entity .
+
+hp:Entity a rdfs:Class ;
+    rdfs:label "Entity" .
+
+hp:Founder a rdfs:Class ;
+    rdfs:label "Founder" ;
+    rdfs:subClassOf hp:Person .
+
+hp:Ghost a rdfs:Class ;
+    rdfs:label "Ghost" ;
+    rdfs:subClassOf hp:Character .
+
+hp:Group a rdfs:Class ;
+    rdfs:label "Group" ;
+    rdfs:subClassOf hp:Entity .
+
+hp:Headmaster a rdfs:Class ;
+    rdfs:label "Headmaster" ;
+    rdfs:subClassOf hp:Staff .
+
+hp:House a rdfs:Class ;
+    rdfs:label "House" ;
+    rdfs:subClassOf hp:Group .
+
+hp:Organization a rdfs:Class ;
+    rdfs:label "Organization" ;
+    rdfs:subClassOf hp:Group .
+
+hp:Person a rdfs:Class ;
+    rdfs:label "Person" ;
+    rdfs:subClassOf hp:Character .
+
+hp:School a rdfs:Class ;
+    rdfs:label "School" ;
+    rdfs:subClassOf hp:Group .
+
+hp:Staff a rdfs:Class ;
+    rdfs:label "Staff" ;
+    rdfs:subClassOf hp:Person .
+
+hp:Student a rdfs:Class ;
+    rdfs:label "Student" ;
+    rdfs:subClassOf hp:Person .
+
+hp:Subject a rdfs:Class ;
+    rdfs:label "Subject" ;
+    rdfs:subClassOf hp:Entity .
+
+hp:BELONGS_TO a rdf:Property ;
+    rdfs:label "BELONGS_TO" ;
+    rdfs:domain hp:Person ;
+    rdfs:range hp:Organization .
+
+hp:CHILD_OF a rdf:Property ;
+    rdfs:label "CHILD_OF" ;
+    rdfs:domain hp:Character ;
+    rdfs:range hp:Person .
+
+hp:COUSIN_OF a rdf:Property ;
+    rdfs:label "COUSIN_OF" ;
+    rdfs:domain hp:Person ;
+    rdfs:range hp:Person .
+
+hp:DESCENDANT_OF a rdf:Property ;
+    rdfs:label "DESCENDANT_OF" ;
+    rdfs:domain hp:Character ;
+    rdfs:range hp:Person .
+
+hp:ENEMY_OF a rdf:Property ;
+    rdfs:label "ENEMY_OF" ;
+    rdfs:domain hp:Person ;
+    rdfs:range hp:Person .
+
+hp:FOUNDED a rdf:Property ;
+    rdfs:label "FOUNDED" ;
+    rdfs:domain hp:Founder ;
+    rdfs:range hp:House .
+
+hp:FRIEND_OF a rdf:Property ;
+    rdfs:label "FRIEND_OF" ;
+    rdfs:domain hp:Person ;
+    rdfs:range hp:Person .
+
+hp:GHOST_OF a rdf:Property ;
+    rdfs:label "GHOST_OF" ;
+    rdfs:domain hp:Ghost ;
+    rdfs:range hp:House .
+
+hp:GODFATHER_OF a rdf:Property ;
+    rdfs:label "GODFATHER_OF" ;
+    rdfs:domain hp:Person ;
+    rdfs:range hp:Person .
+
+hp:HEADMASTER_OF a rdf:Property ;
+    rdfs:label "HEADMASTER_OF" ;
+    rdfs:domain hp:Headmaster ;
+    rdfs:range hp:School .
+
+hp:HEAD_OF_HOUSE a rdf:Property ;
+    rdfs:label "HEAD_OF_HOUSE" ;
+    rdfs:domain hp:Staff ;
+    rdfs:range hp:House .
+
+hp:HEIR_OF a rdf:Property ;
+    rdfs:label "HEIR_OF" ;
+    rdfs:domain hp:Person ;
+    rdfs:range hp:Founder .
+
+hp:LEADS a rdf:Property ;
+    rdfs:label "LEADS" ;
+    rdfs:domain hp:Person ;
+    rdfs:range hp:Organization .
+
+hp:MARRIED_TO a rdf:Property ;
+    rdfs:label "MARRIED_TO" ;
+    rdfs:domain hp:Person ;
+    rdfs:range hp:Person .
+
+hp:MEMBER_OF a rdf:Property ;
+    rdfs:label "MEMBER_OF" ;
+    rdfs:domain hp:Person ;
+    rdfs:range hp:House .
+
+hp:PART_OF a rdf:Property ;
+    rdfs:label "PART_OF" ;
+    rdfs:domain hp:House ;
+    rdfs:range hp:School .
+
+hp:PORTRAYED_BY a rdf:Property ;
+    rdfs:label "PORTRAYED_BY" ;
+    rdfs:domain hp:Character ;
+    rdfs:range hp:Actor .
+
+hp:RIVAL_OF a rdf:Property ;
+    rdfs:label "RIVAL_OF" ;
+    rdfs:domain hp:Person ;
+    rdfs:range hp:Person .
+
+hp:SIBLING_OF a rdf:Property ;
+    rdfs:label "SIBLING_OF" ;
+    rdfs:domain hp:Person ;
+    rdfs:range hp:Person .
+
+hp:TEACHES a rdf:Property ;
+    rdfs:label "TEACHES" ;
+    rdfs:domain hp:Staff ;
+    rdfs:range hp:Subject .
+

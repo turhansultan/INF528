@@ -1,0 +1,288 @@
+% Compile twice with pdfLaTeX. Standalone: no external assets or bibliography file.
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype}
+\usepackage[top=22mm,bottom=21mm,left=21mm,right=21mm,headheight=14pt,headsep=11pt,footskip=26pt]{geometry}
+\usepackage{amsmath,xcolor,booktabs,tabularx,fancyvrb,fancyhdr,titlesec,tikz,longtable,array,amssymb,enumitem}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{152E47}
+\definecolor{accent}{HTML}{145F60}
+\definecolor{faint}{HTML}{63727D}
+\definecolor{inf}{HTML}{B35C00}
+\definecolor{wd}{HTML}{3A55A4}
+\hypersetup{colorlinks,linkcolor=accent,citecolor=accent,urlcolor=accent,
+pdftitle={Scaling the Hogwarts knowledge graph},
+pdfauthor={Nahit Eren Bulut, E\c{s}ref Eren Bulut, Kylian Gousselot}}
+\urlstyle{same}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\color{accent}INF 528\quad /\quad Final project}
+\fancyhead[R]{\footnotesize\sffamily\color{faint}Project report}
+\fancyfoot[L]{\footnotesize\sffamily\color{faint}Harry Potter Universe\quad /\quad Full-scale GraphRAG}
+\fancyfoot[R]{\small\sffamily\color{ink}\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.2pt}
+\renewcommand{\arraystretch}{1.12}
+\linespread{1.03}
+\raggedbottom
+\emergencystretch=1.5em
+\titleformat{\section}{\large\bfseries\color{ink}}{\thesection}{0.55em}{}
+\titlespacing*{\section}{0pt}{8pt}{3pt}
+\newcommand{\minor}[1]{\par\addvspace{5pt}{\color{accent}\sffamily\bfseries #1\par}\nobreak}
+\newcommand{\term}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\capt}[2]{\par\addvspace{4pt}{\small\color{ink}\textbf{#1.} #2\par}\nobreak}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{R}{>{\raggedleft\arraybackslash}X}
+\newcommand{\ok}{\textcolor{accent}{\checkmark}}
+\newcommand{\no}{\textcolor{inf}{$\times$}}
+\DefineVerbatimEnvironment{snippet}{Verbatim}{fontsize=\footnotesize,formatcom=\color{ink},xleftmargin=0.8em,baselinestretch=1}
+\setlist{itemsep=1pt,topsep=2pt,leftmargin=1.2em}
+\begin{document}
+
+{\color{ink}\fontsize{21}{25}\selectfont\bfseries Scaling the Hogwarts knowledge graph\par}
+{\sffamily\large\color{accent}A full-scale GraphRAG system with chained inference and Wikidata enrichment\par}
+\smallskip
+{Nahit Eren Bulut\quad\textperiodcentered\quad E\c{s}ref Eren Bulut\quad\textperiodcentered\quad Kylian Gousselot\par}
+\medskip
+
+{\small\textbf{Abstract.}
+We expanded a small Hogwarts graph into a graph of families, school life and organizations from the Harry Potter novels. We built 81 nodes and 197 relationships from a 14-page reading. Three rules added 39 links. Wikidata added 115 links and 78 performers. The resulting graph has 193 nodes and 563 relationships. A Python chatbot uses GPT to write Cypher and explain the results. All 15 reference queries passed. In a separate test, 88 of 90 GPT-6 Luna Flex answers passed our automatic checks across English, Turkish and French. A smaller schema reduced the first input by 55\%. Its average response time was slightly higher.\par}
+
+\section{From five pages to a larger graph}
+Assignment~4 covered 15 students and four houses, with 19 nodes and 28 links. We kept its five pages as P1--P5. Nine new summaries use the seven novels~\cite{hp}. Pages P6--P8 cover founders, ghosts, subjects and teachers. Pages P9--P11 add entry years, Dumbledore's Army and the Marauders. Pages P12--P14 connect the Weasley and Black families to the two sides of the war.
+
+We selected facts that the reading supports. For example, two people who appear in the same scene are only friends in the graph when the text says so. Lists and counts refer to this graph. The reading does not list every teacher, student or event in the books.
+
+\minor{How a fact reaches Neo4j}
+We use two source tables, one for entities and one for relationships. Each record cites a page. A Python script turns these tables into one Cypher \term{CREATE} statement. The hand-built graph exists before we add any Wikidata fact. These examples show how we trace a value back to the text.
+
+\begin{itemize}
+\item P4 identifies Luna Lovegood and her house. P9 gives her entry year, 1992. Each of the 27 students has a separate \term{entry_year_source} property.
+\item P2 gives Ginny's role as Seeker. P10 places Lee Jordan in Gryffindor.
+\item P10 names Harry as the original leader of Dumbledore's Army. Later, Neville, Ginny and Luna lead it. Each of these four \term{LEADS} links records the period.
+\end{itemize}
+\capt{Table 1}{The labeled property graph before ontology, rules and Wikidata.}
+{\small
+\begin{tabularx}{\linewidth}{@{}lY@{}}
+\toprule
+81 nodes & 27 students, 8 other staff, 3 headmasters, 21 other people, 4 founders, 4 ghosts, 4 houses, 1 school, 3 organizations and 6 subjects\\
+197 links & 49 house memberships, 38 organization memberships, 32 parent links, 17 friendships, 12 teaching links, 11 sibling links and 38 other links\\
+\bottomrule
+\end{tabularx}\par}
+The 17 relationship types include directed and symmetric links. We store each sibling pair once and query it in both directions. P2 names five siblings, giving $\binom{5}{2}=10$ explicit pairs. P9 adds the Patil twins. This avoids counting a symmetric fact twice.
+
+\clearpage
+\section{Ontology and chained inference}
+Fourteen classes form a hierarchy with four steps from Entity to Headmaster. Neo4j stores each class and its parent. Each data node has one \term{INSTANCE_OF} link to its most specific class. Twenty property definitions give the allowed start and end classes of domain relationships. A single definition in Python produces the native Cypher and Turtle views~\cite{rdfs}. The build checks both files before creating data.
+\begin{center}
+\begin{tikzpicture}[font=\footnotesize\sffamily,
+ c/.style={draw=ink,text=ink,inner sep=2.2pt,rounded corners=1pt,minimum height=11pt},
+ r/.style={c,fill=ink,text=white},
+ e/.style={-{Stealth[length=3pt]},ink!70}]
+\node[r] (en) at (0,0) {Entity};
+\node[c] (ch) at (-4.3,-0.7) {Character};
+\node[c] (gr) at (2.2,-0.7) {Group};
+\node[c] (su) at (4.6,-0.7) {Subject};
+\node[c] (ac) at (6.4,-0.7) {Actor$^{\ast}$};
+\node[c] (pe) at (-5.6,-1.4) {Person};
+\node[c] (gh) at (-2.9,-1.4) {Ghost};
+\node[c] (sc) at (0.9,-1.4) {School};
+\node[c] (ho) at (2.3,-1.4) {House};
+\node[c] (or) at (3.9,-1.4) {Organization};
+\node[c] (st) at (-7.6,-2.1) {Student};
+\node[c] (sf) at (-5.6,-2.1) {Staff};
+\node[c] (fo) at (-3.7,-2.1) {Founder};
+\node[c] (hm) at (-5.6,-2.8) {Headmaster};
+\foreach \a/\b in {ch/en,gr/en,su/en,ac/en,pe/ch,gh/ch,sc/gr,ho/gr,or/gr,st/pe,sf/pe,fo/pe,hm/sf}
+  \draw[e] (\a) -- (\b);
+\node[font=\scriptsize\sffamily,text=faint,align=left,anchor=west] at (-1.6,-2.5)
+  {arrows show \texttt{SUBCLASS\_OF}, levels 0--4\\$^{\ast}$only for performers added from Wikidata};
+\end{tikzpicture}
+\end{center}
+\capt{Figure 1}{Class hierarchy stored as \term{Class} nodes.}
+
+
+A validation query follows the class hierarchy to check each domain and range. It found zero violations before and after inference and after enrichment. As a negative control, we reversed a house membership. Both checks failed, and we rolled the transaction back.
+
+\minor{How a cousin relationship follows from two steps}
+Page P13 names Cygnus as the father of Narcissa and Andromeda. R1 uses their shared parent to link them as siblings. R2 then follows one parent link from Draco and another from Nymphadora Tonks. Their mothers are siblings, so the rule adds a cousin link. The same query returns no row before inference and one row afterwards.
+\begin{snippet}
+MATCH (d:Person {id:'draco'})-[r:COUSIN_OF]-(t:Person {id:'tonks'})
+RETURN r.rule, r.via, r.uses_inferred_sibling
+\end{snippet}
+R2 can also use an explicit sibling link. All seven cases here depend on R1. We exclude Wikidata from both parent links and the sibling link. R3 follows directed parent chains of two to six steps and stores the minimum number of generations. R1 and R2 keep the parent names in \term{via}. Every new relationship carries its rule ID and \term{inferred: true}.
+\capt{Table 2}{Inferred relationships. A second run of the three rules adds none.}
+{\small
+\begin{tabularx}{\linewidth}{@{}llrY@{}}
+\toprule
+Rule & Type & Links & Example\\
+\midrule
+R1 shared parent & \term{SIBLING_OF} & 16 & Bill and Ginny Weasley, via Arthur and Molly\\
+R2 parents are siblings & \term{COUSIN_OF} & 7 & Draco Malfoy and Nymphadora Tonks, via Narcissa \& Andromeda\\
+R3 transitive & \term{DESCENDANT_OF} & 16 & Teddy Lupin $\rightarrow$ Andromeda (2 gen.), Cygnus (3), Pollux Black (4)\\
+\midrule
+Total & & 39 & every cousin link rests on a sibling link created by R1\\
+\bottomrule
+\end{tabularx}\par}
+
+\minor{Why keep the parent links?}
+The short ancestor link answers a question about generations. It cannot replace a path that must show each parent. We keep both forms, and path queries use only the types requested by the user.
+
+\clearpage
+\section{Linking the graph to Wikidata}
+We matched each of the 81 original nodes to a unique Wikidata item~\cite{wikidata}. The search uses the name and available alias. We check the Wizarding World franchise or words in the description, then prefer an exact label and finally search rank. The result was 73 exact matches, three first relevant hits and five manual choices. Appendix A lists the main QIDs.
+
+\minor{A name can identify the wrong person}
+Several items have the name Cygnus Black. We chose Cygnus Black III (Q15272723). A test compares the cached father statement P22 with the graph. Both point to Pollux Black (Q13090126). The other manual decisions cover Harry Potter, Lord Voldemort, the Grey Lady and Teddy Lupin. For example, a search for Tom Riddle can return Voldemort's father.
+
+We use batched SPARQL queries to get descriptions, types, family information, performers and relationships. The raw response files include the query and retrieval time. The normal build reads this snapshot. We keep the source of an existing link if Wikidata confirms it. A new relationship must fit the ontology. P175 identifies performers and has no film or year filter.
+
+\capt{Table 3}{What enrichment contributed.}
+{\small\begin{tabularx}{\linewidth}{@{}l r Y@{}}
+\toprule
+Main nodes & 81 & 413 extra \term{wd_*} fields, three to seven per original node, in addition to its QID\\
+Performers & 78 & 79 \term{PORTRAYED_BY} edges, with human performers from P175\\
+Other new links & 36 & 16 enemy, 12 house, 7 organization and 1 marriage link\\
+Confirmed links & 151 & 135 explicit and all 16 sibling links inferred by R1\\
+\bottomrule
+\end{tabularx}\par}
+
+\section{A question goes through two GPT calls}
+Our Python application uses the OpenAI Responses API~\cite{api}. It retrieves facts by querying Neo4j~\cite{t2c}. We use the full data schema or select a smaller one from words, names and relationship types. If the filter recognizes nothing useful, the full schema is available. Both people and ghosts can be the start of a parent or performer link.
+
+First, GPT writes a read-only query. The application checks names and path types, prepares the evidence column and asks Neo4j to explain the query. Only read queries run, with a time limit and a row limit. A failed or empty first attempt gets one repair. The second stage sends the question, query, rows and source to GPT. It receives no gold answer. The system keeps the raw answer and the text shown to the user. It formats ordered paths and certain comparisons directly from the rows to protect directions and counts.
+
+\minor{A source label can change the meaning of a count}
+Reading pages alone give 11 Gryffindors and four Hufflepuffs in Dumbledore's Army. The cached Wikidata membership for Tonks adds a fifth Hufflepuff. The enriched answer is 11 to 5 and uses \textbf{Explicit + Wikidata}. This describes the stored data. Readers can exclude the external edge when they want just the reading.
+
+\clearpage
+\section{Evaluation and error analysis}
+We asked three questions in each of five groups. They cover direct facts, relationships, paths, lists and comparisons. The three path questions need five, five and four hops. We used the same 15 questions in English, Turkish and French. The gold answers are stored in \term{data/testset.json}. The reference queries returned the expected values and sources for all 15 questions in each language. These local checks do not use GPT.
+
+\minor{What counts as a correct answer?}
+We ran each question once per language and schema with GPT-6 Luna Flex. The automatic check looks for the expected terms, source and path order. Accuracy is the number of passes divided by the number of answers. \par\textbf{Project reviewers}\quad Kylian Gousselot, E\c{s}ref Eren Bulut and Nahit Eren Bulut.
+
+\capt{Table 4}{Automatic results on 90 answers. Each column uses the same 15 questions per language.}
+{\small\begin{tabularx}{\linewidth}{@{}Yrrr@{}}
+\toprule
+Language & Full schema & Pruned schema & Overall accuracy \\
+\midrule
+English & 15/15 & 15/15 & 100\% \\
+Turkish & 13/15 & 15/15 & 93.3\% \\
+French & 15/15 & 15/15 & 100\% \\
+\midrule
+Total & 43/45 & 45/45 & 97.8\% \\
+\bottomrule
+\end{tabularx}\par}
+The automatic check flagged R1 and E2. E1 passed despite unclear wording. All three cases below are from the Turkish full-schema run. The original answers, sources, queries and timings are in \term{results/flex/}. The file \term{results/answers.csv} pairs every Flex answer with its reference.
+
+\minor{R1. A correct path with an incomplete answer}
+Draco and Nymphadora are cousins. The query followed two parent links and the inferred sibling link between their mothers. The chatbot said that the mothers were sisters. It did not name the relationship between the children. The automatic check rejected the mixed source label, although it fits this path. The reference query takes a shorter route through the inferred \term{COUSIN_OF} link.
+
+\minor{E2. A plural form caused a false rejection}
+The chatbot named both subjects that Snape teaches. It used the Turkish plural \emph{\.{I}ksirler} for Potions. The automatic check expected the singular form. A better check would compare normalized subject names.
+
+\minor{E1. A date needs a clear event}
+The answer included Ravenclaw and 1992. The automatic check passed it. The wording could link 1992 to joining the house. The gold answer gives the year Luna started at Hogwarts. After the trial, we added explanations based on the returned evidence for family links and school entry years. We kept the recorded answers and scores unchanged.
+\clearpage
+\section{Performance on the graph and in the chatbot}
+\minor{Range indexes on the revised graph}
+We created seven range indexes on common names, person QIDs and student entry years. We read the starting operators with \term{EXPLAIN} and summed DB hits from the \term{PROFILE} tree~\cite{neo4j}. After 30 warm-up runs, we measured the median of 300 runs on Neo4j Community 5.26.0 with a Python 3.12 client on the same machine.
+
+\capt{Table 5}{Before and after indexing. Times are in milliseconds.}
+{\small\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}
+\toprule
+Query & Hits before & Hits after & Time before & Time after\\
+\midrule
+\multicolumn{5}{@{}l}{\emph{193 nodes, 563 relationships}}\\
+Name lookup & 128 & 3 & 0.770 & 0.453\\
+Two hops & 208 & 24 & 0.571 & 0.354\\
+Shortest path & 333 & 83 & 0.547 & 0.379\\
+Organization count & 53 & 48 & 0.412 & 0.306\\
+Entry year range & 61 & 13 & 0.484 & 0.381\\
+\midrule
+\multicolumn{5}{@{}l}{\emph{100,193 nodes, 563 relationships}}\\
+Name lookup & 200,128 & 3 & 19.703 & 0.508\\
+Two hops & 208 & 24 & 0.399 & 0.251\\
+Shortest path & 400,333 & 83 & 37.541 & 0.322\\
+Organization count & 53 & 48 & 0.339 & 0.364\\
+Entry year range & 137,581 & 75,053 & 20.427 & 22.728\\
+\bottomrule
+\end{tabularx}\par}
+We repeated the test 100 times per query with 100,000 extra nodes and no new edges. This mostly tests the cost of finding starting nodes. A name lookup changed from a label scan to an index seek. The year range matched many students and became slower despite fewer DB hits. After the run, the experiment removed its own temporary nodes and restored the seven indexes.
+
+\minor{What changed when we shortened the schema?}
+We ran the languages in parallel and alternated which schema came first. The graph stayed fixed. The 90 answers used 181 API requests, including one repair. The first input covers query generation. Total input also counts the answer stage and any repair.
+
+\capt{Table 6}{Flex measurements for 45 answers per mode. Time includes both stages.}
+{\small\begin{tabularx}{\linewidth}{@{}Yrr@{}}
+\toprule
+Metric & Full & Pruned \\
+\midrule
+Mean first input (tokens) & 1,637.76 & 733.31 \\
+Total input / output (tokens) & 93,618 / 10,663 & 53,377 / 11,291 \\
+Mean time per answer (seconds) & 10.52 & 11.35 \\
+Median time per answer (seconds) & 7.58 & 7.90 \\
+\bottomrule
+\end{tabularx}\par}
+The first input fell by 55.2\%. Caching covered 40,228 input tokens in full mode and none in pruned mode. Two path questions took about two minutes each. These delays affected the means. We cannot claim a speed gain from pruning.
+\section{Conclusion}
+An answer can contain the right names and still miss the relationship. Showing the path lets users check the reason. The three languages share 15 questions. We plan to test new questions several times to see how well the results generalize.
+\clearpage
+\begin{thebibliography}{9}\small
+\bibitem{hp} J.\,K. Rowling. \emph{Harry Potter} series, seven novels. Bloomsbury, 1997--2007.
+\bibitem{rdfs} W3C. \emph{RDF Schema 1.1}. Recommendation, 2014. \url{https://www.w3.org/TR/rdf-schema/}
+\bibitem{wikidata} D.~Vrande\v{c}i\'{c} and M.~Krötzsch. Wikidata: a free collaborative knowledgebase. \emph{Communications of the ACM}, 57(10):78--85, 2014.
+\bibitem{t2c} M.\,G. Ozsoy, L.~Messallem, J.~Besga and G.~Minneci. Text2Cypher: Bridging natural language and graph databases. In \emph{Proc.\ GenAIK Workshop}, pages 100--108, 2025.
+\bibitem{graphrag} D.~Edge et al. From local to global: A graph RAG approach to query-focused summarization. arXiv:2404.16130, 2024.
+\bibitem{neo4j} Neo4j. \emph{Cypher Manual 5}: indexes, \term{EXPLAIN} and \term{PROFILE}. \url{https://neo4j.com/docs/cypher-manual/5/}
+\bibitem{api} OpenAI. Responses API and GPT-6 Luna model guide. \url{https://developers.openai.com/api/docs/models/gpt-6-luna}
+\end{thebibliography}
+\section*{AI-use note}
+We used AI image generation to create the cover and library illustrations. We integrated the OpenAI Responses API into our Python chatbot. The first call generates a Cypher query. The second call uses the Neo4j results to write an answer.
+\clearpage
+\appendix
+\section{Main entity links (node $\rightarrow$ Wikidata QID)}
+{\footnotesize $^{m}$\,manual decision (Section~3), $^{f}$\,first in-universe search hit. All others exact label matches.\par}
+{\scriptsize
+\setlength{\tabcolsep}{2pt}\begin{longtable}{@{}l@{\hspace{3pt}}l@{\hspace{8pt}}l@{\hspace{3pt}}l@{\hspace{8pt}}l@{\hspace{3pt}}l@{}}
+\toprule
+Node & QID & Node & QID & Node & QID\\
+\midrule
+%%LINKS-BEGIN%%
+Harry Potter$^{m}$ & Q3244512 & Albus Dumbledore & Q712548 & Lucius Malfoy & Q842178 \\
+Ron Weasley & Q173998 & Severus Snape & Q176772 & Nymphadora Tonks & Q715312 \\
+Hermione Granger & Q174009 & Dolores Umbridge & Q716941 & Teddy Lupin$^{m}$ & Q3740888 \\
+Neville Longbottom & Q190366 & Minerva McGonagall & Q192179 & Scorpius Malfoy & Q2838011 \\
+Fred Weasley & Q13359612 & Filius Flitwick & Q1256952 & Lord Voldemort$^{m}$ & Q176132 \\
+George Weasley & Q13359613 & Pomona Sprout & Q1254860 & Godric Gryffindor & Q3349480 \\
+Ginny Weasley & Q187923 & Rubeus Hagrid & Q177439 & Helga Hufflepuff & Q3080574 \\
+Percy Weasley & Q3284911 & Horace Slughorn & Q1637813 & Rowena Ravenclaw & Q2674728 \\
+Draco Malfoy & Q179641 & Remus Lupin & Q208657 & Salazar Slytherin & Q928596 \\
+Vincent Crabbe & Q3224418 & Quirinus Quirrell & Q1258661 & Nearly Headless Nick & Q3735046 \\
+Gregory Goyle & Q15242205 & Gilderoy Lockhart & Q1114418 & Bloody Baron & Q15241967 \\
+Cho Chang & Q840305 & James Potter & Q717594 & Fat Friar$^{f}$ & Q5864615 \\
+Luna Lovegood & Q190282 & Lily Potter & Q754837 & Grey Lady$^{m}$ & Q5893672 \\
+Cedric Diggory & Q841669 & Sirius Black & Q713701 & Hogwarts & Q174097 \\
+Justin Finch-Fletchley & Q5956830 & Peter Pettigrew & Q1000118 & Gryffindor & Q842408 \\
+Seamus Finnigan & Q3221958 & Arthur Weasley & Q7881262 & Slytherin & Q3185264 \\
+Dean Thomas & Q3226215 & Molly Weasley & Q3255012 & Ravenclaw & Q3187163 \\
+Parvati Patil & Q3221667 & Bill Weasley & Q3174865 & Hufflepuff & Q3185275 \\
+Padma Patil & Q3350144 & Charlie Weasley & Q3430858 & Order of the Phoenix & Q178453 \\
+Terry Boot & Q10380489 & Pollux Black & Q13090126 & Death Eaters$^{f}$ & Q181291 \\
+Oliver Wood & Q3306068 & Walburga Black & Q6594826 & Dumbledore's Army & Q190125 \\
+Lee Jordan & Q4199500 & Orion Black & Q6052969 & Potions & Q1503547 \\
+Pansy Parkinson & Q3432058 & Cygnus Black$^{m}$ & Q15272723 & Transfiguration & Q10384139 \\
+Blaise Zabini & Q6024003 & Regulus Black & Q1770841 & Charms & Q12012684 \\
+Ernie Macmillan & Q11285688 & Bellatrix Lestrange & Q1057918 & Herbology & Q15730475 \\
+Hannah Abbott & Q5891802 & Andromeda Tonks & Q3278614 & Defence Against the Dark Arts$^{f}$ & Q10264736 \\
+Susan Bones & Q6136284 & Narcissa Malfoy & Q1250338 & Care of Magical Creatures & Q14513915 \\
+%%LINKS-END%%
+\bottomrule
+\end{longtable}}
+
+\small The 78 additional performers and their QIDs are listed in \term{wikidata/actors.tsv}.
+\end{document}

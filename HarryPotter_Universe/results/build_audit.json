@@ -1,0 +1,215 @@
+{
+  "lpg_nodes": 81,
+  "explicit_relationships": 197,
+  "before_inference": {
+    "draco_tonks_cousins": [],
+    "bill_ginny_siblings": [],
+    "teddy_ancestors": []
+  },
+  "class_nodes": 14,
+  "property_nodes": 20,
+  "ontology_relationships": 53,
+  "instance_of": 81,
+  "violations_before": [],
+  "inferred": {
+    "R1_SIBLING_OF": 16,
+    "R2_COUSIN_OF": 7,
+    "R3_DESCENDANT_OF": 16
+  },
+  "inferred_total": 39,
+  "second_run_created": 0,
+  "violations_after": [],
+  "after_inference": {
+    "draco_tonks_cousins": [
+      {
+        "rule": "R2",
+        "via": [
+          "Narcissa Malfoy & Andromeda Tonks"
+        ],
+        "inferred": true
+      }
+    ],
+    "bill_ginny_siblings": [
+      {
+        "rule": "R1",
+        "via": [
+          "Arthur Weasley",
+          "Molly Weasley"
+        ],
+        "inferred": true
+      }
+    ],
+    "teddy_ancestors": [
+      {
+        "ancestor": "Andromeda Tonks",
+        "generations": 2,
+        "inferred": true
+      },
+      {
+        "ancestor": "Cygnus Black",
+        "generations": 3,
+        "inferred": true
+      },
+      {
+        "ancestor": "Pollux Black",
+        "generations": 4,
+        "inferred": true
+      }
+    ]
+  },
+  "r2_using_r1_siblings": 7,
+  "rolled_back_probe": [
+    {
+      "source": "Ravenclaw",
+      "relation": "MEMBER_OF",
+      "target": "Cho Chang",
+      "expectedDomain": "Person",
+      "expectedRange": "House",
+      "domainOK": false,
+      "rangeOK": false
+    }
+  ],
+  "total_nodes": 115,
+  "total_relationships": 370,
+  "data_nodes": 81,
+  "relationship_types": [
+    {
+      "type": "INSTANCE_OF",
+      "n": 81,
+      "inferred": 0,
+      "wikidata": 0
+    },
+    {
+      "type": "MEMBER_OF",
+      "n": 49,
+      "inferred": 0,
+      "wikidata": 0
+    },
+    {
+      "type": "BELONGS_TO",
+      "n": 38,
+      "inferred": 0,
+      "wikidata": 0
+    },
+    {
+      "type": "CHILD_OF",
+      "n": 32,
+      "inferred": 0,
+      "wikidata": 0
+    },
+    {
+      "type": "SIBLING_OF",
+      "n": 27,
+      "inferred": 16,
+      "wikidata": 0
+    },
+    {
+      "type": "DOMAIN",
+      "n": 20,
+      "inferred": 0,
+      "wikidata": 0
+    },
+    {
+      "type": "RANGE",
+      "n": 20,
+      "inferred": 0,
+      "wikidata": 0
+    },
+    {
+      "type": "FRIEND_OF",
+      "n": 17,
+      "inferred": 0,
+      "wikidata": 0
+    },
+    {
+      "type": "DESCENDANT_OF",
+      "n": 16,
+      "inferred": 16,
+      "wikidata": 0
+    },
+    {
+      "type": "SUBCLASS_OF",
+      "n": 13,
+      "inferred": 0,
+      "wikidata": 0
+    },
+    {
+      "type": "TEACHES",
+      "n": 12,
+      "inferred": 0,
+      "wikidata": 0
+    },
+    {
+      "type": "COUSIN_OF",
+      "n": 7,
+      "inferred": 7,
+      "wikidata": 0
+    },
+    {
+      "type": "MARRIED_TO",
+      "n": 7,
+      "inferred": 0,
+      "wikidata": 0
+    },
+    {
+      "type": "LEADS",
+      "n": 6,
+      "inferred": 0,
+      "wikidata": 0
+    },
+    {
+      "type": "HEAD_OF_HOUSE",
+      "n": 5,
+      "inferred": 0,
+      "wikidata": 0
+    },
+    {
+      "type": "FOUNDED",
+      "n": 4,
+      "inferred": 0,
+      "wikidata": 0
+    },
+    {
+      "type": "GHOST_OF",
+      "n": 4,
+      "inferred": 0,
+      "wikidata": 0
+    },
+    {
+      "type": "PART_OF",
+      "n": 4,
+      "inferred": 0,
+      "wikidata": 0
+    },
+    {
+      "type": "HEADMASTER_OF",
+      "n": 3,
+      "inferred": 0,
+      "wikidata": 0
+    },
+    {
+      "type": "GODFATHER_OF",
+      "n": 2,
+      "inferred": 0,
+      "wikidata": 0
+    },
+    {
+      "type": "ENEMY_OF",
+      "n": 1,
+      "inferred": 0,
+      "wikidata": 0
+    },
+    {
+      "type": "HEIR_OF",
+      "n": 1,
+      "inferred": 0,
+      "wikidata": 0
+    },
+    {
+      "type": "RIVAL_OF",
+      "n": 1,
+      "inferred": 0,
+      "wikidata": 0
+    }
+  ]
+}

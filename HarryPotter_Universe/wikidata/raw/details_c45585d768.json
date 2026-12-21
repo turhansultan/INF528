@@ -1,0 +1,41 @@
+{
+ "head": {
+  "vars": [
+   "item",
+   "desc",
+   "genderLabel",
+   "birthplaceLabel",
+   "familyLabel",
+   "founderLabel",
+   "inception",
+   "works"
+  ]
+ },
+ "results": {
+  "bindings": [
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q928596"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "wizard in the Harry Potter universe"
+    },
+    "genderLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "male"
+    },
+    "works": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+     "type": "literal",
+     "value": "1"
+    }
+   }
+  ]
+ },
+ "retrieved": "2026-12-18T16:05:28Z",
+ "query": "\nSELECT ?item ?desc ?genderLabel ?birthplaceLabel ?familyLabel ?founderLabel ?inception\n       (COUNT(DISTINCT ?work) AS ?works) WHERE {\n  VALUES ?item { wd:Q928596 }\n  OPTIONAL { ?item schema:description ?desc FILTER(lang(?desc) = \"en\") }\n  OPTIONAL { ?item wdt:P21 ?gender . ?gender rdfs:label ?genderLabel FILTER(lang(?genderLabel) = \"en\") }\n  OPTIONAL { ?item wdt:P19 ?birthplace . ?birthplace rdfs:label ?birthplaceLabel FILTER(lang(?birthplaceLabel) = \"en\") }\n  OPTIONAL { ?item wdt:P53 ?family . ?family rdfs:label ?familyLabel FILTER(lang(?familyLabel) = \"en\") }\n  OPTIONAL { ?item wdt:P112 ?founder . ?founder rdfs:label ?founderLabel FILTER(lang(?founderLabel) = \"en\") }\n  OPTIONAL { ?item wdt:P571 ?inception }\n  OPTIONAL { ?item wdt:P1441 ?work }\n} GROUP BY ?item ?desc ?genderLabel ?birthplaceLabel ?familyLabel ?founderLabel ?inception\n"
+}

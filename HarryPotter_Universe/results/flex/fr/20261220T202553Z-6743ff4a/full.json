@@ -1,0 +1,2028 @@
+[
+  {
+    "question": "À quelle maison appartient Luna Lovegood et en quelle année est-elle entrée à Poudlard ?",
+    "pruning": false,
+    "model": "gpt-6-luna",
+    "calls": [
+      {
+        "step": "cypher",
+        "resolved_model": "gpt-6-luna",
+        "service_tier": "flex",
+        "prompt_tokens": 1622,
+        "completion_tokens": 141,
+        "cached_tokens": 0,
+        "seconds": 6.5266
+      },
+      {
+        "step": "answer",
+        "resolved_model": "gpt-6-luna",
+        "service_tier": "flex",
+        "prompt_tokens": 275,
+        "completion_tokens": 29,
+        "cached_tokens": 0,
+        "seconds": 3.6051
+      }
+    ],
+    "errors": [],
+    "schema_info": {
+      "full": true
+    },
+    "generated_cypher": "MATCH (p:Student {name:\"Luna Lovegood\"})-[r:MEMBER_OF]->(h:House)\nRETURN h.name AS house, p.entry_year AS entry_year, [r] AS evidence",
+    "cypher": "MATCH (p:Student {name:\"Luna Lovegood\"})-[r:MEMBER_OF]->(h:House)\nRETURN h.name AS house, p.entry_year AS entry_year, [r] AS evidence",
+    "rows": [
+      {
+        "house": "Ravenclaw",
+        "entry_year": 1992,
+        "evidence": [
+          {
+            "_rel": "MEMBER_OF",
+            "from": "Luna Lovegood",
+            "to": "Ravenclaw",
+            "source": "P4",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          }
+        ]
+      }
+    ],
+    "label": "Explicit",
+    "rules": [],
+    "raw_answer": "Luna Lovegood appartient à la maison Ravenclaw. Elle est entrée à Poudlard en 1992.",
+    "answer": "[Explicit] Luna Lovegood appartient à la maison Serdaigle. Elle est entrée à Poudlard en 1992.",
+    "answer_adjusted": true,
+    "wall_seconds": 10.3061,
+    "llm_seconds": 10.1317,
+    "prompt_tokens_total": 1897,
+    "completion_tokens_total": 170,
+    "cached_tokens_total": 0,
+    "estimated_usd": 0.00013735,
+    "lang": "fr",
+    "id": "E1",
+    "type": "Entity information",
+    "gold_answer": "Luna Lovegood fait partie de Serdaigle. Elle est entrée à Poudlard en 1992.",
+    "gold_provenance": "Explicit",
+    "auto_correct": true,
+    "auto_note": ""
+  },
+  {
+    "question": "Quelles matières Severus Rogue enseigne-t-il ?",
+    "pruning": false,
+    "model": "gpt-6-luna",
+    "calls": [
+      {
+        "step": "cypher",
+        "resolved_model": "gpt-6-luna",
+        "service_tier": "flex",
+        "prompt_tokens": 1620,
+        "completion_tokens": 130,
+        "cached_tokens": 0,
+        "seconds": 3.6252
+      },
+      {
+        "step": "answer",
+        "resolved_model": "gpt-6-luna",
+        "service_tier": "flex",
+        "prompt_tokens": 286,
+        "completion_tokens": 22,
+        "cached_tokens": 0,
+        "seconds": 2.2398
+      }
+    ],
+    "errors": [],
+    "schema_info": {
+      "full": true
+    },
+    "generated_cypher": "MATCH (p:Person {name:\"Severus Snape\"})-[r:TEACHES]->(s:Subject)\nRETURN s.name AS subject, [r] AS evidence",
+    "cypher": "MATCH (p:Person {name:\"Severus Snape\"})-[r:TEACHES]->(s:Subject)\nRETURN s.name AS subject, [r] AS evidence",
+    "rows": [
+      {
+        "subject": "Potions",
+        "evidence": [
+          {
+            "_rel": "TEACHES",
+            "from": "Severus Snape",
+            "to": "Potions",
+            "source": "P7",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          }
+        ]
+      },
+      {
+        "subject": "Defence Against the Dark Arts",
+        "evidence": [
+          {
+            "_rel": "TEACHES",
+            "from": "Severus Snape",
+            "to": "Defence Against the Dark Arts",
+            "source": "P8",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          }
+        ]
+      }
+    ],
+    "label": "Explicit",
+    "rules": [],
+    "raw_answer": "Severus Rogue enseigne les potions et la défense contre les forces du Mal.",
+    "answer": "[Explicit] Severus Rogue enseigne les potions et la défense contre les forces du Mal.",
+    "answer_adjusted": false,
+    "wall_seconds": 5.8834,
+    "llm_seconds": 5.865,
+    "prompt_tokens_total": 1906,
+    "completion_tokens_total": 152,
+    "cached_tokens_total": 0,
+    "estimated_usd": 0.0001333,
+    "lang": "fr",
+    "id": "E2",
+    "type": "Entity information",
+    "gold_answer": "Severus Rogue enseigne les potions et la défense contre les forces du Mal.",
+    "gold_provenance": "Explicit",
+    "auto_correct": true,
+    "auto_note": ""
+  },
+  {
+    "question": "Quel acteur a interprété Harry Potter ?",
+    "pruning": false,
+    "model": "gpt-6-luna",
+    "calls": [
+      {
+        "step": "cypher",
+        "resolved_model": "gpt-6-luna",
+        "service_tier": "flex",
+        "prompt_tokens": 1601,
+        "completion_tokens": 139,
+        "cached_tokens": 0,
+        "seconds": 4.352
+      },
+      {
+        "step": "answer",
+        "resolved_model": "gpt-6-luna",
+        "service_tier": "flex",
+        "prompt_tokens": 249,
+        "completion_tokens": 12,
+        "cached_tokens": 0,
+        "seconds": 3.539
+      }
+    ],
+    "errors": [],
+    "schema_info": {
+      "full": true
+    },
+    "generated_cypher": "MATCH (p:Person {name:\"Harry Potter\"})-[r:PORTRAYED_BY]->(a:Actor)\nRETURN a.name AS actor, [r] AS evidence",
+    "cypher": "MATCH (p:Person {name:\"Harry Potter\"})-[r:PORTRAYED_BY]->(a:Actor)\nRETURN a.name AS actor, [r] AS evidence",
+    "rows": [
+      {
+        "actor": "Daniel Radcliffe",
+        "evidence": [
+          {
+            "_rel": "PORTRAYED_BY",
+            "from": "Harry Potter",
+            "to": "Daniel Radcliffe",
+            "source": "wikidata",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          }
+        ]
+      }
+    ],
+    "label": "Wikidata",
+    "rules": [],
+    "raw_answer": "Daniel Radcliffe, selon Wikidata.",
+    "answer": "[Wikidata] Daniel Radcliffe, selon Wikidata.",
+    "answer_adjusted": false,
+    "wall_seconds": 7.9448,
+    "llm_seconds": 7.891,
+    "prompt_tokens_total": 1850,
+    "completion_tokens_total": 151,
+    "cached_tokens_total": 0,
+    "estimated_usd": 0.00013025000000000002,
+    "lang": "fr",
+    "id": "E3",
+    "type": "Entity information (Wikidata only)",
+    "gold_answer": "D’après Wikidata, Daniel Radcliffe a interprété Harry Potter.",
+    "gold_provenance": "Wikidata",
+    "auto_correct": true,
+    "auto_note": ""
+  },
+  {
+    "question": "Drago Malefoy et Nymphadora Tonks ont-ils un lien de parenté ?",
+    "pruning": false,
+    "model": "gpt-6-luna",
+    "calls": [
+      {
+        "step": "cypher",
+        "resolved_model": "gpt-6-luna",
+        "service_tier": "flex",
+        "prompt_tokens": 1633,
+        "completion_tokens": 306,
+        "cached_tokens": 0,
+        "seconds": 8.2028
+      },
+      {
+        "step": "answer",
+        "resolved_model": "gpt-6-luna",
+        "service_tier": "flex",
+        "prompt_tokens": 392,
+        "completion_tokens": 62,
+        "cached_tokens": 0,
+        "seconds": 4.4513
+      }
+    ],
+    "errors": [],
+    "schema_info": {
+      "full": true
+    },
+    "generated_cypher": "MATCH (a:Person {name:\"Draco Malfoy\"}), (b:Person {name:\"Nymphadora Tonks\"})\nMATCH p=shortestPath((a)-[:SIBLING_OF|COUSIN_OF|CHILD_OF|DESCENDANT_OF|MARRIED_TO*1..8]-(b))\nRETURN [n IN nodes(p) | n.name] AS path, [r IN relationships(p) | type(r)] AS types, relationships(p) AS evidence",
+    "cypher": "MATCH (a:Person {name:\"Draco Malfoy\"}), (b:Person {name:\"Nymphadora Tonks\"})\nMATCH p=shortestPath((a)-[:SIBLING_OF|COUSIN_OF|CHILD_OF|DESCENDANT_OF|MARRIED_TO*1..8]-(b))\nRETURN [n IN nodes(p) | n.name] AS path, [r IN relationships(p) | type(r)] AS types, relationships(p) AS evidence",
+    "rows": [
+      {
+        "path": [
+          "Draco Malfoy",
+          "Nymphadora Tonks"
+        ],
+        "types": [
+          "COUSIN_OF"
+        ],
+        "evidence": [
+          {
+            "_rel": "COUSIN_OF",
+            "from": "Draco Malfoy",
+            "to": "Nymphadora Tonks",
+            "source": null,
+            "inferred": true,
+            "rule": "R2",
+            "via": [
+              "Narcissa Malfoy & Andromeda Tonks"
+            ],
+            "generations": null,
+            "period": null
+          }
+        ]
+      }
+    ],
+    "label": "Inferred",
+    "rules": [
+      "R2"
+    ],
+    "raw_answer": "Oui. Draco Malefoy et Nymphadora Tonks sont cousins, d’après le graphe. Ce lien est inféré par la règle R2 : les enfants de frères et sœurs sont cousins. Les parents concernés sont Narcissa Malefoy et Andromeda Tonks.",
+    "answer": "[Inferred (R2)] Drago Malefoy et Nymphadora Tonks sont cousins. Leurs parents Narcissa Malefoy et Andromeda Tonks sont de la même fratrie (règle R2).\n1 lien : Drago Malefoy -[COUSIN_OF, R2]- Nymphadora Tonks",
+    "answer_adjusted": true,
+    "wall_seconds": 12.8434,
+    "llm_seconds": 12.6541,
+    "prompt_tokens_total": 2025,
+    "completion_tokens_total": 368,
+    "cached_tokens_total": 0,
+    "estimated_usd": 0.00019325,
+    "lang": "fr",
+    "id": "R1",
+    "type": "Relationship",
+    "gold_answer": "Oui, ils sont cousins. Leurs mères, Narcissa Malefoy et Andromeda Tonks, sont sœurs. C’est une déduction de la règle R2.",
+    "gold_provenance": "Inferred",
+    "auto_correct": true,
+    "auto_note": ""
+  },
+  {
+    "question": "Qui sont les frères et sœurs de Bill Weasley ?",
+    "pruning": false,
+    "model": "gpt-6-luna",
+    "calls": [
+      {
+        "step": "cypher",
+        "resolved_model": "gpt-6-luna",
+        "service_tier": "flex",
+        "prompt_tokens": 1605,
+        "completion_tokens": 238,
+        "cached_tokens": 1585,
+        "seconds": 6.5113
+      },
+      {
+        "step": "answer",
+        "resolved_model": "gpt-6-luna",
+        "service_tier": "flex",
+        "prompt_tokens": 516,
+        "completion_tokens": 56,
+        "cached_tokens": 0,
+        "seconds": 2.3292
+      }
+    ],
+    "errors": [],
+    "schema_info": {
+      "full": true
+    },
+    "generated_cypher": "MATCH (p:Person {name:\"Bill Weasley\"})-[r:SIBLING_OF]-(s:Person)\nRETURN s.name AS sibling, [r] AS evidence\nORDER BY sibling",
+    "cypher": "MATCH (p:Person {name:\"Bill Weasley\"})-[r:SIBLING_OF]-(s:Person)\nRETURN s.name AS sibling, [r] AS evidence\nORDER BY sibling",
+    "rows": [
+      {
+        "sibling": "Charlie Weasley",
+        "evidence": [
+          {
+            "_rel": "SIBLING_OF",
+            "from": "Bill Weasley",
+            "to": "Charlie Weasley",
+            "source": null,
+            "inferred": true,
+            "rule": "R1",
+            "via": [
+              "Arthur Weasley",
+              "Molly Weasley"
+            ],
+            "generations": null,
+            "period": null
+          }
+        ]
+      },
+      {
+        "sibling": "Fred Weasley",
+        "evidence": [
+          {
+            "_rel": "SIBLING_OF",
+            "from": "Bill Weasley",
+            "to": "Fred Weasley",
+            "source": null,
+            "inferred": true,
+            "rule": "R1",
+            "via": [
+              "Arthur Weasley",
+              "Molly Weasley"
+            ],
+            "generations": null,
+            "period": null
+          }
+        ]
+      },
+      {
+        "sibling": "George Weasley",
+        "evidence": [
+          {
+            "_rel": "SIBLING_OF",
+            "from": "Bill Weasley",
+            "to": "George Weasley",
+            "source": null,
+            "inferred": true,
+            "rule": "R1",
+            "via": [
+              "Arthur Weasley",
+              "Molly Weasley"
+            ],
+            "generations": null,
+            "period": null
+          }
+        ]
+      },
+      {
+        "sibling": "Ginny Weasley",
+        "evidence": [
+          {
+            "_rel": "SIBLING_OF",
+            "from": "Bill Weasley",
+            "to": "Ginny Weasley",
+            "source": null,
+            "inferred": true,
+            "rule": "R1",
+            "via": [
+              "Arthur Weasley",
+              "Molly Weasley"
+            ],
+            "generations": null,
+            "period": null
+          }
+        ]
+      },
+      {
+        "sibling": "Percy Weasley",
+        "evidence": [
+          {
+            "_rel": "SIBLING_OF",
+            "from": "Bill Weasley",
+            "to": "Percy Weasley",
+            "source": null,
+            "inferred": true,
+            "rule": "R1",
+            "via": [
+              "Arthur Weasley",
+              "Molly Weasley"
+            ],
+            "generations": null,
+            "period": null
+          }
+        ]
+      },
+      {
+        "sibling": "Ron Weasley",
+        "evidence": [
+          {
+            "_rel": "SIBLING_OF",
+            "from": "Bill Weasley",
+            "to": "Ron Weasley",
+            "source": null,
+            "inferred": true,
+            "rule": "R1",
+            "via": [
+              "Arthur Weasley",
+              "Molly Weasley"
+            ],
+            "generations": null,
+            "period": null
+          }
+        ]
+      }
+    ],
+    "label": "Inferred",
+    "rules": [
+      "R1"
+    ],
+    "raw_answer": "Les frères et sœurs de Bill Weasley, limités à ce graphe, sont Charlie, Fred, George, Ginny, Percy et Ron Weasley. Selon la règle R1, ils partagent les mêmes parents : Arthur et Molly Weasley.",
+    "answer": "[Inferred (R1)] Les frères et sœurs de Bill Weasley, limités à ce graphe, sont Charlie, Fred, George, Ginny, Percy et Ron Weasley. Selon la règle R1, ils partagent les mêmes parents : Arthur et Molly Weasley.",
+    "answer_adjusted": false,
+    "wall_seconds": 8.8694,
+    "llm_seconds": 8.8405,
+    "prompt_tokens_total": 2121,
+    "completion_tokens_total": 294,
+    "cached_tokens_total": 1585,
+    "estimated_usd": 0.00010822499999999999,
+    "lang": "fr",
+    "id": "R2",
+    "type": "Relationship",
+    "gold_answer": "Bill a cinq frères, Charlie, Percy, Fred, George et Ron, et une sœur, Ginny. La règle R1 utilise leurs parents communs.",
+    "gold_provenance": "Inferred",
+    "auto_correct": true,
+    "auto_note": ""
+  },
+  {
+    "question": "Qui dirige la maison de Cedric Diggory ?",
+    "pruning": false,
+    "model": "gpt-6-luna",
+    "calls": [
+      {
+        "step": "cypher",
+        "resolved_model": "gpt-6-luna",
+        "service_tier": "flex",
+        "prompt_tokens": 1604,
+        "completion_tokens": 197,
+        "cached_tokens": 1585,
+        "seconds": 4.8648
+      },
+      {
+        "step": "answer",
+        "resolved_model": "gpt-6-luna",
+        "service_tier": "flex",
+        "prompt_tokens": 305,
+        "completion_tokens": 33,
+        "cached_tokens": 0,
+        "seconds": 4.4048
+      }
+    ],
+    "errors": [],
+    "schema_info": {
+      "full": true
+    },
+    "generated_cypher": "MATCH (p:Person {name:\"Cedric Diggory\"})-[r1:MEMBER_OF]->(h:House)<-[r2:HEAD_OF_HOUSE]-(t:Staff)\nRETURN t.name AS head, h.name AS house, [r1,r2] AS evidence",
+    "cypher": "MATCH (p:Person {name:\"Cedric Diggory\"})-[r1:MEMBER_OF]->(h:House)<-[r2:HEAD_OF_HOUSE]-(t:Staff)\nRETURN t.name AS head, h.name AS house, [r1, r2] AS evidence",
+    "rows": [
+      {
+        "head": "Pomona Sprout",
+        "house": "Hufflepuff",
+        "evidence": [
+          {
+            "_rel": "MEMBER_OF",
+            "from": "Cedric Diggory",
+            "to": "Hufflepuff",
+            "source": "P5",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "HEAD_OF_HOUSE",
+            "from": "Pomona Sprout",
+            "to": "Hufflepuff",
+            "source": "P7",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          }
+        ]
+      }
+    ],
+    "label": "Explicit",
+    "rules": [],
+    "raw_answer": "Pomona Sprout dirige la maison Hufflepuff de Cedric Diggory. Les deux liens sont explicites dans le graphe.",
+    "answer": "[Explicit] Pomona Chourave dirige la maison Poufsouff de Cedric Diggory. Les deux liens sont explicites dans le graphe.",
+    "answer_adjusted": true,
+    "wall_seconds": 9.3463,
+    "llm_seconds": 9.2696,
+    "prompt_tokens_total": 1909,
+    "completion_tokens_total": 230,
+    "cached_tokens_total": 1585,
+    "estimated_usd": 8.1625e-05,
+    "lang": "fr",
+    "id": "R3",
+    "type": "Relationship",
+    "gold_answer": "Cedric Diggory appartient à Poufsouff, la maison que dirige Pomona Chourave.",
+    "gold_provenance": "Explicit",
+    "auto_correct": true,
+    "auto_note": ""
+  },
+  {
+    "question": "Comment Teddy Lupin et Drago Malefoy sont-ils reliés si on suit uniquement les liens parent-enfant ?",
+    "pruning": false,
+    "model": "gpt-6-luna",
+    "calls": [
+      {
+        "step": "cypher",
+        "resolved_model": "gpt-6-luna",
+        "service_tier": "flex",
+        "prompt_tokens": 1645,
+        "completion_tokens": 270,
+        "cached_tokens": 0,
+        "seconds": 7.2412
+      },
+      {
+        "step": "answer",
+        "resolved_model": "gpt-6-luna",
+        "service_tier": "flex",
+        "prompt_tokens": 513,
+        "completion_tokens": 63,
+        "cached_tokens": 0,
+        "seconds": 3.3688
+      }
+    ],
+    "errors": [],
+    "schema_info": {
+      "full": true
+    },
+    "generated_cypher": "MATCH (a:Person {name:\"Teddy Lupin\"}), (b:Person {name:\"Draco Malfoy\"})\nMATCH p=shortestPath((a)-[r:CHILD_OF*1..8]-(b))\nRETURN [n IN nodes(p) | n.name] AS path, [rel IN relationships(p) | type(rel)] AS types, relationships(p) AS evidence",
+    "cypher": "MATCH (a:Person {name:\"Teddy Lupin\"}), (b:Person {name:\"Draco Malfoy\"})\nMATCH p=shortestPath((a)-[r:CHILD_OF*1..8]-(b))\nRETURN [n IN nodes(p) | n.name] AS path, [rel IN relationships(p) | type(rel)] AS types, relationships(p) AS evidence",
+    "rows": [
+      {
+        "path": [
+          "Teddy Lupin",
+          "Nymphadora Tonks",
+          "Andromeda Tonks",
+          "Cygnus Black",
+          "Narcissa Malfoy",
+          "Draco Malfoy"
+        ],
+        "types": [
+          "CHILD_OF",
+          "CHILD_OF",
+          "CHILD_OF",
+          "CHILD_OF",
+          "CHILD_OF"
+        ],
+        "evidence": [
+          {
+            "_rel": "CHILD_OF",
+            "from": "Teddy Lupin",
+            "to": "Nymphadora Tonks",
+            "source": "P13",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "CHILD_OF",
+            "from": "Nymphadora Tonks",
+            "to": "Andromeda Tonks",
+            "source": "P13",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "CHILD_OF",
+            "from": "Andromeda Tonks",
+            "to": "Cygnus Black",
+            "source": "P13",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "CHILD_OF",
+            "from": "Narcissa Malfoy",
+            "to": "Cygnus Black",
+            "source": "P13",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "CHILD_OF",
+            "from": "Draco Malfoy",
+            "to": "Narcissa Malfoy",
+            "source": "P13",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          }
+        ]
+      }
+    ],
+    "label": "Explicit",
+    "rules": [],
+    "raw_answer": "5 hops : Teddy Lupin -[CHILD_OF]-> Nymphadora Tonks -[CHILD_OF]-> Andromeda Tonks -[CHILD_OF]-> Cygnus Black <-[CHILD_OF]- Narcissa Malfoy <-[CHILD_OF]- Draco Malfoy",
+    "answer": "[Explicit] 5 liens : Teddy Lupin -[CHILD_OF]-> Nymphadora Tonks -[CHILD_OF]-> Andromeda Tonks -[CHILD_OF]-> Cygnus Black <-[CHILD_OF]- Narcissa Malefoy <-[CHILD_OF]- Drago Malefoy",
+    "answer_adjusted": true,
+    "wall_seconds": 10.6321,
+    "llm_seconds": 10.61,
+    "prompt_tokens_total": 2158,
+    "completion_tokens_total": 333,
+    "cached_tokens_total": 0,
+    "estimated_usd": 0.00019115,
+    "lang": "fr",
+    "id": "P1",
+    "type": "Path-finding",
+    "gold_answer": "Teddy Lupin → Nymphadora Tonks → Andromeda Tonks → Cygnus Black ← Narcissa Malefoy ← Drago Malefoy (5 liens CHILD_OF).",
+    "gold_provenance": "Explicit",
+    "auto_correct": true,
+    "auto_note": ""
+  },
+  {
+    "question": "Quel est le plus court chemin entre Gregory Goyle et Remus Lupin avec seulement les liens FRIEND_OF, CHILD_OF, SIBLING_OF et MARRIED_TO ?",
+    "pruning": false,
+    "model": "gpt-6-luna",
+    "calls": [
+      {
+        "step": "cypher",
+        "resolved_model": "gpt-6-luna",
+        "service_tier": "flex",
+        "prompt_tokens": 1648,
+        "completion_tokens": 164,
+        "cached_tokens": 0,
+        "seconds": 4.6526
+      },
+      {
+        "step": "answer",
+        "resolved_model": "gpt-6-luna",
+        "service_tier": "flex",
+        "prompt_tokens": 563,
+        "completion_tokens": 69,
+        "cached_tokens": 0,
+        "seconds": 5.9216
+      }
+    ],
+    "errors": [],
+    "schema_info": {
+      "full": true
+    },
+    "generated_cypher": "MATCH (a:Person {name:\"Gregory Goyle\"}), (b:Person {name:\"Remus Lupin\"})\nMATCH p=shortestPath((a)-[:FRIEND_OF|CHILD_OF|SIBLING_OF|MARRIED_TO*1..8]-(b))\nRETURN [n IN nodes(p) | n.name] AS path, [r IN relationships(p) | type(r)] AS types, relationships(p) AS evidence",
+    "cypher": "MATCH (a:Person {name:\"Gregory Goyle\"}), (b:Person {name:\"Remus Lupin\"})\nMATCH p=shortestPath((a)-[:FRIEND_OF|CHILD_OF|SIBLING_OF|MARRIED_TO*1..8]-(b))\nRETURN [n IN nodes(p) | n.name] AS path, [r IN relationships(p) | type(r)] AS types, relationships(p) AS evidence",
+    "rows": [
+      {
+        "path": [
+          "Gregory Goyle",
+          "Draco Malfoy",
+          "Narcissa Malfoy",
+          "Andromeda Tonks",
+          "Nymphadora Tonks",
+          "Remus Lupin"
+        ],
+        "types": [
+          "FRIEND_OF",
+          "CHILD_OF",
+          "SIBLING_OF",
+          "CHILD_OF",
+          "MARRIED_TO"
+        ],
+        "evidence": [
+          {
+            "_rel": "FRIEND_OF",
+            "from": "Draco Malfoy",
+            "to": "Gregory Goyle",
+            "source": "P10",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "CHILD_OF",
+            "from": "Draco Malfoy",
+            "to": "Narcissa Malfoy",
+            "source": "P13",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "SIBLING_OF",
+            "from": "Andromeda Tonks",
+            "to": "Narcissa Malfoy",
+            "source": null,
+            "inferred": true,
+            "rule": "R1",
+            "via": [
+              "Cygnus Black"
+            ],
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "CHILD_OF",
+            "from": "Nymphadora Tonks",
+            "to": "Andromeda Tonks",
+            "source": "P13",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "MARRIED_TO",
+            "from": "Remus Lupin",
+            "to": "Nymphadora Tonks",
+            "source": "P13",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          }
+        ]
+      }
+    ],
+    "label": "Explicit + Inferred",
+    "rules": [
+      "R1"
+    ],
+    "raw_answer": "5 liens : Gregory Goyle -[FRIEND_OF]- Draco Malfoy -[CHILD_OF]-> Narcissa Malfoy -[SIBLING_OF, R1]- Andromeda Tonks <-[CHILD_OF]- Nymphadora Tonks -[MARRIED_TO]- Remus Lupin",
+    "answer": "[Explicit + Inferred (R1)] 5 liens : Gregory Goyle -[FRIEND_OF]- Drago Malefoy -[CHILD_OF]-> Narcissa Malefoy -[SIBLING_OF, R1]- Andromeda Tonks <-[CHILD_OF]- Nymphadora Tonks -[MARRIED_TO]- Remus Lupin",
+    "answer_adjusted": true,
+    "wall_seconds": 10.6243,
+    "llm_seconds": 10.5742,
+    "prompt_tokens_total": 2211,
+    "completion_tokens_total": 233,
+    "cached_tokens_total": 0,
+    "estimated_usd": 0.00016880000000000004,
+    "lang": "fr",
+    "id": "P2",
+    "type": "Path-finding",
+    "gold_answer": "Gregory Goyle – FRIEND_OF – Drago Malefoy – CHILD_OF – Narcissa Malefoy – SIBLING_OF (déduction R1) – Andromeda Tonks – CHILD_OF – Nymphadora Tonks – MARRIED_TO – Remus Lupin (5 liens).",
+    "gold_provenance": "Explicit + Inferred",
+    "auto_correct": true,
+    "auto_note": ""
+  },
+  {
+    "question": "Quelle est la plus courte chaîne de liens d’amitié, de mariage et de parrainage entre Ginny Weasley et Lily Potter ?",
+    "pruning": false,
+    "model": "gpt-6-luna",
+    "calls": [
+      {
+        "step": "cypher",
+        "resolved_model": "gpt-6-luna",
+        "service_tier": "flex",
+        "prompt_tokens": 1638,
+        "completion_tokens": 246,
+        "cached_tokens": 0,
+        "seconds": 5.5568
+      },
+      {
+        "step": "answer",
+        "resolved_model": "gpt-6-luna",
+        "service_tier": "flex",
+        "prompt_tokens": 462,
+        "completion_tokens": 48,
+        "cached_tokens": 0,
+        "seconds": 6.327
+      }
+    ],
+    "errors": [],
+    "schema_info": {
+      "full": true
+    },
+    "generated_cypher": "MATCH (a:Person {name:\"Ginny Weasley\"}), (b:Person {name:\"Lily Potter\"})\nMATCH p=shortestPath((a)-[:FRIEND_OF|GODFATHER_OF|MARRIED_TO*1..8]-(b))\nRETURN [n IN nodes(p) | n.name] AS path, [r IN relationships(p) | type(r)] AS types, relationships(p) AS evidence",
+    "cypher": "MATCH (a:Person {name:\"Ginny Weasley\"}), (b:Person {name:\"Lily Potter\"})\nMATCH p=shortestPath((a)-[:FRIEND_OF|GODFATHER_OF|MARRIED_TO*1..8]-(b))\nRETURN [n IN nodes(p) | n.name] AS path, [r IN relationships(p) | type(r)] AS types, relationships(p) AS evidence",
+    "rows": [
+      {
+        "path": [
+          "Ginny Weasley",
+          "Harry Potter",
+          "Sirius Black",
+          "James Potter",
+          "Lily Potter"
+        ],
+        "types": [
+          "MARRIED_TO",
+          "GODFATHER_OF",
+          "FRIEND_OF",
+          "MARRIED_TO"
+        ],
+        "evidence": [
+          {
+            "_rel": "MARRIED_TO",
+            "from": "Harry Potter",
+            "to": "Ginny Weasley",
+            "source": "P12",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "GODFATHER_OF",
+            "from": "Sirius Black",
+            "to": "Harry Potter",
+            "source": "P11",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "FRIEND_OF",
+            "from": "James Potter",
+            "to": "Sirius Black",
+            "source": "P11",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "MARRIED_TO",
+            "from": "James Potter",
+            "to": "Lily Potter",
+            "source": "P11",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          }
+        ]
+      }
+    ],
+    "label": "Explicit",
+    "rules": [],
+    "raw_answer": "4 liens : Ginny Weasley -[MARRIED_TO]- Harry Potter <-[GODFATHER_OF]- Sirius Black -[FRIEND_OF]- James Potter -[MARRIED_TO]- Lily Potter",
+    "answer": "[Explicit] 4 liens : Ginny Weasley -[MARRIED_TO]- Harry Potter <-[GODFATHER_OF]- Sirius Black -[FRIEND_OF]- James Potter -[MARRIED_TO]- Lily Potter",
+    "answer_adjusted": false,
+    "wall_seconds": 12.0432,
+    "llm_seconds": 11.8838,
+    "prompt_tokens_total": 2100,
+    "completion_tokens_total": 294,
+    "cached_tokens_total": 0,
+    "estimated_usd": 0.0001785,
+    "lang": "fr",
+    "id": "P3",
+    "type": "Path-finding",
+    "gold_answer": "Ginny Weasley – MARRIED_TO – Harry Potter – GODFATHER_OF – Sirius Black – FRIEND_OF – James Potter – MARRIED_TO – Lily Potter (4 liens).",
+    "gold_provenance": "Explicit",
+    "auto_correct": true,
+    "auto_note": ""
+  },
+  {
+    "question": "D’après le graphe enrichi, qui a enseigné la défense contre les forces du Mal ?",
+    "pruning": false,
+    "model": "gpt-6-luna",
+    "calls": [
+      {
+        "step": "cypher",
+        "resolved_model": "gpt-6-luna",
+        "service_tier": "flex",
+        "prompt_tokens": 1628,
+        "completion_tokens": 130,
+        "cached_tokens": 0,
+        "seconds": 5.1343
+      },
+      {
+        "step": "answer",
+        "resolved_model": "gpt-6-luna",
+        "service_tier": "flex",
+        "prompt_tokens": 464,
+        "completion_tokens": 46,
+        "cached_tokens": 0,
+        "seconds": 1.8705
+      }
+    ],
+    "errors": [],
+    "schema_info": {
+      "full": true
+    },
+    "generated_cypher": "MATCH (t:Staff)-[r:TEACHES]->(s:Subject {name:\"Defence Against the Dark Arts\"})\nRETURN t.name AS teacher, s.name AS subject, [r] AS evidence",
+    "cypher": "MATCH (t:Staff)-[r:TEACHES]->(s:Subject {name:\"Defence Against the Dark Arts\"})\nRETURN t.name AS teacher, s.name AS subject, [r] AS evidence",
+    "rows": [
+      {
+        "teacher": "Remus Lupin",
+        "subject": "Defence Against the Dark Arts",
+        "evidence": [
+          {
+            "_rel": "TEACHES",
+            "from": "Remus Lupin",
+            "to": "Defence Against the Dark Arts",
+            "source": "P8",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          }
+        ]
+      },
+      {
+        "teacher": "Gilderoy Lockhart",
+        "subject": "Defence Against the Dark Arts",
+        "evidence": [
+          {
+            "_rel": "TEACHES",
+            "from": "Gilderoy Lockhart",
+            "to": "Defence Against the Dark Arts",
+            "source": "P8",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          }
+        ]
+      },
+      {
+        "teacher": "Severus Snape",
+        "subject": "Defence Against the Dark Arts",
+        "evidence": [
+          {
+            "_rel": "TEACHES",
+            "from": "Severus Snape",
+            "to": "Defence Against the Dark Arts",
+            "source": "P8",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          }
+        ]
+      },
+      {
+        "teacher": "Dolores Umbridge",
+        "subject": "Defence Against the Dark Arts",
+        "evidence": [
+          {
+            "_rel": "TEACHES",
+            "from": "Dolores Umbridge",
+            "to": "Defence Against the Dark Arts",
+            "source": "P8",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          }
+        ]
+      },
+      {
+        "teacher": "Quirinus Quirrell",
+        "subject": "Defence Against the Dark Arts",
+        "evidence": [
+          {
+            "_rel": "TEACHES",
+            "from": "Quirinus Quirrell",
+            "to": "Defence Against the Dark Arts",
+            "source": "P8",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          }
+        ]
+      }
+    ],
+    "label": "Explicit",
+    "rules": [],
+    "raw_answer": "Dans ce graphe, Remus Lupin, Gilderoy Lockhart, Severus Snape, Dolores Umbridge et Quirinus Quirrell ont enseigné la défense contre les forces du Mal.",
+    "answer": "[Explicit] Dans ce graphe, Remus Lupin, Gilderoy Lockhart, Severus Rogue, Dolores Ombrage et Quirinus Quirrell ont enseigné la défense contre les forces du Mal.",
+    "answer_adjusted": true,
+    "wall_seconds": 7.1183,
+    "llm_seconds": 7.0048,
+    "prompt_tokens_total": 2092,
+    "completion_tokens_total": 176,
+    "cached_tokens_total": 0,
+    "estimated_usd": 0.0001486,
+    "lang": "fr",
+    "id": "L1",
+    "type": "Listing",
+    "gold_answer": "Gilderoy Lockhart, Quirinus Quirrell, Remus Lupin, Severus Rogue et Dolores Ombrage.",
+    "gold_provenance": "Explicit",
+    "auto_correct": true,
+    "auto_note": ""
+  },
+  {
+    "question": "Quels membres de l’Armée de Dumbledore font partie de Serdaigle dans le graphe enrichi ?",
+    "pruning": false,
+    "model": "gpt-6-luna",
+    "calls": [
+      {
+        "step": "cypher",
+        "resolved_model": "gpt-6-luna",
+        "service_tier": "flex",
+        "prompt_tokens": 1642,
+        "completion_tokens": 156,
+        "cached_tokens": 0,
+        "seconds": 4.3708
+      },
+      {
+        "step": "answer",
+        "resolved_model": "gpt-6-luna",
+        "service_tier": "flex",
+        "prompt_tokens": 497,
+        "completion_tokens": 42,
+        "cached_tokens": 0,
+        "seconds": 4.2514
+      }
+    ],
+    "errors": [],
+    "schema_info": {
+      "full": true
+    },
+    "generated_cypher": "MATCH (p:Person)-[m:MEMBER_OF]->(h:House), (p)-[b:BELONGS_TO]->(:Organization {name:\"Dumbledore's Army\"})\nWHERE h.name = \"Ravenclaw\"\nRETURN p.name AS member, h.name AS house, [m,b] AS evidence\nORDER BY member",
+    "cypher": "MATCH (p:Person)-[m:MEMBER_OF]->(h:House), (p)-[b:BELONGS_TO]->(:Organization {name:\"Dumbledore's Army\"})\nWHERE h.name = \"Ravenclaw\"\nRETURN p.name AS member, h.name AS house, [m, b] AS evidence\nORDER BY member",
+    "rows": [
+      {
+        "member": "Cho Chang",
+        "house": "Ravenclaw",
+        "evidence": [
+          {
+            "_rel": "MEMBER_OF",
+            "from": "Cho Chang",
+            "to": "Ravenclaw",
+            "source": "P4",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "BELONGS_TO",
+            "from": "Cho Chang",
+            "to": "Dumbledore's Army",
+            "source": "P10",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          }
+        ]
+      },
+      {
+        "member": "Luna Lovegood",
+        "house": "Ravenclaw",
+        "evidence": [
+          {
+            "_rel": "MEMBER_OF",
+            "from": "Luna Lovegood",
+            "to": "Ravenclaw",
+            "source": "P4",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "BELONGS_TO",
+            "from": "Luna Lovegood",
+            "to": "Dumbledore's Army",
+            "source": "P10",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          }
+        ]
+      },
+      {
+        "member": "Padma Patil",
+        "house": "Ravenclaw",
+        "evidence": [
+          {
+            "_rel": "MEMBER_OF",
+            "from": "Padma Patil",
+            "to": "Ravenclaw",
+            "source": "P9",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "BELONGS_TO",
+            "from": "Padma Patil",
+            "to": "Dumbledore's Army",
+            "source": "P10",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          }
+        ]
+      },
+      {
+        "member": "Terry Boot",
+        "house": "Ravenclaw",
+        "evidence": [
+          {
+            "_rel": "MEMBER_OF",
+            "from": "Terry Boot",
+            "to": "Ravenclaw",
+            "source": "P9",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "BELONGS_TO",
+            "from": "Terry Boot",
+            "to": "Dumbledore's Army",
+            "source": "P10",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          }
+        ]
+      }
+    ],
+    "label": "Explicit",
+    "rules": [],
+    "raw_answer": "Les membres de l’Armée de Dumbledore appartenant à Serdaigle dans ce graphe sont Cho Chang, Luna Lovegood, Padma Patil et Terry Boot.",
+    "answer": "[Explicit] Les membres de l’Armée de Dumbledore appartenant à Serdaigle dans ce graphe sont Cho Chang, Luna Lovegood, Padma Patil et Terry Boot.",
+    "answer_adjusted": false,
+    "wall_seconds": 8.7386,
+    "llm_seconds": 8.6222,
+    "prompt_tokens_total": 2139,
+    "completion_tokens_total": 198,
+    "cached_tokens_total": 0,
+    "estimated_usd": 0.00015645,
+    "lang": "fr",
+    "id": "L2",
+    "type": "Listing",
+    "gold_answer": "Il s’agit de Cho Chang, Luna Lovegood, Padma Patil et Terry Boot.",
+    "gold_provenance": "Explicit",
+    "auto_correct": true,
+    "auto_note": ""
+  },
+  {
+    "question": "Dans le graphe enrichi, quels membres de l’Ordre du Phénix sont aussi des Mangemorts ?",
+    "pruning": false,
+    "model": "gpt-6-luna",
+    "calls": [
+      {
+        "step": "cypher",
+        "resolved_model": "gpt-6-luna",
+        "service_tier": "flex",
+        "prompt_tokens": 1640,
+        "completion_tokens": 202,
+        "cached_tokens": 0,
+        "seconds": 2.779
+      },
+      {
+        "step": "answer",
+        "resolved_model": "gpt-6-luna",
+        "service_tier": "flex",
+        "prompt_tokens": 369,
+        "completion_tokens": 27,
+        "cached_tokens": 0,
+        "seconds": 6.5547
+      }
+    ],
+    "errors": [],
+    "schema_info": {
+      "full": true
+    },
+    "generated_cypher": "MATCH (p:Person)-[r1:BELONGS_TO]->(o1:Organization {name:\"Order of the Phoenix\"})\nMATCH (p)-[r2:BELONGS_TO]->(o2:Organization {name:\"Death Eaters\"})\nRETURN p.name AS person, [r1,r2] AS evidence",
+    "cypher": "MATCH (p:Person)-[r1:BELONGS_TO]->(o1:Organization {name:\"Order of the Phoenix\"})\nMATCH (p)-[r2:BELONGS_TO]->(o2:Organization {name:\"Death Eaters\"})\nRETURN p.name AS person, [r1, r2] AS evidence",
+    "rows": [
+      {
+        "person": "Severus Snape",
+        "evidence": [
+          {
+            "_rel": "BELONGS_TO",
+            "from": "Severus Snape",
+            "to": "Order of the Phoenix",
+            "source": "P14",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "BELONGS_TO",
+            "from": "Severus Snape",
+            "to": "Death Eaters",
+            "source": "P14",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          }
+        ]
+      },
+      {
+        "person": "Peter Pettigrew",
+        "evidence": [
+          {
+            "_rel": "BELONGS_TO",
+            "from": "Peter Pettigrew",
+            "to": "Order of the Phoenix",
+            "source": "P11",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "BELONGS_TO",
+            "from": "Peter Pettigrew",
+            "to": "Death Eaters",
+            "source": "P11",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          }
+        ]
+      }
+    ],
+    "label": "Explicit",
+    "rules": [],
+    "raw_answer": "Severus Snape et Peter Pettigrew. Les deux appartenances sont explicites dans ce graphe.",
+    "answer": "[Explicit] Severus Rogue et Peter Pettigrow. Les deux appartenances sont explicites dans ce graphe.",
+    "answer_adjusted": true,
+    "wall_seconds": 9.9153,
+    "llm_seconds": 9.3337,
+    "prompt_tokens_total": 2009,
+    "completion_tokens_total": 229,
+    "cached_tokens_total": 0,
+    "estimated_usd": 0.00015769999999999998,
+    "lang": "fr",
+    "id": "L3",
+    "type": "Listing",
+    "gold_answer": "Il s’agit de Severus Rogue et Peter Pettigrow.",
+    "gold_provenance": "Explicit",
+    "auto_correct": true,
+    "auto_note": ""
+  },
+  {
+    "question": "Dans le graphe enrichi, quelle maison compte le plus de membres de l’Armée de Dumbledore, Gryffondor ou Poufsouff ?",
+    "pruning": false,
+    "model": "gpt-6-luna",
+    "calls": [
+      {
+        "step": "cypher",
+        "resolved_model": "gpt-6-luna",
+        "service_tier": "flex",
+        "prompt_tokens": 1662,
+        "completion_tokens": 159,
+        "cached_tokens": 0,
+        "seconds": 5.024
+      },
+      {
+        "step": "answer",
+        "resolved_model": "gpt-6-luna",
+        "service_tier": "flex",
+        "prompt_tokens": 899,
+        "completion_tokens": 56,
+        "cached_tokens": 0,
+        "seconds": 7.3938
+      }
+    ],
+    "errors": [],
+    "schema_info": {
+      "full": true
+    },
+    "generated_cypher": "MATCH (p:Person)-[m:MEMBER_OF]->(h:House), (p)-[b:BELONGS_TO]->(:Organization {name:\"Dumbledore's Army\"})\nWHERE h.name IN [\"Gryffindor\",\"Hufflepuff\"]\nRETURN h.name AS house, count(DISTINCT p) AS members, collect(m) + collect(b) AS evidence\nORDER BY members DESC",
+    "cypher": "MATCH (p:Person)-[m:MEMBER_OF]->(h:House), (p)-[b:BELONGS_TO]->(:Organization {name:\"Dumbledore's Army\"})\nWHERE h.name IN [\"Gryffindor\",\"Hufflepuff\"]\nRETURN h.name AS house, count(DISTINCT p) AS members, collect(m) + collect(b) AS evidence\nORDER BY members DESC",
+    "rows": [
+      {
+        "house": "Gryffindor",
+        "members": 11,
+        "evidence": [
+          {
+            "_rel": "MEMBER_OF",
+            "from": "Dean Thomas",
+            "to": "Gryffindor",
+            "source": "P9",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "MEMBER_OF",
+            "from": "Hermione Granger",
+            "to": "Gryffindor",
+            "source": "P1",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "MEMBER_OF",
+            "from": "Fred Weasley",
+            "to": "Gryffindor",
+            "source": "P2",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "MEMBER_OF",
+            "from": "Harry Potter",
+            "to": "Gryffindor",
+            "source": "P1",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "MEMBER_OF",
+            "from": "Neville Longbottom",
+            "to": "Gryffindor",
+            "source": "P1",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "MEMBER_OF",
+            "from": "George Weasley",
+            "to": "Gryffindor",
+            "source": "P2",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "MEMBER_OF",
+            "from": "Parvati Patil",
+            "to": "Gryffindor",
+            "source": "P9",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "MEMBER_OF",
+            "from": "Ron Weasley",
+            "to": "Gryffindor",
+            "source": "P1",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "MEMBER_OF",
+            "from": "Ginny Weasley",
+            "to": "Gryffindor",
+            "source": "P2",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "MEMBER_OF",
+            "from": "Seamus Finnigan",
+            "to": "Gryffindor",
+            "source": "P9",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "MEMBER_OF",
+            "from": "Lee Jordan",
+            "to": "Gryffindor",
+            "source": "P10",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "BELONGS_TO",
+            "from": "Dean Thomas",
+            "to": "Dumbledore's Army",
+            "source": "P10",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "BELONGS_TO",
+            "from": "Hermione Granger",
+            "to": "Dumbledore's Army",
+            "source": "P10",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "BELONGS_TO",
+            "from": "Fred Weasley",
+            "to": "Dumbledore's Army",
+            "source": "P10",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "BELONGS_TO",
+            "from": "Harry Potter",
+            "to": "Dumbledore's Army",
+            "source": "P10",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "BELONGS_TO",
+            "from": "Neville Longbottom",
+            "to": "Dumbledore's Army",
+            "source": "P10",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "BELONGS_TO",
+            "from": "George Weasley",
+            "to": "Dumbledore's Army",
+            "source": "P10",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "BELONGS_TO",
+            "from": "Parvati Patil",
+            "to": "Dumbledore's Army",
+            "source": "P10",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "BELONGS_TO",
+            "from": "Ron Weasley",
+            "to": "Dumbledore's Army",
+            "source": "P10",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "BELONGS_TO",
+            "from": "Ginny Weasley",
+            "to": "Dumbledore's Army",
+            "source": "P10",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "BELONGS_TO",
+            "from": "Seamus Finnigan",
+            "to": "Dumbledore's Army",
+            "source": "P10",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "BELONGS_TO",
+            "from": "Lee Jordan",
+            "to": "Dumbledore's Army",
+            "source": "P10",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          }
+        ]
+      },
+      {
+        "house": "Hufflepuff",
+        "members": 5,
+        "evidence": [
+          {
+            "_rel": "MEMBER_OF",
+            "from": "Nymphadora Tonks",
+            "to": "Hufflepuff",
+            "source": "P13",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "MEMBER_OF",
+            "from": "Susan Bones",
+            "to": "Hufflepuff",
+            "source": "P9",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "MEMBER_OF",
+            "from": "Ernie Macmillan",
+            "to": "Hufflepuff",
+            "source": "P9",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "MEMBER_OF",
+            "from": "Hannah Abbott",
+            "to": "Hufflepuff",
+            "source": "P9",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "MEMBER_OF",
+            "from": "Justin Finch-Fletchley",
+            "to": "Hufflepuff",
+            "source": "P5",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "BELONGS_TO",
+            "from": "Nymphadora Tonks",
+            "to": "Dumbledore's Army",
+            "source": "wikidata",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "BELONGS_TO",
+            "from": "Susan Bones",
+            "to": "Dumbledore's Army",
+            "source": "P10",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "BELONGS_TO",
+            "from": "Ernie Macmillan",
+            "to": "Dumbledore's Army",
+            "source": "P10",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "BELONGS_TO",
+            "from": "Hannah Abbott",
+            "to": "Dumbledore's Army",
+            "source": "P10",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "BELONGS_TO",
+            "from": "Justin Finch-Fletchley",
+            "to": "Dumbledore's Army",
+            "source": "P10",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          }
+        ]
+      }
+    ],
+    "label": "Explicit + Wikidata",
+    "rules": [],
+    "raw_answer": "Gryffondor compte le plus de membres de l’Armée de Dumbledore dans ce graphe : 11, contre 5 pour Poufsouff. Wikidata fournit une preuve d’appartenance pour Nymphadora Tonks.",
+    "answer": "[Explicit + Wikidata] Nombre de membres par maison dans le graphe : Gryffondor (11), Poufsouff (5). Gryffondor compte le plus de membres. Appartenances indiquées par Wikidata : Nymphadora Tonks → Armée de Dumbledore.",
+    "answer_adjusted": true,
+    "wall_seconds": 12.5744,
+    "llm_seconds": 12.4178,
+    "prompt_tokens_total": 2561,
+    "completion_tokens_total": 215,
+    "cached_tokens_total": 0,
+    "estimated_usd": 0.0001818,
+    "lang": "fr",
+    "id": "C1",
+    "type": "Comparison",
+    "gold_answer": "Gryffondor compte 11 membres et Poufsouff en compte 5. L’appartenance de Nymphadora Tonks à l’Armée vient de Wikidata.",
+    "gold_provenance": "Explicit + Wikidata",
+    "auto_correct": true,
+    "auto_note": ""
+  },
+  {
+    "question": "Qui est entré à Poudlard en premier, Cho Chang ou Cedric Diggory ?",
+    "pruning": false,
+    "model": "gpt-6-luna",
+    "calls": [
+      {
+        "step": "cypher",
+        "resolved_model": "gpt-6-luna",
+        "service_tier": "flex",
+        "prompt_tokens": 1623,
+        "completion_tokens": 95,
+        "cached_tokens": 1594,
+        "seconds": 2.8056
+      },
+      {
+        "step": "answer",
+        "resolved_model": "gpt-6-luna",
+        "service_tier": "flex",
+        "prompt_tokens": 282,
+        "completion_tokens": 34,
+        "cached_tokens": 0,
+        "seconds": 2.6654
+      }
+    ],
+    "errors": [],
+    "schema_info": {
+      "full": true
+    },
+    "generated_cypher": "MATCH (p:Student)\nWHERE p.name IN [\"Cho Chang\", \"Cedric Diggory\"]\nRETURN p.name AS student, p.entry_year AS entry_year, [] AS evidence\nORDER BY entry_year ASC",
+    "cypher": "MATCH (p:Student)\nWHERE p.name IN [\"Cho Chang\", \"Cedric Diggory\"]\nRETURN p.name AS student, p.entry_year AS entry_year, [] AS evidence\nORDER BY entry_year ASC",
+    "rows": [
+      {
+        "student": "Cedric Diggory",
+        "entry_year": 1989,
+        "evidence": []
+      },
+      {
+        "student": "Cho Chang",
+        "entry_year": 1990,
+        "evidence": []
+      }
+    ],
+    "label": "Explicit",
+    "rules": [],
+    "raw_answer": "Cedric Diggory est entré à Poudlard en premier, en 1989. Cho Chang est entrée en 1990.",
+    "answer": "[Explicit] Cedric Diggory a commencé en 1989, avant Cho Chang (1990).",
+    "answer_adjusted": true,
+    "wall_seconds": 5.486,
+    "llm_seconds": 5.471,
+    "prompt_tokens_total": 1905,
+    "completion_tokens_total": 129,
+    "cached_tokens_total": 1594,
+    "estimated_usd": 5.577e-05,
+    "lang": "fr",
+    "id": "C2",
+    "type": "Comparison",
+    "gold_answer": "Cedric Diggory est entré en 1989, avant Cho Chang en 1990.",
+    "gold_provenance": "Explicit",
+    "auto_correct": true,
+    "auto_note": ""
+  },
+  {
+    "question": "Dans le graphe enrichi, combien de Mangemorts appartiennent à Serpentard et à Gryffondor ?",
+    "pruning": false,
+    "model": "gpt-6-luna",
+    "calls": [
+      {
+        "step": "cypher",
+        "resolved_model": "gpt-6-luna",
+        "service_tier": "flex",
+        "prompt_tokens": 1647,
+        "completion_tokens": 243,
+        "cached_tokens": 0,
+        "seconds": 7.4057
+      },
+      {
+        "step": "answer",
+        "resolved_model": "gpt-6-luna",
+        "service_tier": "flex",
+        "prompt_tokens": 613,
+        "completion_tokens": 56,
+        "cached_tokens": 0,
+        "seconds": 6.6155
+      }
+    ],
+    "errors": [],
+    "schema_info": {
+      "full": true
+    },
+    "generated_cypher": "MATCH (p:Person)-[m:MEMBER_OF]->(h:House), (p)-[b:BELONGS_TO]->(o:Organization {name:\"Death Eaters\"})\nWHERE h.name IN [\"Slytherin\", \"Gryffindor\"]\nRETURN h.name AS house, count(DISTINCT p) AS members, collect(m) + collect(b) AS evidence\nORDER BY house",
+    "cypher": "MATCH (p:Person)-[m:MEMBER_OF]->(h:House), (p)-[b:BELONGS_TO]->(o:Organization {name:\"Death Eaters\"})\nWHERE h.name IN [\"Slytherin\", \"Gryffindor\"]\nRETURN h.name AS house, count(DISTINCT p) AS members, collect(m) + collect(b) AS evidence\nORDER BY house",
+    "rows": [
+      {
+        "house": "Gryffindor",
+        "members": 1,
+        "evidence": [
+          {
+            "_rel": "MEMBER_OF",
+            "from": "Peter Pettigrew",
+            "to": "Gryffindor",
+            "source": "P11",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "BELONGS_TO",
+            "from": "Peter Pettigrew",
+            "to": "Death Eaters",
+            "source": "P11",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          }
+        ]
+      },
+      {
+        "house": "Slytherin",
+        "members": 7,
+        "evidence": [
+          {
+            "_rel": "MEMBER_OF",
+            "from": "Bellatrix Lestrange",
+            "to": "Slytherin",
+            "source": "P13",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "MEMBER_OF",
+            "from": "Lucius Malfoy",
+            "to": "Slytherin",
+            "source": "P13",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "MEMBER_OF",
+            "from": "Regulus Black",
+            "to": "Slytherin",
+            "source": "P13",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "MEMBER_OF",
+            "from": "Severus Snape",
+            "to": "Slytherin",
+            "source": "P7",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "MEMBER_OF",
+            "from": "Draco Malfoy",
+            "to": "Slytherin",
+            "source": "P3",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "MEMBER_OF",
+            "from": "Lord Voldemort",
+            "to": "Slytherin",
+            "source": "P6",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "MEMBER_OF",
+            "from": "Narcissa Malfoy",
+            "to": "Slytherin",
+            "source": "P13",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "BELONGS_TO",
+            "from": "Bellatrix Lestrange",
+            "to": "Death Eaters",
+            "source": "P13",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "BELONGS_TO",
+            "from": "Lucius Malfoy",
+            "to": "Death Eaters",
+            "source": "P13",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "BELONGS_TO",
+            "from": "Regulus Black",
+            "to": "Death Eaters",
+            "source": "P13",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "BELONGS_TO",
+            "from": "Severus Snape",
+            "to": "Death Eaters",
+            "source": "P14",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "BELONGS_TO",
+            "from": "Draco Malfoy",
+            "to": "Death Eaters",
+            "source": "P13",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "BELONGS_TO",
+            "from": "Lord Voldemort",
+            "to": "Death Eaters",
+            "source": "wikidata",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          },
+          {
+            "_rel": "BELONGS_TO",
+            "from": "Narcissa Malfoy",
+            "to": "Death Eaters",
+            "source": "wikidata",
+            "inferred": false,
+            "rule": null,
+            "via": null,
+            "generations": null,
+            "period": null
+          }
+        ]
+      }
+    ],
+    "label": "Explicit + Wikidata",
+    "rules": [],
+    "raw_answer": "Dans ce graphe, **1 Mangemort** appartient à Gryffondor et **7** à Serpentard. Les liens de Lord Voldemort et Narcissa Malfoy avec les Mangemorts sont étayés par Wikidata.",
+    "answer": "[Explicit + Wikidata] Nombre de membres par maison dans le graphe : Serpentard (7), Gryffondor (1). Serpentard compte le plus de membres. Appartenances indiquées par Wikidata : Lord Voldemort → Mangemorts, Narcissa Malefoy → Mangemorts.",
+    "answer_adjusted": true,
+    "wall_seconds": 14.1763,
+    "llm_seconds": 14.0212,
+    "prompt_tokens_total": 2260,
+    "completion_tokens_total": 299,
+    "cached_tokens_total": 0,
+    "estimated_usd": 0.00018775000000000004,
+    "lang": "fr",
+    "id": "C3",
+    "type": "Comparison",
+    "gold_answer": "Serpentard en compte 7 et Gryffondor un seul, Peter Pettigrow. Les données sur l’appartenance de Lord Voldemort et de Narcissa Malefoy aux Mangemorts viennent de Wikidata.",
+    "gold_provenance": "Explicit + Wikidata",
+    "auto_correct": true,
+    "auto_note": ""
+  }
+]

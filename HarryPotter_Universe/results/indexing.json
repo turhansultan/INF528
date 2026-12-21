@@ -1,0 +1,478 @@
+{
+ "warmup": 30,
+ "runs": {
+  "graph": 300,
+  "scaled": 100
+ },
+ "synthetic_nodes": 100000,
+ "graph_before": {
+  "Q_name_lookup": {
+   "query": "MATCH (p:Person {name: 'Severus Snape'}) RETURN p.name AS name, p.wikidata_id AS qid",
+   "db_hits": 128,
+   "rows": 1,
+   "estimated_rows": 3.2,
+   "start_operators": [
+    "NodeByLabelScan"
+   ],
+   "plan": [
+    "ProduceResults",
+    "  Projection",
+    "    Filter",
+    "      NodeByLabelScan"
+   ],
+   "median_ms": 0.77,
+   "p95_ms": 1.034
+  },
+  "Q_two_hop": {
+   "query": "MATCH (c:Person {name: 'Cedric Diggory'})-[:MEMBER_OF]->(h:House)<-[:HEAD_OF_HOUSE]-(t:Person) RETURN t.name AS head",
+   "db_hits": 208,
+   "rows": 1,
+   "estimated_rows": 1.5,
+   "start_operators": [
+    "DirectedRelationshipTypeScan"
+   ],
+   "plan": [
+    "ProduceResults",
+    "  Projection",
+    "    Filter",
+    "      Expand(All)",
+    "        Filter",
+    "          DirectedRelationshipTypeScan"
+   ],
+   "median_ms": 0.571,
+   "p95_ms": 0.822
+  },
+  "Q_shortest_path": {
+   "query": "MATCH (a:Person {name: 'Teddy Lupin'}), (b:Person {name: 'Draco Malfoy'}) MATCH p = shortestPath((a)-[:CHILD_OF*..8]-(b)) RETURN length(p) AS hops",
+   "db_hits": 333,
+   "rows": 1,
+   "estimated_rows": 9.9,
+   "start_operators": [
+    "NodeByLabelScan"
+   ],
+   "plan": [
+    "ProduceResults",
+    "  Projection",
+    "    ShortestPath",
+    "      CartesianProduct",
+    "        Filter",
+    "          NodeByLabelScan",
+    "        Filter",
+    "          NodeByLabelScan"
+   ],
+   "median_ms": 0.547,
+   "p95_ms": 0.865
+  },
+  "Q_org_members": {
+   "query": "MATCH (p:Person)-[:BELONGS_TO]->(o:Organization {name: \"Dumbledore's Army\"}) RETURN count(p) AS members",
+   "db_hits": 53,
+   "rows": 1,
+   "estimated_rows": 1.0,
+   "start_operators": [
+    "NodeByLabelScan"
+   ],
+   "plan": [
+    "ProduceResults",
+    "  EagerAggregation",
+    "    Filter",
+    "      Expand(All)",
+    "        Filter",
+    "          NodeByLabelScan"
+   ],
+   "median_ms": 0.412,
+   "p95_ms": 0.596
+  },
+  "Q_year_range": {
+   "query": "MATCH (s:Student) WHERE s.entry_year < 1990 RETURN s.name AS name ORDER BY name",
+   "db_hits": 61,
+   "rows": 6,
+   "estimated_rows": 8.1,
+   "start_operators": [
+    "NodeByLabelScan"
+   ],
+   "plan": [
+    "ProduceResults",
+    "  Sort",
+    "    Projection",
+    "      Filter",
+    "        NodeByLabelScan"
+   ],
+   "median_ms": 0.484,
+   "p95_ms": 0.718
+  }
+ },
+ "graph_after": {
+  "Q_name_lookup": {
+   "query": "MATCH (p:Person {name: 'Severus Snape'}) RETURN p.name AS name, p.wikidata_id AS qid",
+   "db_hits": 3,
+   "rows": 1,
+   "estimated_rows": 1.0,
+   "start_operators": [
+    "NodeIndexSeek"
+   ],
+   "plan": [
+    "ProduceResults",
+    "  Projection",
+    "    NodeIndexSeek"
+   ],
+   "median_ms": 0.453,
+   "p95_ms": 0.645
+  },
+  "Q_two_hop": {
+   "query": "MATCH (c:Person {name: 'Cedric Diggory'})-[:MEMBER_OF]->(h:House)<-[:HEAD_OF_HOUSE]-(t:Person) RETURN t.name AS head",
+   "db_hits": 24,
+   "rows": 1,
+   "estimated_rows": 0.5,
+   "start_operators": [
+    "NodeIndexSeek"
+   ],
+   "plan": [
+    "ProduceResults",
+    "  Projection",
+    "    Filter",
+    "      Expand(All)",
+    "        Filter",
+    "          Expand(All)",
+    "            NodeIndexSeek"
+   ],
+   "median_ms": 0.354,
+   "p95_ms": 0.47
+  },
+  "Q_shortest_path": {
+   "query": "MATCH (a:Person {name: 'Teddy Lupin'}), (b:Person {name: 'Draco Malfoy'}) MATCH p = shortestPath((a)-[:CHILD_OF*..8]-(b)) RETURN length(p) AS hops",
+   "db_hits": 83,
+   "rows": 1,
+   "estimated_rows": 1.0,
+   "start_operators": [
+    "NodeIndexSeek"
+   ],
+   "plan": [
+    "ProduceResults",
+    "  Projection",
+    "    ShortestPath",
+    "      CartesianProduct",
+    "        NodeIndexSeek",
+    "        NodeIndexSeek"
+   ],
+   "median_ms": 0.379,
+   "p95_ms": 0.514
+  },
+  "Q_org_members": {
+   "query": "MATCH (p:Person)-[:BELONGS_TO]->(o:Organization {name: \"Dumbledore's Army\"}) RETURN count(p) AS members",
+   "db_hits": 48,
+   "rows": 1,
+   "estimated_rows": 1.0,
+   "start_operators": [
+    "NodeIndexSeek"
+   ],
+   "plan": [
+    "ProduceResults",
+    "  EagerAggregation",
+    "    Filter",
+    "      Expand(All)",
+    "        NodeIndexSeek"
+   ],
+   "median_ms": 0.306,
+   "p95_ms": 0.415
+  },
+  "Q_year_range": {
+   "query": "MATCH (s:Student) WHERE s.entry_year < 1990 RETURN s.name AS name ORDER BY name",
+   "db_hits": 13,
+   "rows": 6,
+   "estimated_rows": 5.4,
+   "start_operators": [
+    "NodeIndexSeekByRange"
+   ],
+   "plan": [
+    "ProduceResults",
+    "  Sort",
+    "    Projection",
+    "      NodeIndexSeekByRange"
+   ],
+   "median_ms": 0.381,
+   "p95_ms": 0.552
+  }
+ },
+ "scaled_before": {
+  "Q_name_lookup": {
+   "query": "MATCH (p:Person {name: 'Severus Snape'}) RETURN p.name AS name, p.wikidata_id AS qid",
+   "db_hits": 200128,
+   "rows": 1,
+   "estimated_rows": 5003.2,
+   "start_operators": [
+    "NodeByLabelScan"
+   ],
+   "plan": [
+    "ProduceResults",
+    "  Projection",
+    "    Filter",
+    "      NodeByLabelScan"
+   ],
+   "median_ms": 19.703,
+   "p95_ms": 31.268
+  },
+  "Q_two_hop": {
+   "query": "MATCH (c:Person {name: 'Cedric Diggory'})-[:MEMBER_OF]->(h:House)<-[:HEAD_OF_HOUSE]-(t:Person) RETURN t.name AS head",
+   "db_hits": 208,
+   "rows": 1,
+   "estimated_rows": 1.5,
+   "start_operators": [
+    "DirectedRelationshipTypeScan"
+   ],
+   "plan": [
+    "ProduceResults",
+    "  Projection",
+    "    Filter",
+    "      Expand(All)",
+    "        Filter",
+    "          DirectedRelationshipTypeScan"
+   ],
+   "median_ms": 0.399,
+   "p95_ms": 0.521
+  },
+  "Q_shortest_path": {
+   "query": "MATCH (a:Person {name: 'Teddy Lupin'}), (b:Person {name: 'Draco Malfoy'}) MATCH p = shortestPath((a)-[:CHILD_OF*..8]-(b)) RETURN length(p) AS hops",
+   "db_hits": 400333,
+   "rows": 1,
+   "estimated_rows": 25031509.9,
+   "start_operators": [
+    "NodeByLabelScan"
+   ],
+   "plan": [
+    "ProduceResults",
+    "  Projection",
+    "    ShortestPath",
+    "      CartesianProduct",
+    "        Filter",
+    "          NodeByLabelScan",
+    "        Filter",
+    "          NodeByLabelScan"
+   ],
+   "median_ms": 37.541,
+   "p95_ms": 51.204
+  },
+  "Q_org_members": {
+   "query": "MATCH (p:Person)-[:BELONGS_TO]->(o:Organization {name: \"Dumbledore's Army\"}) RETURN count(p) AS members",
+   "db_hits": 53,
+   "rows": 1,
+   "estimated_rows": 1.0,
+   "start_operators": [
+    "NodeByLabelScan"
+   ],
+   "plan": [
+    "ProduceResults",
+    "  EagerAggregation",
+    "    Filter",
+    "      Expand(All)",
+    "        Filter",
+    "          NodeByLabelScan"
+   ],
+   "median_ms": 0.339,
+   "p95_ms": 0.504
+  },
+  "Q_year_range": {
+   "query": "MATCH (s:Student) WHERE s.entry_year < 1990 RETURN s.name AS name ORDER BY name",
+   "db_hits": 137581,
+   "rows": 37526,
+   "estimated_rows": 15008.1,
+   "start_operators": [
+    "NodeByLabelScan"
+   ],
+   "plan": [
+    "ProduceResults",
+    "  Sort",
+    "    Projection",
+    "      Filter",
+    "        NodeByLabelScan"
+   ],
+   "median_ms": 20.427,
+   "p95_ms": 31.593
+  }
+ },
+ "scaled_after": {
+  "Q_name_lookup": {
+   "query": "MATCH (p:Person {name: 'Severus Snape'}) RETURN p.name AS name, p.wikidata_id AS qid",
+   "db_hits": 3,
+   "rows": 1,
+   "estimated_rows": 1.0,
+   "start_operators": [
+    "NodeIndexSeek"
+   ],
+   "plan": [
+    "ProduceResults",
+    "  Projection",
+    "    NodeIndexSeek"
+   ],
+   "median_ms": 0.508,
+   "p95_ms": 0.681
+  },
+  "Q_two_hop": {
+   "query": "MATCH (c:Person {name: 'Cedric Diggory'})-[:MEMBER_OF]->(h:House)<-[:HEAD_OF_HOUSE]-(t:Person) RETURN t.name AS head",
+   "db_hits": 24,
+   "rows": 1,
+   "estimated_rows": 0.0,
+   "start_operators": [
+    "NodeIndexSeek"
+   ],
+   "plan": [
+    "ProduceResults",
+    "  Projection",
+    "    Filter",
+    "      Expand(All)",
+    "        Filter",
+    "          Expand(All)",
+    "            NodeIndexSeek"
+   ],
+   "median_ms": 0.251,
+   "p95_ms": 0.4
+  },
+  "Q_shortest_path": {
+   "query": "MATCH (a:Person {name: 'Teddy Lupin'}), (b:Person {name: 'Draco Malfoy'}) MATCH p = shortestPath((a)-[:CHILD_OF*..8]-(b)) RETURN length(p) AS hops",
+   "db_hits": 83,
+   "rows": 1,
+   "estimated_rows": 1.0,
+   "start_operators": [
+    "NodeIndexSeek"
+   ],
+   "plan": [
+    "ProduceResults",
+    "  Projection",
+    "    ShortestPath",
+    "      CartesianProduct",
+    "        NodeIndexSeek",
+    "        NodeIndexSeek"
+   ],
+   "median_ms": 0.322,
+   "p95_ms": 0.524
+  },
+  "Q_org_members": {
+   "query": "MATCH (p:Person)-[:BELONGS_TO]->(o:Organization {name: \"Dumbledore's Army\"}) RETURN count(p) AS members",
+   "db_hits": 48,
+   "rows": 1,
+   "estimated_rows": 1.0,
+   "start_operators": [
+    "NodeIndexSeek"
+   ],
+   "plan": [
+    "ProduceResults",
+    "  EagerAggregation",
+    "    Filter",
+    "      Expand(All)",
+    "        NodeIndexSeek"
+   ],
+   "median_ms": 0.364,
+   "p95_ms": 0.489
+  },
+  "Q_year_range": {
+   "query": "MATCH (s:Student) WHERE s.entry_year < 1990 RETURN s.name AS name ORDER BY name",
+   "db_hits": 75053,
+   "rows": 37526,
+   "estimated_rows": 1488.3,
+   "start_operators": [
+    "NodeIndexSeekByRange"
+   ],
+   "plan": [
+    "ProduceResults",
+    "  Sort",
+    "    Projection",
+    "      NodeIndexSeekByRange"
+   ],
+   "median_ms": 22.728,
+   "p95_ms": 30.474
+  }
+ },
+ "node_count_restored": 193,
+ "indexes": [
+  {
+   "name": "actor_name",
+   "type": "RANGE",
+   "entityType": "NODE",
+   "labelsOrTypes": [
+    "Actor"
+   ],
+   "properties": [
+    "name"
+   ],
+   "owningConstraint": null,
+   "state": "ONLINE"
+  },
+  {
+   "name": "house_name",
+   "type": "RANGE",
+   "entityType": "NODE",
+   "labelsOrTypes": [
+    "House"
+   ],
+   "properties": [
+    "name"
+   ],
+   "owningConstraint": null,
+   "state": "ONLINE"
+  },
+  {
+   "name": "organization_name",
+   "type": "RANGE",
+   "entityType": "NODE",
+   "labelsOrTypes": [
+    "Organization"
+   ],
+   "properties": [
+    "name"
+   ],
+   "owningConstraint": null,
+   "state": "ONLINE"
+  },
+  {
+   "name": "person_name",
+   "type": "RANGE",
+   "entityType": "NODE",
+   "labelsOrTypes": [
+    "Person"
+   ],
+   "properties": [
+    "name"
+   ],
+   "owningConstraint": null,
+   "state": "ONLINE"
+  },
+  {
+   "name": "person_wikidata_id",
+   "type": "RANGE",
+   "entityType": "NODE",
+   "labelsOrTypes": [
+    "Person"
+   ],
+   "properties": [
+    "wikidata_id"
+   ],
+   "owningConstraint": null,
+   "state": "ONLINE"
+  },
+  {
+   "name": "student_entry_year",
+   "type": "RANGE",
+   "entityType": "NODE",
+   "labelsOrTypes": [
+    "Student"
+   ],
+   "properties": [
+    "entry_year"
+   ],
+   "owningConstraint": null,
+   "state": "ONLINE"
+  },
+  {
+   "name": "subject_name",
+   "type": "RANGE",
+   "entityType": "NODE",
+   "labelsOrTypes": [
+    "Subject"
+   ],
+   "properties": [
+    "name"
+   ],
+   "owningConstraint": null,
+   "state": "ONLINE"
+  }
+ ]
+}

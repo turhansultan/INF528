@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.venv/
+.DS_Store
+runs/
+*.log
+*.aux
+*.nav
+*.out
+*.snm
+*.toc
+*.zip
+.cache/
