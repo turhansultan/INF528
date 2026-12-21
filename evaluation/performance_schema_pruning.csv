@@ -1,0 +1,7 @@
+metric,full schema,pruned schema
+schema tokens (avg per question),1994,527.9
+Text2Cypher prompt tokens (avg),2535.7,1069.6
+Text2Cypher latency s (avg),1.46,0.7
+Text2Cypher latency s (median),0.83,0.67
+accuracy,93%,93%
+queries needing a retry,0,0

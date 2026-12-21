@@ -1,0 +1,1919 @@
+{
+ "props": {
+  "Q18920105": {
+   "wd_description": "character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "fictional human",
+    "Game of Thrones character",
+    "A Song of Ice and Fire character"
+   ],
+   "wd_gender": "male",
+   "wd_family": [
+    "House Baratheon"
+   ],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [
+    "stabbing"
+   ],
+   "wd_located_in": []
+  },
+  "Q18920137": {
+   "wd_description": "character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "Game of Thrones character",
+    "A Song of Ice and Fire character",
+    "fictional human"
+   ],
+   "wd_gender": "male",
+   "wd_family": [
+    "House Tyrell"
+   ],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [
+    "explosion"
+   ],
+   "wd_located_in": []
+  },
+  "Q19791067": {
+   "wd_description": "character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "Game of Thrones character",
+    "A Song of Ice and Fire character",
+    "fictional human"
+   ],
+   "wd_gender": "female",
+   "wd_family": [
+    "House Arryn",
+    "House Tully"
+   ],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [
+    "falling"
+   ],
+   "wd_located_in": []
+  },
+  "Q19792294": {
+   "wd_description": "character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "Game of Thrones character",
+    "A Song of Ice and Fire character",
+    "fictional human"
+   ],
+   "wd_gender": "male",
+   "wd_family": [
+    "House Baratheon",
+    "House Lannister"
+   ],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [
+    "fall out of a window"
+   ],
+   "wd_located_in": []
+  },
+  "Q19796006": {
+   "wd_description": "character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "Game of Thrones character",
+    "A Song of Ice and Fire character",
+    "fictional human"
+   ],
+   "wd_gender": "male",
+   "wd_family": [
+    "House Bolton"
+   ],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [
+    "feeding"
+   ],
+   "wd_located_in": []
+  },
+  "Q19799430": {
+   "wd_description": "character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "Game of Thrones character",
+    "A Song of Ice and Fire character",
+    "fictional human"
+   ],
+   "wd_gender": "male",
+   "wd_family": [
+    "House Bolton"
+   ],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [
+    "stabbing"
+   ],
+   "wd_located_in": []
+  },
+  "Q19799435": {
+   "wd_description": "character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "Game of Thrones character",
+    "A Song of Ice and Fire character",
+    "fictional human"
+   ],
+   "wd_gender": "female",
+   "wd_family": [
+    "House Baratheon",
+    "House Lannister"
+   ],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [
+    "deliberate poisoning"
+   ],
+   "wd_located_in": []
+  },
+  "Q19799441": {
+   "wd_description": "character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "A Song of Ice and Fire character",
+    "fictional human",
+    "Game of Thrones character",
+    "television character"
+   ],
+   "wd_gender": "female",
+   "wd_family": [
+    "House Greyjoy"
+   ],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  },
+  "Q20873753": {
+   "wd_description": "fictional event in the Game of Thrones franchise",
+   "wd_instance_of": [
+    "fictional occurrence",
+    "wedding"
+   ],
+   "wd_gender": null,
+   "wd_family": [],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  },
+  "Q20925302": {
+   "wd_description": "fictional castle in the North in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "fictional castle"
+   ],
+   "wd_gender": null,
+   "wd_family": [],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  },
+  "Q21496123": {
+   "wd_description": "fictional battle in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "fictional battle"
+   ],
+   "wd_gender": null,
+   "wd_family": [],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  },
+  "Q22253513": {
+   "wd_description": "Game of Thrones character",
+   "wd_instance_of": [
+    "fictional human",
+    "Game of Thrones character"
+   ],
+   "wd_gender": "female",
+   "wd_family": [],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [
+    "stabbing"
+   ],
+   "wd_located_in": []
+  },
+  "Q23730371": {
+   "wd_description": "character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "A Song of Ice and Fire character",
+    "fictional human",
+    "Game of Thrones character"
+   ],
+   "wd_gender": "male",
+   "wd_family": [
+    "House Tully"
+   ],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [
+    "old age"
+   ],
+   "wd_located_in": []
+  },
+  "Q23745735": {
+   "wd_description": "fictional character",
+   "wd_instance_of": [
+    "A Song of Ice and Fire character",
+    "fictional human"
+   ],
+   "wd_gender": "male",
+   "wd_family": [],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [
+    "drowning"
+   ],
+   "wd_located_in": []
+  },
+  "Q23746101": {
+   "wd_description": "character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "A Song of Ice and Fire character",
+    "fictional human",
+    "Game of Thrones character"
+   ],
+   "wd_gender": "male",
+   "wd_family": [
+    "House Greyjoy"
+   ],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [
+    "falling"
+   ],
+   "wd_located_in": []
+  },
+  "Q23746151": {
+   "wd_description": "character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "A Song of Ice and Fire character",
+    "fictional human",
+    "Game of Thrones character"
+   ],
+   "wd_gender": "male",
+   "wd_family": [
+    "House Tyrell"
+   ],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [
+    "explosion"
+   ],
+   "wd_located_in": []
+  },
+  "Q23747220": {
+   "wd_description": "character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "A Song of Ice and Fire character",
+    "fictional human",
+    "Game of Thrones character"
+   ],
+   "wd_gender": "female",
+   "wd_family": [],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [
+    "hanging to death"
+   ],
+   "wd_located_in": []
+  },
+  "Q23747242": {
+   "wd_description": "character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "A Song of Ice and Fire character",
+    "Game of Thrones character",
+    "fictional child"
+   ],
+   "wd_gender": "female",
+   "wd_family": [
+    "House Baratheon"
+   ],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [
+    "burn"
+   ],
+   "wd_located_in": []
+  },
+  "Q23748587": {
+   "wd_description": "character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "A Song of Ice and Fire character",
+    "fictional human",
+    "Game of Thrones character"
+   ],
+   "wd_gender": "female",
+   "wd_family": [
+    "House Tyrell"
+   ],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [
+    "poisoning"
+   ],
+   "wd_located_in": []
+  },
+  "Q23749012": {
+   "wd_description": "character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "A Song of Ice and Fire character",
+    "fictional human",
+    "Game of Thrones character"
+   ],
+   "wd_gender": "male",
+   "wd_family": [
+    "House Tully"
+   ],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  },
+  "Q23749057": {
+   "wd_description": "character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "A Song of Ice and Fire character",
+    "Game of Thrones character",
+    "fictional child"
+   ],
+   "wd_gender": "male",
+   "wd_family": [
+    "House Arryn"
+   ],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  },
+  "Q23758900": {
+   "wd_description": "character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "A Song of Ice and Fire character",
+    "fictional human",
+    "Game of Thrones character"
+   ],
+   "wd_gender": "male",
+   "wd_family": [
+    "House Lannister"
+   ],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [
+    "shot to the chest",
+    "explosion"
+   ],
+   "wd_located_in": []
+  },
+  "Q23782360": {
+   "wd_description": "character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "A Song of Ice and Fire character",
+    "fictional human",
+    "Game of Thrones character"
+   ],
+   "wd_gender": "male",
+   "wd_family": [
+    "House Tully"
+   ],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  },
+  "Q23782368": {
+   "wd_description": "character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "A Song of Ice and Fire character",
+    "fictional human",
+    "Game of Thrones character"
+   ],
+   "wd_gender": "male",
+   "wd_family": [
+    "House Frey"
+   ],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [
+    "cut"
+   ],
+   "wd_located_in": []
+  },
+  "Q38137598": {
+   "wd_description": "character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "A Song of Ice and Fire character",
+    "fictional human",
+    "Game of Thrones character"
+   ],
+   "wd_gender": "male",
+   "wd_family": [
+    "House Greyjoy"
+   ],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [
+    "stabbing"
+   ],
+   "wd_located_in": []
+  },
+  "Q40422975": {
+   "wd_description": "fictional location in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "fictional castle",
+    "fictional island"
+   ],
+   "wd_gender": null,
+   "wd_family": [],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  },
+  "Q55619715": {
+   "wd_description": "character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "A Song of Ice and Fire character",
+    "fictional human",
+    "Game of Thrones character"
+   ],
+   "wd_gender": "male",
+   "wd_family": [
+    "House Umber"
+   ],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  },
+  "Q57739522": {
+   "wd_description": "castle from the series A Song of Ice and Fire",
+   "wd_instance_of": [
+    "fictional castle"
+   ],
+   "wd_gender": null,
+   "wd_family": [],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  },
+  "Q57739629": {
+   "wd_description": null,
+   "wd_instance_of": [
+    "fictional mountain",
+    "fictional castle"
+   ],
+   "wd_gender": null,
+   "wd_family": [],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  },
+  "Q57739833": {
+   "wd_description": "fictional castle and island in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "fictional castle",
+    "fictional island"
+   ],
+   "wd_gender": null,
+   "wd_family": [],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  },
+  "Q57739897": {
+   "wd_description": "fictional castle in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "fictional castle"
+   ],
+   "wd_gender": null,
+   "wd_family": [],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  },
+  "Q57739950": {
+   "wd_description": "fictional castle in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "fictional bridge",
+    "fictional castle"
+   ],
+   "wd_gender": null,
+   "wd_family": [],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  },
+  "Q57740114": {
+   "wd_description": "fictional castle in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "fictional castle"
+   ],
+   "wd_gender": null,
+   "wd_family": [],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  },
+  "Q57740197": {
+   "wd_description": "fictional city in The Reach in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "fictional castle"
+   ],
+   "wd_gender": null,
+   "wd_family": [],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  },
+  "Q57778767": {
+   "wd_description": "Castle from the series Song of Ice and Fire",
+   "wd_instance_of": [
+    "fictional castle"
+   ],
+   "wd_gender": null,
+   "wd_family": [],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  },
+  "Q57812971": {
+   "wd_description": "fictional castle",
+   "wd_instance_of": [
+    "fictional castle"
+   ],
+   "wd_gender": null,
+   "wd_family": [],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  },
+  "Q142596549": {
+   "wd_description": "character in Game of Thrones",
+   "wd_instance_of": [
+    "fictional human",
+    "Game of Thrones character"
+   ],
+   "wd_gender": null,
+   "wd_family": [],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  },
+  "Q259818": {
+   "wd_description": "character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "Game of Thrones character",
+    "A Song of Ice and Fire character",
+    "fictional human"
+   ],
+   "wd_gender": "male",
+   "wd_family": [
+    "House Stark"
+   ],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [
+    "decapitation"
+   ],
+   "wd_located_in": []
+  },
+  "Q1120793": {
+   "wd_description": "fictional character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "Game of Thrones character",
+    "A Song of Ice and Fire character",
+    "fictional human"
+   ],
+   "wd_gender": "male",
+   "wd_family": [
+    "House Greyjoy"
+   ],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [
+    "stabbing"
+   ],
+   "wd_located_in": []
+  },
+  "Q1410916": {
+   "wd_description": "Song of Ice and Fire noble family",
+   "wd_instance_of": [
+    "fictional noble family"
+   ],
+   "wd_gender": null,
+   "wd_family": [],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  },
+  "Q1411019": {
+   "wd_description": "Song of Ice and Fire noble family",
+   "wd_instance_of": [
+    "fictional noble family"
+   ],
+   "wd_gender": null,
+   "wd_family": [],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  },
+  "Q1645774": {
+   "wd_description": "Song of Ice and Fire noble family",
+   "wd_instance_of": [
+    "fictional noble family"
+   ],
+   "wd_gender": null,
+   "wd_family": [],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  },
+  "Q2076759": {
+   "wd_description": "character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "Game of Thrones character",
+    "A Song of Ice and Fire character",
+    "fictional human"
+   ],
+   "wd_gender": "male",
+   "wd_family": [
+    "House Lannister"
+   ],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  },
+  "Q2304848": {
+   "wd_description": "Song of Ice and Fire noble family",
+   "wd_instance_of": [
+    "fictional noble family"
+   ],
+   "wd_gender": null,
+   "wd_family": [],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  },
+  "Q2320477": {
+   "wd_description": "Song of Ice and Fire noble family",
+   "wd_instance_of": [
+    "fictional noble family"
+   ],
+   "wd_gender": null,
+   "wd_family": [],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  },
+  "Q2704863": {
+   "wd_description": "Song of Ice and Fire noble family",
+   "wd_instance_of": [
+    "fictional noble family"
+   ],
+   "wd_gender": null,
+   "wd_family": [],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  },
+  "Q2739222": {
+   "wd_description": "Song of Ice and Fire noble family",
+   "wd_instance_of": [
+    "fictional noble family"
+   ],
+   "wd_gender": null,
+   "wd_family": [],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  },
+  "Q2941743": {
+   "wd_description": "character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "Game of Thrones character",
+    "A Song of Ice and Fire character",
+    "fictional human"
+   ],
+   "wd_gender": "female",
+   "wd_family": [
+    "House Tully",
+    "House Stark"
+   ],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [
+    "stabbing"
+   ],
+   "wd_located_in": []
+  },
+  "Q3472490": {
+   "wd_description": "character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "Game of Thrones character",
+    "A Song of Ice and Fire character",
+    "fictional human"
+   ],
+   "wd_gender": "female",
+   "wd_family": [
+    "House Lannister",
+    "House Stark"
+   ],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  },
+  "Q3624677": {
+   "wd_description": "fictional character from A Song of Ice and Fire",
+   "wd_instance_of": [
+    "Game of Thrones character",
+    "A Song of Ice and Fire character",
+    "fictional child",
+    "fictional human"
+   ],
+   "wd_gender": "female",
+   "wd_family": [
+    "House Stark"
+   ],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  },
+  "Q3643599": {
+   "wd_description": "character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "Game of Thrones character",
+    "A Song of Ice and Fire character",
+    "fictional child",
+    "fictional human"
+   ],
+   "wd_gender": "male",
+   "wd_family": [
+    "House Stark"
+   ],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  },
+  "Q3665163": {
+   "wd_description": "character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "Game of Thrones character",
+    "A Song of Ice and Fire character",
+    "fictional human"
+   ],
+   "wd_gender": "female",
+   "wd_family": [
+    "House Baratheon",
+    "House Lannister"
+   ],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [
+    "injury in humans"
+   ],
+   "wd_located_in": []
+  },
+  "Q3806180": {
+   "wd_description": "character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "Game of Thrones character",
+    "A Song of Ice and Fire character",
+    "fictional human"
+   ],
+   "wd_gender": "male",
+   "wd_family": [
+    "House Lannister"
+   ],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [
+    "injury in humans"
+   ],
+   "wd_located_in": []
+  },
+  "Q3948140": {
+   "wd_description": "character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "Game of Thrones character",
+    "A Song of Ice and Fire character",
+    "fictional human"
+   ],
+   "wd_gender": "male",
+   "wd_family": [],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [
+    "falling"
+   ],
+   "wd_located_in": []
+  },
+  "Q4360302": {
+   "wd_description": "character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "Game of Thrones character",
+    "A Song of Ice and Fire character",
+    "fictional human"
+   ],
+   "wd_gender": "male",
+   "wd_family": [],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [
+    "cut"
+   ],
+   "wd_located_in": []
+  },
+  "Q5723287": {
+   "wd_description": "Song of Ice And Fire battle",
+   "wd_instance_of": [
+    "fictional battle"
+   ],
+   "wd_gender": null,
+   "wd_family": [],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  },
+  "Q5754554": {
+   "wd_description": "Song of Ice and Fire noble family",
+   "wd_instance_of": [
+    "fictional noble family"
+   ],
+   "wd_gender": null,
+   "wd_family": [],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  },
+  "Q5800500": {
+   "wd_description": "character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "Game of Thrones character",
+    "A Song of Ice and Fire character",
+    "fictional human"
+   ],
+   "wd_gender": "male",
+   "wd_family": [],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  },
+  "Q6009607": {
+   "wd_description": "character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "Game of Thrones character",
+    "A Song of Ice and Fire character",
+    "fictional human"
+   ],
+   "wd_gender": "female",
+   "wd_family": [],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [
+    "old age"
+   ],
+   "wd_located_in": []
+  },
+  "Q8141451": {
+   "wd_description": "Song of Ice And Fire war",
+   "wd_instance_of": [
+    "war in the World of Ice and Fire"
+   ],
+   "wd_gender": null,
+   "wd_family": [],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  },
+  "Q8341562": {
+   "wd_description": "Song of Ice and Fire noble family",
+   "wd_instance_of": [
+    "fictional noble family"
+   ],
+   "wd_gender": null,
+   "wd_family": [],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  },
+  "Q11680307": {
+   "wd_description": "character in George R. R. Martin's A Song of Ice and Fire series",
+   "wd_instance_of": [
+    "Game of Thrones character",
+    "A Song of Ice and Fire character",
+    "fictional human"
+   ],
+   "wd_gender": "female",
+   "wd_family": [
+    "House Tarth"
+   ],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  },
+  "Q11680574": {
+   "wd_description": "Song of Ice and Fire noble family",
+   "wd_instance_of": [
+    "fictional noble family"
+   ],
+   "wd_gender": null,
+   "wd_family": [],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  },
+  "Q12056060": {
+   "wd_description": "character in A Song of Ice and Fire and Game of Thrones",
+   "wd_instance_of": [
+    "Game of Thrones character",
+    "A Song of Ice and Fire character",
+    "fictional human"
+   ],
+   "wd_gender": "male",
+   "wd_family": [
+    "House Baratheon"
+   ],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [
+    "stab wound"
+   ],
+   "wd_located_in": []
+  },
+  "Q12815803": {
+   "wd_description": "character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "Game of Thrones character",
+    "A Song of Ice and Fire character",
+    "fictional child",
+    "fictional human"
+   ],
+   "wd_gender": "male",
+   "wd_family": [
+    "House Stark"
+   ],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [
+    "stabbing"
+   ],
+   "wd_located_in": []
+  },
+  "Q12900597": {
+   "wd_description": "character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "Game of Thrones character",
+    "A Song of Ice and Fire character",
+    "fictional human"
+   ],
+   "wd_gender": "male",
+   "wd_family": [
+    "House Baratheon",
+    "House Lannister"
+   ],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [
+    "poisoning"
+   ],
+   "wd_located_in": []
+  },
+  "Q12900933": {
+   "wd_description": "character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "Game of Thrones character",
+    "A Song of Ice and Fire character",
+    "fictional human"
+   ],
+   "wd_gender": "female",
+   "wd_family": [
+    "House Tyrell"
+   ],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [
+    "explosion"
+   ],
+   "wd_located_in": []
+  },
+  "Q12902445": {
+   "wd_description": "character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "Game of Thrones character",
+    "A Song of Ice and Fire character",
+    "fictional human"
+   ],
+   "wd_gender": "male",
+   "wd_family": [
+    "House Lannister"
+   ],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [
+    "shot to the chest",
+    "stabbing"
+   ],
+   "wd_located_in": []
+  },
+  "Q13634884": {
+   "wd_description": "fictional character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "Game of Thrones character",
+    "A Song of Ice and Fire character",
+    "fictional human"
+   ],
+   "wd_gender": "male",
+   "wd_family": [
+    "House Stark"
+   ],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [
+    "stabbing"
+   ],
+   "wd_located_in": []
+  },
+  "Q13634885": {
+   "wd_description": "character in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "Game of Thrones character",
+    "A Song of Ice and Fire character",
+    "fictional human"
+   ],
+   "wd_gender": "male",
+   "wd_family": [
+    "House Baratheon"
+   ],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [
+    "hunting accident",
+    "injury in humans"
+   ],
+   "wd_located_in": []
+  },
+  "Q17996893": {
+   "wd_description": "Song of Ice and Fire noble family",
+   "wd_instance_of": [
+    "fictional noble family"
+   ],
+   "wd_gender": null,
+   "wd_family": [],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  },
+  "Q18746111": {
+   "wd_description": "fictional location in A Song of Ice and Fire",
+   "wd_instance_of": [
+    "fictional city"
+   ],
+   "wd_gender": null,
+   "wd_family": [],
+   "wd_first_appearance": null,
+   "wd_cause_of_death": [],
+   "wd_located_in": []
+  }
+ },
+ "actors": [
+  {
+   "item": "Q38137598",
+   "actor_qid": "Q117906",
+   "actor_name": "Pilou Asbæk",
+   "birth_date": "1982-03-02",
+   "country": "Kingdom of Denmark"
+  },
+  {
+   "item": "Q259818",
+   "actor_qid": "Q191104",
+   "actor_name": "Sean Bean",
+   "birth_date": "1959-04-17",
+   "country": "United Kingdom"
+  },
+  {
+   "item": "Q19791067",
+   "actor_qid": "Q212351",
+   "actor_name": "Kate Dickie",
+   "birth_date": "1971-07-04",
+   "country": "United Kingdom"
+  },
+  {
+   "item": "Q3665163",
+   "actor_qid": "Q228789",
+   "actor_name": "Lena Headey",
+   "birth_date": "1973-10-03",
+   "country": "United Kingdom"
+  },
+  {
+   "item": "Q6009607",
+   "actor_qid": "Q232384",
+   "actor_name": "Carice van Houten",
+   "birth_date": "1976-09-05",
+   "country": "Kingdom of the Netherlands"
+  },
+  {
+   "item": "Q23748587",
+   "actor_qid": "Q232876",
+   "actor_name": "Diana Rigg",
+   "birth_date": "1938-07-20",
+   "country": "United Kingdom"
+  },
+  {
+   "item": "Q3624677",
+   "actor_qid": "Q234363",
+   "actor_name": "Maisie Williams",
+   "birth_date": "1997-04-15",
+   "country": "United Kingdom"
+  },
+  {
+   "item": "Q12900933",
+   "actor_qid": "Q236839",
+   "actor_name": "Natalie Dormer",
+   "birth_date": "1982-02-11",
+   "country": "United Kingdom"
+  },
+  {
+   "item": "Q3472490",
+   "actor_qid": "Q240573",
+   "actor_name": "Sophie Turner",
+   "birth_date": "1996-02-21",
+   "country": "United Kingdom"
+  },
+  {
+   "item": "Q2941743",
+   "actor_qid": "Q262898",
+   "actor_name": "Michelle Fairley",
+   "birth_date": "1964-01-17",
+   "country": "Republic of Ireland"
+  },
+  {
+   "item": "Q12902445",
+   "actor_qid": "Q309690",
+   "actor_name": "Charles Dance",
+   "birth_date": "1946-10-10",
+   "country": "United Kingdom"
+  },
+  {
+   "item": "Q2076759",
+   "actor_qid": "Q310937",
+   "actor_name": "Peter Dinklage",
+   "birth_date": "1969-06-11",
+   "country": "United States"
+  },
+  {
+   "item": "Q23782368",
+   "actor_qid": "Q320073",
+   "actor_name": "David Bradley",
+   "birth_date": "1942-04-17",
+   "country": "United Kingdom"
+  },
+  {
+   "item": "Q13634885",
+   "actor_qid": "Q342430",
+   "actor_name": "Mark Addy",
+   "birth_date": "1964-01-14",
+   "country": "United Kingdom"
+  },
+  {
+   "item": "Q4360302",
+   "actor_qid": "Q358032",
+   "actor_name": "Aidan Gillen",
+   "birth_date": "1968-04-24",
+   "country": "Republic of Ireland"
+  },
+  {
+   "item": "Q18920137",
+   "actor_qid": "Q368090",
+   "actor_name": "Finn Jones",
+   "birth_date": "1988-03-24",
+   "country": "United Kingdom"
+  },
+  {
+   "item": "Q23746101",
+   "actor_qid": "Q377072",
+   "actor_name": "Patrick Malahide",
+   "birth_date": "1945-03-24",
+   "country": "United Kingdom"
+  },
+  {
+   "item": "Q55619715",
+   "actor_qid": "Q434869",
+   "actor_name": "Clive Mantle",
+   "birth_date": "1957-06-03",
+   "country": "United Kingdom"
+  },
+  {
+   "item": "Q11680307",
+   "actor_qid": "Q440353",
+   "actor_name": "Gwendoline Christie",
+   "birth_date": "1978-10-28",
+   "country": "United Kingdom"
+  },
+  {
+   "item": "Q3806180",
+   "actor_qid": "Q445772",
+   "actor_name": "Nikolaj Coster-Waldau",
+   "birth_date": "1970-07-27",
+   "country": "Kingdom of Denmark"
+  },
+  {
+   "item": "Q22253513",
+   "actor_qid": "Q459348",
+   "actor_name": "Oona Castilla Chaplin",
+   "birth_date": "1986-06-04",
+   "country": "Spain"
+  },
+  {
+   "item": "Q5800500",
+   "actor_qid": "Q460572",
+   "actor_name": "Liam Cunningham",
+   "birth_date": "1961-06-02",
+   "country": "Republic of Ireland"
+  },
+  {
+   "item": "Q13634884",
+   "actor_qid": "Q510848",
+   "actor_name": "Richard Madden",
+   "birth_date": "1986-06-18",
+   "country": "United Kingdom"
+  },
+  {
+   "item": "Q1120793",
+   "actor_qid": "Q552026",
+   "actor_name": "Alfie Allen",
+   "birth_date": "1986-09-12",
+   "country": "United Kingdom"
+  },
+  {
+   "item": "Q12056060",
+   "actor_qid": "Q707538",
+   "actor_name": "Stephen Dillane",
+   "birth_date": "1957-03-27",
+   "country": "United Kingdom"
+  },
+  {
+   "item": "Q23746151",
+   "actor_qid": "Q740202",
+   "actor_name": "Roger Ashton-Griffiths",
+   "birth_date": "1957-01-19",
+   "country": "United Kingdom"
+  },
+  {
+   "item": "Q12900597",
+   "actor_qid": "Q777260",
+   "actor_name": "Jack Gleeson",
+   "birth_date": "1992-05-20",
+   "country": "Republic of Ireland"
+  },
+  {
+   "item": "Q3643599",
+   "actor_qid": "Q967656",
+   "actor_name": "Isaac Hempstead-Wright",
+   "birth_date": "1999-04-09",
+   "country": "United Kingdom"
+  },
+  {
+   "item": "Q3948140",
+   "actor_qid": "Q971177",
+   "actor_name": "Rory McCann",
+   "birth_date": "1969-04-24",
+   "country": "United Kingdom"
+  },
+  {
+   "item": "Q23782360",
+   "actor_qid": "Q1102002",
+   "actor_name": "Clive Russell",
+   "birth_date": "1945-12-07",
+   "country": "United Kingdom"
+  },
+  {
+   "item": "Q19796006",
+   "actor_qid": "Q1148937",
+   "actor_name": "Iwan Rheon",
+   "birth_date": "1985-05-13",
+   "country": "United Kingdom"
+  },
+  {
+   "item": "Q23758900",
+   "actor_qid": "Q1418319",
+   "actor_name": "Ian Gelder",
+   "birth_date": "1949-06-03",
+   "country": "United Kingdom"
+  },
+  {
+   "item": "Q19799441",
+   "actor_qid": "Q1501158",
+   "actor_name": "Gemma Whelan",
+   "birth_date": "1981-04-23",
+   "country": "United Kingdom"
+  },
+  {
+   "item": "Q18920105",
+   "actor_qid": "Q1519956",
+   "actor_name": "Gethin Anthony",
+   "birth_date": "1983-10-09",
+   "country": "United Kingdom"
+  },
+  {
+   "item": "Q23749012",
+   "actor_qid": "Q1852090",
+   "actor_name": "Tobias Menzies",
+   "birth_date": "1974-03-07",
+   "country": "United Kingdom"
+  },
+  {
+   "item": "Q23747242",
+   "actor_qid": "Q6394546",
+   "actor_name": "Kerry Ingram",
+   "birth_date": "1999-05-26",
+   "country": "United Kingdom"
+  },
+  {
+   "item": "Q23749057",
+   "actor_qid": "Q6554671",
+   "actor_name": "Lino Facioli",
+   "birth_date": "2000-07-29",
+   "country": "Brazil"
+  },
+  {
+   "item": "Q19799430",
+   "actor_qid": "Q6832667",
+   "actor_name": "Michael McElhatton",
+   "birth_date": "1963-09-12",
+   "country": "Republic of Ireland"
+  },
+  {
+   "item": "Q19799435",
+   "actor_qid": "Q15069985",
+   "actor_name": "Aimee Richardson",
+   "birth_date": "1997-12-29",
+   "country": "United Kingdom"
+  },
+  {
+   "item": "Q12815803",
+   "actor_qid": "Q15069989",
+   "actor_name": "Art Parkinson",
+   "birth_date": "2001-10-19",
+   "country": "Republic of Ireland"
+  },
+  {
+   "item": "Q19792294",
+   "actor_qid": "Q15069990",
+   "actor_name": "Callum Wharry",
+   "birth_date": "1953-01-01",
+   "country": "United Kingdom"
+  },
+  {
+   "item": "Q19792294",
+   "actor_qid": "Q16713577",
+   "actor_name": "Dean-Charles Chapman",
+   "birth_date": "1997-09-07",
+   "country": "United Kingdom"
+  },
+  {
+   "item": "Q19799435",
+   "actor_qid": "Q17466021",
+   "actor_name": "Nell Tiger Free",
+   "birth_date": "1999-10-13",
+   "country": "United Kingdom"
+  },
+  {
+   "item": "Q3665163",
+   "actor_qid": "Q19409360",
+   "actor_name": "Nell Williams",
+   "birth_date": "1998-09-13",
+   "country": "United Kingdom"
+  },
+  {
+   "item": "Q142596549",
+   "actor_qid": "Q20220031",
+   "actor_name": "John Stahl",
+   "birth_date": "1953-06-23",
+   "country": "United Kingdom"
+  },
+  {
+   "item": "Q259818",
+   "actor_qid": "Q21155102",
+   "actor_name": "Robert Aramayo",
+   "birth_date": "1992-11-06",
+   "country": "United Kingdom"
+  },
+  {
+   "item": "Q259818",
+   "actor_qid": "Q21155102",
+   "actor_name": "Robert Aramayo",
+   "birth_date": "1992-11-07",
+   "country": "United Kingdom"
+  },
+  {
+   "item": "Q259818",
+   "actor_qid": "Q24004789",
+   "actor_name": "Sebastian Croft",
+   "birth_date": "2001-12-16",
+   "country": "United Kingdom"
+  },
+  {
+   "item": "Q3665163",
+   "actor_qid": "Q140761762",
+   "actor_name": "Rebecca Van Cleave",
+   "birth_date": "1987-09-19",
+   "country": "United Kingdom"
+  }
+ ],
+ "kin": [
+  {
+   "item": "Q259818",
+   "prop": "P26",
+   "other": "Q2941743"
+  },
+  {
+   "item": "Q1120793",
+   "prop": "P22",
+   "other": "Q23746101"
+  },
+  {
+   "item": "Q1120793",
+   "prop": "P3373",
+   "other": "Q19799441"
+  },
+  {
+   "item": "Q2076759",
+   "prop": "P22",
+   "other": "Q12902445"
+  },
+  {
+   "item": "Q2076759",
+   "prop": "P26",
+   "other": "Q3472490"
+  },
+  {
+   "item": "Q2076759",
+   "prop": "P3373",
+   "other": "Q3665163"
+  },
+  {
+   "item": "Q2076759",
+   "prop": "P3373",
+   "other": "Q3806180"
+  },
+  {
+   "item": "Q2941743",
+   "prop": "P22",
+   "other": "Q23730371"
+  },
+  {
+   "item": "Q2941743",
+   "prop": "P26",
+   "other": "Q259818"
+  },
+  {
+   "item": "Q2941743",
+   "prop": "P3373",
+   "other": "Q19791067"
+  },
+  {
+   "item": "Q2941743",
+   "prop": "P3373",
+   "other": "Q23749012"
+  },
+  {
+   "item": "Q3472490",
+   "prop": "P22",
+   "other": "Q259818"
+  },
+  {
+   "item": "Q3472490",
+   "prop": "P25",
+   "other": "Q2941743"
+  },
+  {
+   "item": "Q3472490",
+   "prop": "P26",
+   "other": "Q2076759"
+  },
+  {
+   "item": "Q3472490",
+   "prop": "P3373",
+   "other": "Q3624677"
+  },
+  {
+   "item": "Q3472490",
+   "prop": "P3373",
+   "other": "Q3643599"
+  },
+  {
+   "item": "Q3472490",
+   "prop": "P3373",
+   "other": "Q12815803"
+  },
+  {
+   "item": "Q3472490",
+   "prop": "P3373",
+   "other": "Q13634884"
+  },
+  {
+   "item": "Q3624677",
+   "prop": "P22",
+   "other": "Q259818"
+  },
+  {
+   "item": "Q3624677",
+   "prop": "P25",
+   "other": "Q2941743"
+  },
+  {
+   "item": "Q3624677",
+   "prop": "P3373",
+   "other": "Q3472490"
+  },
+  {
+   "item": "Q3624677",
+   "prop": "P3373",
+   "other": "Q3643599"
+  },
+  {
+   "item": "Q3624677",
+   "prop": "P3373",
+   "other": "Q12815803"
+  },
+  {
+   "item": "Q3624677",
+   "prop": "P3373",
+   "other": "Q13634884"
+  },
+  {
+   "item": "Q3643599",
+   "prop": "P22",
+   "other": "Q259818"
+  },
+  {
+   "item": "Q3643599",
+   "prop": "P25",
+   "other": "Q2941743"
+  },
+  {
+   "item": "Q3643599",
+   "prop": "P3373",
+   "other": "Q3472490"
+  },
+  {
+   "item": "Q3643599",
+   "prop": "P3373",
+   "other": "Q3624677"
+  },
+  {
+   "item": "Q3643599",
+   "prop": "P3373",
+   "other": "Q12815803"
+  },
+  {
+   "item": "Q3643599",
+   "prop": "P3373",
+   "other": "Q13634884"
+  },
+  {
+   "item": "Q3665163",
+   "prop": "P22",
+   "other": "Q12902445"
+  },
+  {
+   "item": "Q3665163",
+   "prop": "P26",
+   "other": "Q13634885"
+  },
+  {
+   "item": "Q3665163",
+   "prop": "P3373",
+   "other": "Q2076759"
+  },
+  {
+   "item": "Q3665163",
+   "prop": "P3373",
+   "other": "Q3806180"
+  },
+  {
+   "item": "Q3806180",
+   "prop": "P22",
+   "other": "Q12902445"
+  },
+  {
+   "item": "Q3806180",
+   "prop": "P3373",
+   "other": "Q2076759"
+  },
+  {
+   "item": "Q3806180",
+   "prop": "P3373",
+   "other": "Q3665163"
+  },
+  {
+   "item": "Q4360302",
+   "prop": "P26",
+   "other": "Q19791067"
+  },
+  {
+   "item": "Q12056060",
+   "prop": "P22",
+   "other": "Q23745735"
+  },
+  {
+   "item": "Q12056060",
+   "prop": "P26",
+   "other": "Q23747220"
+  },
+  {
+   "item": "Q12056060",
+   "prop": "P3373",
+   "other": "Q13634885"
+  },
+  {
+   "item": "Q12056060",
+   "prop": "P3373",
+   "other": "Q18920105"
+  },
+  {
+   "item": "Q12815803",
+   "prop": "P22",
+   "other": "Q259818"
+  },
+  {
+   "item": "Q12815803",
+   "prop": "P25",
+   "other": "Q2941743"
+  },
+  {
+   "item": "Q12815803",
+   "prop": "P3373",
+   "other": "Q3472490"
+  },
+  {
+   "item": "Q12815803",
+   "prop": "P3373",
+   "other": "Q3624677"
+  },
+  {
+   "item": "Q12815803",
+   "prop": "P3373",
+   "other": "Q3643599"
+  },
+  {
+   "item": "Q12815803",
+   "prop": "P3373",
+   "other": "Q13634884"
+  },
+  {
+   "item": "Q12900597",
+   "prop": "P22",
+   "other": "Q3806180"
+  },
+  {
+   "item": "Q12900597",
+   "prop": "P25",
+   "other": "Q3665163"
+  },
+  {
+   "item": "Q12900597",
+   "prop": "P26",
+   "other": "Q12900933"
+  },
+  {
+   "item": "Q12900597",
+   "prop": "P3373",
+   "other": "Q19792294"
+  },
+  {
+   "item": "Q12900597",
+   "prop": "P3373",
+   "other": "Q19799435"
+  },
+  {
+   "item": "Q12900933",
+   "prop": "P22",
+   "other": "Q23746151"
+  },
+  {
+   "item": "Q12900933",
+   "prop": "P26",
+   "other": "Q12900597"
+  },
+  {
+   "item": "Q12900933",
+   "prop": "P26",
+   "other": "Q18920105"
+  },
+  {
+   "item": "Q12900933",
+   "prop": "P26",
+   "other": "Q19792294"
+  },
+  {
+   "item": "Q12900933",
+   "prop": "P3373",
+   "other": "Q18920137"
+  },
+  {
+   "item": "Q12902445",
+   "prop": "P3373",
+   "other": "Q23758900"
+  },
+  {
+   "item": "Q13634884",
+   "prop": "P22",
+   "other": "Q259818"
+  },
+  {
+   "item": "Q13634884",
+   "prop": "P25",
+   "other": "Q2941743"
+  },
+  {
+   "item": "Q13634884",
+   "prop": "P26",
+   "other": "Q22253513"
+  },
+  {
+   "item": "Q13634884",
+   "prop": "P3373",
+   "other": "Q3472490"
+  },
+  {
+   "item": "Q13634884",
+   "prop": "P3373",
+   "other": "Q3624677"
+  },
+  {
+   "item": "Q13634884",
+   "prop": "P3373",
+   "other": "Q3643599"
+  },
+  {
+   "item": "Q13634884",
+   "prop": "P3373",
+   "other": "Q12815803"
+  },
+  {
+   "item": "Q13634885",
+   "prop": "P22",
+   "other": "Q23745735"
+  },
+  {
+   "item": "Q13634885",
+   "prop": "P26",
+   "other": "Q3665163"
+  },
+  {
+   "item": "Q13634885",
+   "prop": "P3373",
+   "other": "Q12056060"
+  },
+  {
+   "item": "Q13634885",
+   "prop": "P3373",
+   "other": "Q18920105"
+  },
+  {
+   "item": "Q18920105",
+   "prop": "P22",
+   "other": "Q23745735"
+  },
+  {
+   "item": "Q18920105",
+   "prop": "P26",
+   "other": "Q12900933"
+  },
+  {
+   "item": "Q18920105",
+   "prop": "P3373",
+   "other": "Q12056060"
+  },
+  {
+   "item": "Q18920105",
+   "prop": "P3373",
+   "other": "Q13634885"
+  },
+  {
+   "item": "Q18920137",
+   "prop": "P22",
+   "other": "Q23746151"
+  },
+  {
+   "item": "Q18920137",
+   "prop": "P3373",
+   "other": "Q12900933"
+  },
+  {
+   "item": "Q19791067",
+   "prop": "P22",
+   "other": "Q23730371"
+  },
+  {
+   "item": "Q19791067",
+   "prop": "P26",
+   "other": "Q4360302"
+  },
+  {
+   "item": "Q19791067",
+   "prop": "P3373",
+   "other": "Q2941743"
+  },
+  {
+   "item": "Q19791067",
+   "prop": "P3373",
+   "other": "Q23749012"
+  },
+  {
+   "item": "Q19792294",
+   "prop": "P22",
+   "other": "Q3806180"
+  },
+  {
+   "item": "Q19792294",
+   "prop": "P25",
+   "other": "Q3665163"
+  },
+  {
+   "item": "Q19792294",
+   "prop": "P26",
+   "other": "Q12900933"
+  },
+  {
+   "item": "Q19792294",
+   "prop": "P3373",
+   "other": "Q12900597"
+  },
+  {
+   "item": "Q19792294",
+   "prop": "P3373",
+   "other": "Q19799435"
+  },
+  {
+   "item": "Q19796006",
+   "prop": "P22",
+   "other": "Q19799430"
+  },
+  {
+   "item": "Q19799435",
+   "prop": "P22",
+   "other": "Q3806180"
+  },
+  {
+   "item": "Q19799435",
+   "prop": "P25",
+   "other": "Q3665163"
+  },
+  {
+   "item": "Q19799435",
+   "prop": "P3373",
+   "other": "Q12900597"
+  },
+  {
+   "item": "Q19799435",
+   "prop": "P3373",
+   "other": "Q19792294"
+  },
+  {
+   "item": "Q19799441",
+   "prop": "P22",
+   "other": "Q23746101"
+  },
+  {
+   "item": "Q19799441",
+   "prop": "P3373",
+   "other": "Q1120793"
+  },
+  {
+   "item": "Q22253513",
+   "prop": "P26",
+   "other": "Q13634884"
+  },
+  {
+   "item": "Q23730371",
+   "prop": "P3373",
+   "other": "Q23782360"
+  },
+  {
+   "item": "Q23746101",
+   "prop": "P3373",
+   "other": "Q38137598"
+  },
+  {
+   "item": "Q23746151",
+   "prop": "P25",
+   "other": "Q23748587"
+  },
+  {
+   "item": "Q23747220",
+   "prop": "P26",
+   "other": "Q12056060"
+  },
+  {
+   "item": "Q23747242",
+   "prop": "P22",
+   "other": "Q12056060"
+  },
+  {
+   "item": "Q23747242",
+   "prop": "P25",
+   "other": "Q23747220"
+  },
+  {
+   "item": "Q23749012",
+   "prop": "P22",
+   "other": "Q23730371"
+  },
+  {
+   "item": "Q23749012",
+   "prop": "P3373",
+   "other": "Q2941743"
+  },
+  {
+   "item": "Q23749012",
+   "prop": "P3373",
+   "other": "Q19791067"
+  },
+  {
+   "item": "Q23749057",
+   "prop": "P25",
+   "other": "Q19791067"
+  },
+  {
+   "item": "Q23758900",
+   "prop": "P3373",
+   "other": "Q12902445"
+  },
+  {
+   "item": "Q23782360",
+   "prop": "P3373",
+   "other": "Q23730371"
+  },
+  {
+   "item": "Q38137598",
+   "prop": "P3373",
+   "other": "Q23746101"
+  }
+ ]
+}

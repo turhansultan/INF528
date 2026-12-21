@@ -1,0 +1,128 @@
+id,type,question,gold,cypher,raw_result,answer,provenance,expected_provenance,auto_correct,manual_correct,check,error_cause,attempts,schema_mode,t2c_prompt_tokens,t2c_seconds,neo4j_ms
+E1,Entity information,Who is Walder Frey?,"Walder Frey is the Lord of the Crossing and head of House Frey (seat: The Twins). He served Robb Stark as a bannerman, orchestrated the Red Wedding and was killed by Arya Stark.","MATCH (c:Character {name:'Walder Frey'})
+RETURN c.name AS name, c.alias AS alias, c.title AS title, c.status AS status, c.claim AS claim","[{""name"": ""Walder Frey"", ""alias"": null, ""title"": ""Lord of the Crossing"", ""status"": ""Deceased"", ""claim"": null}]","Walder Frey holds the title of Lord of the Crossing and is deceased.
+
+Source: this answer comes from explicit relationships of our hand-built graph.",explicit,explicit,True,True,all key items present,,1,pruned-entity,1250,2.266,225.5
+E2,Entity information,Tell me about the Siege of Riverrun.,"A battle (siege) of the War of the Five Kings at Riverrun, S6E7-S6E8. Outcome: Lannister-Frey victory; Edmure Tully surrendered Riverrun. Jaime Lannister, Lothar Frey and Black Walder Rivers besieged it; Brynden Tully defended it.","MATCH (s:Siege {name: 'Siege of Riverrun'})
+OPTIONAL MATCH (s)-[r_loc:TOOK_PLACE_AT]->(l:Location)
+OPTIONAL MATCH (c:Character)-[r_fought:FOUGHT_IN]->(s)
+RETURN s.name AS siege, s.episode AS episode, s.outcome AS outcome,
+       l.name AS location, r_loc.inferred AS location_inferred, r_loc.source AS location_source,
+       c.name AS character, r_fought.side AS side, r_fought.role AS role,
+       r_fought.inferred AS fought_inferred, r_fought.source AS fought_source
+LIMIT 50","[{""siege"": ""Siege of Riverrun"", ""episode"": ""S6E7-S6E8"", ""outcome"": ""Lannister-Frey victory; Edmure Tully surrendered Riverrun"", ""location"": ""Riverrun"", ""location_inferred"": false, ""location_source"": ""manual"", ""character"": ""Jaime Lannister"", ""side"": ""Lannister"", ""role"": ""Commander of the besiegers"", ""fought_inferred"": false, ""fought_source"": ""manual""}, {""siege"": ""Siege of Riverrun"", ""episode"": ""S6E7-S6E8"", ""outcome"": ""Lannister-Frey victory; Edmure Tully surrendered Riverrun"", ""location"": ""Riverrun"", ""location_inferred"": false, ""location_source"": ""manual"", ""character"": ""Brynden Tully"", ""side"": ","The Siege of Riverrun took place at Riverrun during episodes S6E7-S6E8. The outcome was a Lannister-Frey victory, with Edmure Tully surrendering Riverrun. 
+
+The characters involved were:
+- Jaime Lannister, fighting for the Lannister side as Commander of the besiegers.
+- Brynden Tully, fighting for the Tully side as Defender of Riverrun.
+- Lothar Frey, fighting for the Lannister side as a Frey besieger.
+- Black Walder Rivers, fighting for the Lannister side as a Frey besieger.
+
+Source: this answer comes from explicit relationships of our hand-built graph.",explicit,explicit,True,True,all key items present,,1,pruned,1389,2.71,269.8
+E3,Entity information,"According to Wikidata, which actor played Robb Stark, and when was he born?","Richard Madden, born 18 June 1986 (from Wikidata, P175 performer / P569 date of birth).","MATCH (c:Character {name:'Robb Stark'})-[r:PLAYED_BY {source:'wikidata'}]->(a:Actor)
+RETURN a.name AS actor, a.birth_date AS birth_date, r.inferred AS inferred, r.source AS source","[{""actor"": ""Richard Madden"", ""birth_date"": ""1986-06-18"", ""inferred"": false, ""source"": ""wikidata""}]","According to the database, Robb Stark was played by Richard Madden, who was born on 1986-06-18.
+
+Source: this answer comes from information retrieved from Wikidata (external knowledge base).",wikidata,wikidata,True,True,all key items present,,1,pruned,1384,2.079,204.7
+R1,Relationship,"Who betrayed Robb Stark, and how?","Walder Frey (orchestrated the Red Wedding), Roose Bolton (orchestrated the Red Wedding, killed Robb, seized Winterfell) and Theon Greyjoy (seized Winterfell). BETRAYED is inferred by rule R5.","MATCH (traitor:Character)-[r:BETRAYED]->(king:Character {name:'Robb Stark'})
+RETURN traitor.name AS traitor, r.evidence AS evidence, r.rule AS rule, r.inferred AS inferred, r.source AS source
+LIMIT 50","[{""traitor"": ""Walder Frey"", ""evidence"": [""orchestrated Red Wedding""], ""rule"": ""R5-servant-acts-against-king"", ""inferred"": true, ""source"": ""inference""}, {""traitor"": ""Roose Bolton"", ""evidence"": [""orchestrated Red Wedding"", ""killed Robb Stark"", ""seized Winterfell""], ""rule"": ""R5-servant-acts-against-king"", ""inferred"": true, ""source"": ""inference""}, {""traitor"": ""Theon Greyjoy"", ""evidence"": [""seized Winterfell""], ""rule"": ""R5-servant-acts-against-king"", ""inferred"": true, ""source"": ""inference""}]","Based on the database results, Robb Stark was betrayed by the following individuals and ways:
+
+- **Walder Frey**, who orchestrated the Red Wedding.
+- **Roose Bolton**, who orchestrated the Red Wedding, killed Robb Stark, and seized Winterfell.
+- **Theon Greyjoy**, who seized Winterfell.
+
+Source: this answer comes from relationships produced by the graph's inference rules.",inferred,inferred,True,True,all key items present,,1,pruned,1251,1.559,244.4
+R2,Relationship,Who are Joffrey Baratheon's uncles and aunts?,Stannis Baratheon and Renly Baratheon (via Robert) and Tyrion Lannister (via Cersei). Jaime is excluded because he is Joffrey's biological father. Inferred by the chained rules R4 -> R8.,"MATCH (c:Character {name:'Joffrey Baratheon'})-[r:UNCLE_OR_AUNT_OF]-(u:Character)
+RETURN u.name AS uncle_or_aunt, r.inferred AS inferred, r.source AS source
+LIMIT 50","[{""uncle_or_aunt"": ""Stannis Baratheon"", ""inferred"": true, ""source"": ""inference""}, {""uncle_or_aunt"": ""Renly Baratheon"", ""inferred"": true, ""source"": ""inference""}, {""uncle_or_aunt"": ""Tyrion Lannister"", ""inferred"": true, ""source"": ""inference""}]","Based on the database result, Joffrey Baratheon's uncles and aunts are Stannis Baratheon, Renly Baratheon, and Tyrion Lannister (totaling 3 uncles or aunts).
+
+Source: this answer comes from relationships produced by the graph's inference rules.",inferred,inferred,True,True,all key items present,,1,pruned,1244,1.964,217.2
+R3,Relationship,What is the relationship between Petyr Baelish and Joffrey Baratheon?,"Petyr Baelish served Joffrey as Master of Coin (explicit SERVES) and betrayed him (inferred BETRAYED: he orchestrated the Purple Wedding, where Joffrey died).","MATCH (a:Character {name:'Petyr Baelish'})-[r]-(b:Character {name:'Joffrey Baratheon'})
+RETURN type(r) AS relationship, startNode(r).name AS from, endNode(r).name AS to,
+       properties(r) AS details, r.inferred AS inferred, r.source AS source","[{""relationship"": ""SERVES"", ""from"": ""Petyr Baelish"", ""to"": ""Joffrey Baratheon"", ""details"": {""role"": ""Master of Coin"", ""inferred"": false, ""source"": ""manual""}, ""inferred"": false, ""source"": ""manual""}, {""relationship"": ""BETRAYED"", ""from"": ""Petyr Baelish"", ""to"": ""Joffrey Baratheon"", ""details"": {""evidence"": [""orchestrated Purple Wedding""], ""inferred"": true, ""rule"": ""R5-servant-acts-against-king"", ""source"": ""inference""}, ""inferred"": true, ""source"": ""inference""}]","Based on the database result, Petyr Baelish has two relationships with Joffrey Baratheon:
+
+1. He **SERVES** Joffrey Baratheon in the role of ""Master of Coin"" (source: manual).
+2. He **BETRAYED** Joffrey Baratheon, with the evidence that he ""orchestrated Purple Wedding"" (source: inference).
+
+Source: this answer comes from explicit relationships of our hand-built graph, and relationships produced by the graph's inference rules.",explicit+inferred,mixed,True,True,all key items present,,1,pruned-relationship,1345,2.015,242.5
+P1,Path-finding,How is Greatjon Umber connected to Melisandre?,"Shortest connection has 5 hops, e.g. Greatjon Umber -SERVES-> Robb Stark <-PARENT_OF- Eddard Stark <-KILLED- Joffrey Baratheon -ENEMY_OF- Stannis Baratheon <-SERVES- Melisandre (50 shortest paths exist).","MATCH p = shortestPath((a:Character {name:'Greatjon Umber'})-[*..8]-(b:Character {name:'Melisandre'}))
+WHERE all(n IN nodes(p) WHERE NOT n:Resource)
+RETURN [r IN relationships(p) | startNode(r).name + ' -[' + type(r) + ']-> ' + endNode(r).name] AS steps,
+       [r IN relationships(p) | type(r)] AS path_rels,
+       [r IN relationships(p) | r.inferred] AS inferred, [r IN relationships(p) | r.source] AS source","[{""steps"": [""Greatjon Umber -[SERVES]-> Robb Stark"", ""Robb Stark -[CAPTURED]-> Jaime Lannister"", ""Jaime Lannister -[PARENT_OF]-> Joffrey Baratheon"", ""Joffrey Baratheon -[ENEMY_OF]-> Stannis Baratheon"", ""Melisandre -[SERVES]-> Stannis Baratheon""], ""path_rels"": [""SERVES"", ""CAPTURED"", ""PARENT_OF"", ""ENEMY_OF"", ""SERVES""], ""inferred"": [false, false, false, true, false], ""source"": [""manual"", ""manual"", ""manual"", ""inference"", ""manual""]}]","Based on the database result, Greatjon Umber is connected to Melisandre through a path of 5 hops with the following steps:
+1. Greatjon Umber -[SERVES]-> Robb Stark
+2. Robb Stark -[CAPTURED]-> Jaime Lannister
+3. Jaime Lannister -[PARENT_OF]-> Joffrey Baratheon
+4. Joffrey Baratheon -[ENEMY_OF]-> Stannis Baratheon
+5. Melisandre -[SERVES]-> Stannis Baratheon
+
+Source: this answer comes from explicit relationships of our hand-built graph, and relationships produced by the graph's inference rules.",explicit+inferred,mixed,True,True,hops=5 (gold 5),,1,pruned-path,1319,2.836,238.1
+P2,Path-finding,How is Robin Arryn connected to Shireen Baratheon?,"Shortest connection has 5 hops, e.g. Robin Arryn <-PARENT_OF- Lysa Arryn -MEMBER_OF-> House Tully -FOUGHT_AGAINST- House Lannister -FOUGHT_AGAINST- House Baratheon <-MEMBER_OF- Shireen Baratheon.","MATCH p = shortestPath((a:Character {name:'Robin Arryn'})-[*..8]-(b:Character {name:'Shireen Baratheon'}))
+WHERE all(n IN nodes(p) WHERE NOT n:Resource)
+RETURN [r IN relationships(p) | startNode(r).name + ' -[' + type(r) + ']-> ' + endNode(r).name] AS steps,
+       [r IN relationships(p) | type(r)] AS path_rels,
+       [r IN relationships(p) | r.inferred] AS inferred, [r IN relationships(p) | r.source] AS source","[{""steps"": [""Edmure Tully -[UNCLE_OR_AUNT_OF]-> Robin Arryn"", ""Edmure Tully -[UNCLE_OR_AUNT_OF]-> Sansa Stark"", ""Tyrion Lannister -[MARRIED_TO]-> Sansa Stark"", ""Stannis Baratheon -[ENEMY_OF]-> Tyrion Lannister"", ""Stannis Baratheon -[PARENT_OF]-> Shireen Baratheon""], ""path_rels"": [""UNCLE_OR_AUNT_OF"", ""UNCLE_OR_AUNT_OF"", ""MARRIED_TO"", ""ENEMY_OF"", ""PARENT_OF""], ""inferred"": [true, true, false, true, false], ""source"": [""inference"", ""inference"", ""manual"", ""inference"", ""manual""]}]","Based on the database result, the path between Robin Arryn and Shireen Baratheon has 5 hops and consists of the following steps:
+1. Edmure Tully -[UNCLE_OR_AUNT_OF]-> Robin Arryn
+2. Edmure Tully -[UNCLE_OR_AUNT_OF]-> Sansa Stark
+3. Tyrion Lannister -[MARRIED_TO]-> Sansa Stark
+4. Stannis Baratheon -[ENEMY_OF]-> Tyrion Lannister
+5. Stannis Baratheon -[PARENT_OF]-> Shireen Baratheon
+
+Source: this answer comes from explicit relationships of our hand-built graph, and relationships produced by the graph's inference rules.",explicit+inferred,mixed,True,True,hops=5 (gold 5),,1,pruned-path,1320,4.018,257.5
+P3,Path-finding,How is Robert Baratheon connected to Walder Frey?,"Shortest connection has 4 hops, e.g. Robert Baratheon -MARRIED_TO-> Cersei Lannister -MEMBER_OF-> House Lannister <-ALLIED_WITH- House Frey <-MEMBER_OF- Walder Frey.","MATCH p = shortestPath((a:Character {name:'Robert Baratheon'})-[*..8]-(b:Character {name:'Walder Frey'}))
+WHERE all(n IN nodes(p) WHERE NOT n:Resource)
+RETURN [r IN relationships(p) | startNode(r).name + ' -[' + type(r) + ']-> ' + endNode(r).name] AS steps,
+       [r IN relationships(p) | type(r)] AS path_rels,
+       [r IN relationships(p) | r.inferred] AS inferred, [r IN relationships(p) | r.source] AS source","[{""steps"": [""Robert Baratheon -[PARENT_OF]-> Tommen Baratheon"", ""Jaime Lannister -[PARENT_OF]-> Tommen Baratheon"", ""Robb Stark -[CAPTURED]-> Jaime Lannister"", ""Walder Frey -[SERVES]-> Robb Stark""], ""path_rels"": [""PARENT_OF"", ""PARENT_OF"", ""CAPTURED"", ""SERVES""], ""inferred"": [false, false, false, false], ""source"": [""manual"", ""manual"", ""manual"", ""manual""]}]","Based on the database result, Robert Baratheon is connected to Walder Frey through a path with 4 hops consisting of the following steps:
+1. Robert Baratheon -[PARENT_OF]-> Tommen Baratheon
+2. Jaime Lannister -[PARENT_OF]-> Tommen Baratheon
+3. Robb Stark -[CAPTURED]-> Jaime Lannister
+4. Walder Frey -[SERVES]-> Robb Stark
+
+Source: this answer comes from explicit relationships of our hand-built graph.",explicit,mixed,True,True,hops=4 (gold 4),,1,pruned-path,1319,1.714,206.5
+L1,Listing,Which characters fought on the Lannister side at the Battle of the Blackwater?,"Tyrion Lannister, Tywin Lannister, Joffrey Baratheon, Sandor Clegane and Loras Tyrell.","MATCH (c:Character)-[r:FOUGHT_IN {side: 'Lannister'}]->(e:Event {name: 'Battle of the Blackwater'})
+RETURN c.name AS character, r.role AS role, r.side AS side, r.inferred AS inferred, r.source AS source
+LIMIT 50","[{""character"": ""Joffrey Baratheon"", ""role"": ""King on the walls"", ""side"": ""Lannister"", ""inferred"": false, ""source"": ""manual""}, {""character"": ""Tywin Lannister"", ""role"": ""Relief force commander"", ""side"": ""Lannister"", ""inferred"": false, ""source"": ""manual""}, {""character"": ""Tyrion Lannister"", ""role"": ""Defence commander"", ""side"": ""Lannister"", ""inferred"": false, ""source"": ""manual""}, {""character"": ""Sandor Clegane"", ""role"": ""Fighter (deserted)"", ""side"": ""Lannister"", ""inferred"": false, ""source"": ""manual""}, {""character"": ""Loras Tyrell"", ""role"": ""Tyrell relief force"", ""side"": ""Lannister"", ""inferred"": false","Based on the database result, the characters who fought on the Lannister side at the Battle of the Blackwater are:
+
+1. Joffrey Baratheon (Role: King on the walls)
+2. Tywin Lannister (Role: Relief force commander)
+3. Tyrion Lannister (Role: Defence commander)
+4. Sandor Clegane (Role: Fighter (deserted))
+5. Loras Tyrell (Role: Tyrell relief force)
+
+Source: this answer comes from explicit relationships of our hand-built graph.",explicit,explicit,True,True,all key items present,,1,pruned,1396,1.928,249.1
+L2,Listing,Which houses did House Lannister fight against?,"House Baratheon, House Bolton, House Greyjoy, House Stark and House Tully (FOUGHT_AGAINST, inferred by the chained rule R9 from ENEMY_OF).","MATCH (h:House {name:'House Lannister'})-[r:FOUGHT_AGAINST]-(e:House)
+RETURN e.name AS house, r.battles AS battles, r.evidence AS evidence, r.inferred AS inferred, r.source AS source
+ORDER BY e.name ASC","[{""house"": ""House Baratheon"", ""battles"": [""Battle of the Blackwater""], ""evidence"": [""Stannis Baratheon vs Tywin Lannister"", ""Stannis Baratheon vs Tyrion Lannister""], ""inferred"": true, ""source"": ""inference""}, {""house"": ""House Bolton"", ""battles"": [""Battle of the Green Fork""], ""evidence"": [""Roose Bolton vs Tywin Lannister"", ""Roose Bolton vs Tyrion Lannister""], ""inferred"": true, ""source"": ""inference""}, {""house"": ""House Greyjoy"", ""battles"": [""Battle of the Whispering Wood""], ""evidence"": [""Jaime Lannister vs Theon Greyjoy""], ""inferred"": true, ""source"": ""inference""}, {""house"": ""House Stark"", ""battles","House Lannister fought against the following houses:
+- House Baratheon (in the Battle of the Blackwater)
+- House Bolton (in the Battle of the Green Fork)
+- House Greyjoy (in the Battle of the Whispering Wood)
+- House Stark (in the Battle of the Whispering Wood)
+- House Tully (in the Siege of Riverrun)
+
+Source: this answer comes from relationships produced by the graph's inference rules.",inferred,inferred,True,True,all key items present,,1,pruned,1529,4.921,231.9
+L3,Listing,Who are the grandchildren of Hoster Tully?,"Robb, Sansa, Arya, Bran and Rickon Stark (through Catelyn) and Robin Arryn (through Lysa). ANCESTOR_OF with generations = 2, inferred by the transitive rule R7.","MATCH (a:Character {name:'Hoster Tully'})-[r:ANCESTOR_OF {generations: 2}]->(c:Character)
+RETURN c.name AS grandchild, r.generations AS generations, r.inferred AS inferred, r.source AS source
+LIMIT 50","[{""grandchild"": ""Robb Stark"", ""generations"": 2, ""inferred"": true, ""source"": ""inference""}, {""grandchild"": ""Sansa Stark"", ""generations"": 2, ""inferred"": true, ""source"": ""inference""}, {""grandchild"": ""Arya Stark"", ""generations"": 2, ""inferred"": true, ""source"": ""inference""}, {""grandchild"": ""Bran Stark"", ""generations"": 2, ""inferred"": true, ""source"": ""inference""}, {""grandchild"": ""Rickon Stark"", ""generations"": 2, ""inferred"": true, ""source"": ""inference""}, {""grandchild"": ""Robin Arryn"", ""generations"": 2, ""inferred"": true, ""source"": ""inference""}]","Based on the database results, the grandchildren of Hoster Tully are Robb Stark, Sansa Stark, Arya Stark, Bran Stark, Rickon Stark, and Robin Arryn.
+
+Source: this answer comes from relationships produced by the graph's inference rules.",inferred,inferred,True,True,all key items present,,1,pruned,1300,2.212,234.5
+C1,Comparison,"Who killed more characters, Arya Stark or Ramsay Bolton?","Arya Stark: 3 (Walder Frey, Lothar Frey, Black Walder Rivers) vs Ramsay Bolton: 2 (Roose Bolton, Rickon Stark). Arya killed more.","MATCH (c:Character)-[r:KILLED]->(:Character)
+WHERE c.name IN ['Arya Stark', 'Ramsay Bolton']
+RETURN c.name AS killer, count(r) AS kills, collect(r.inferred) AS inferred, collect(r.source) AS source
+ORDER BY kills DESC
+LIMIT 50","[{""killer"": ""Arya Stark"", ""kills"": 3, ""inferred"": [false, false, false], ""source"": [""manual"", ""manual"", ""manual""]}, {""killer"": ""Ramsay Bolton"", ""kills"": 2, ""inferred"": [false, false], ""source"": [""manual"", ""manual""]}]","Arya Stark killed more characters, with 3 kills compared to Ramsay Bolton, who had 2 kills.
+
+Source: this answer comes from explicit relationships of our hand-built graph.",explicit,explicit,True,True,all key items present,,1,pruned,1329,2.287,244.5
+C2,Comparison,"Which house has more members, House Stark or House Lannister?","House Stark has 8 members (incl. Catelyn and Talisa by marriage), House Lannister has 5. House Stark has more.","MATCH (c:Character)-[r:MEMBER_OF]->(h:House)
+WHERE h.name IN ['House Stark', 'House Lannister']
+RETURN h.name AS house, count(c) AS member_count, collect(r.inferred) AS inferred, collect(r.source) AS source
+ORDER BY member_count DESC
+LIMIT 50","[{""house"": ""House Stark"", ""member_count"": 8, ""inferred"": [false, false, false, false, false, false, false, false], ""source"": [""manual"", ""manual"", ""manual"", ""manual"", ""manual"", ""manual"", ""manual"", ""manual""]}, {""house"": ""House Lannister"", ""member_count"": 5, ""inferred"": [false, false, false, false, false], ""source"": [""manual"", ""manual"", ""manual"", ""manual"", ""manual""]}]","House Stark has more members, with 8 members, compared to House Lannister, which has 5 members.
+
+Source: this answer comes from explicit relationships of our hand-built graph.",explicit,explicit,True,True,all key items present,,1,pruned,1200,1.75,247.4
+C3,Comparison,Which of the five kings fought in the most battles?,"Stannis Baratheon, with 2 battles (Blackwater and Winterfell). Joffrey and Robb fought in 1 each, Renly and Balon in none.","MATCH (k:King)-[r:FOUGHT_IN]->(b:Event:Battle)
+RETURN k.name AS king, count(b) AS battles, collect(r.inferred) AS inferred, collect(r.source) AS source
+ORDER BY battles DESC
+LIMIT 50","[{""king"": ""Stannis Baratheon"", ""battles"": 2, ""inferred"": [false, false], ""source"": [""manual"", ""manual""]}, {""king"": ""Robb Stark"", ""battles"": 1, ""inferred"": [false], ""source"": [""manual""]}, {""king"": ""Joffrey Baratheon"", ""battles"": 1, ""inferred"": [false], ""source"": [""manual""]}]","Based on the database result, Stannis Baratheon fought in the most battles with 2 battles, followed by Robb Stark with 1 battle, and Joffrey Baratheon with 1 battle.
+
+Source: this answer comes from explicit relationships of our hand-built graph.",explicit,explicit,True,True,all key items present,,1,pruned,1414,0.628,243.5

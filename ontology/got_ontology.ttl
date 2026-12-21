@@ -1,0 +1,216 @@
+@prefix got: <http://inf528.example.org/got#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+got:Actor a rdfs:Class ;
+    rdfs:label "Actor" ;
+    rdfs:comment "A real-world actor who played a character in the TV series (imported from Wikidata)."@en .
+
+got:Battle a rdfs:Class ;
+    rdfs:label "Battle" ;
+    rdfs:comment "An armed engagement between opposing sides."@en ;
+    rdfs:subClassOf got:Event .
+
+got:Castle a rdfs:Class ;
+    rdfs:label "Castle" ;
+    rdfs:comment "A fortified seat or stronghold."@en ;
+    rdfs:subClassOf got:Location .
+
+got:Character a rdfs:Class ;
+    rdfs:label "Character" ;
+    rdfs:comment "A person who takes part in the War of the Five Kings."@en .
+
+got:Event a rdfs:Class ;
+    rdfs:label "Event" ;
+    rdfs:comment "Something that happened during (or triggered) the war."@en .
+
+got:House a rdfs:Class ;
+    rdfs:label "House" ;
+    rdfs:comment "A noble house of Westeros."@en .
+
+got:King a rdfs:Class ;
+    rdfs:label "King" ;
+    rdfs:comment "One of the five claimants who called themselves king during the war."@en ;
+    rdfs:subClassOf got:Character .
+
+got:Location a rdfs:Class ;
+    rdfs:label "Location" ;
+    rdfs:comment "A castle, city, river, forest or other place in Westeros."@en .
+
+got:Lord a rdfs:Class ;
+    rdfs:label "Lord" ;
+    rdfs:comment "A character who is (or was) head of a noble house. Assigned by inference rule R6 from HEAD_OF."@en ;
+    rdfs:subClassOf got:Character .
+
+got:Siege a rdfs:Class ;
+    rdfs:label "Siege" ;
+    rdfs:comment "A battle in which one side besieges a fortified place."@en ;
+    rdfs:subClassOf got:Battle .
+
+got:Wedding a rdfs:Class ;
+    rdfs:label "Wedding" ;
+    rdfs:comment "A wedding that became a turning point of the war."@en ;
+    rdfs:subClassOf got:Event .
+
+got:ALLIED_WITH a rdf:Property ;
+    rdfs:label "ALLIED_WITH" ;
+    rdfs:comment "Alliance between houses (symmetric in meaning)."@en ;
+    rdfs:domain got:House ;
+    rdfs:range got:House .
+
+got:ANCESTOR_OF a rdf:Property ;
+    rdfs:label "ANCESTOR_OF" ;
+    rdfs:comment "INFERRED (R7): transitive closure of PARENT_OF (2+ generations)."@en ;
+    rdfs:domain got:Character ;
+    rdfs:range got:Character .
+
+got:BETRAYED a rdf:Property ;
+    rdfs:label "BETRAYED" ;
+    rdfs:comment "INFERRED (R5): a SERVES k and (a ORCHESTRATED an event k was VICTIM_OF, or a KILLED k, or a SEIZED the location k RULES_FROM)."@en ;
+    rdfs:domain got:Character ;
+    rdfs:range got:King .
+
+got:CAPTURED a rdf:Property ;
+    rdfs:label "CAPTURED" ;
+    rdfs:comment "Character took another prisoner."@en ;
+    rdfs:domain got:Character ;
+    rdfs:range got:Character .
+
+got:ENEMY_OF a rdf:Property ;
+    rdfs:label "ENEMY_OF" ;
+    rdfs:comment "INFERRED (R2): opposing sides of the same battle."@en ;
+    rdfs:domain got:Character ;
+    rdfs:range got:Character .
+
+got:FOUGHT_AGAINST a rdf:Property ;
+    rdfs:label "FOUGHT_AGAINST" ;
+    rdfs:comment "INFERRED (R9, chained on ENEMY_OF): members of the two houses were enemies in battle."@en ;
+    rdfs:domain got:House ;
+    rdfs:range got:House .
+
+got:FOUGHT_IN a rdf:Property ;
+    rdfs:label "FOUGHT_IN" ;
+    rdfs:comment "Character fought in a battle (edge property 'side')."@en ;
+    rdfs:domain got:Character ;
+    rdfs:range got:Battle .
+
+got:HEAD_OF a rdf:Property ;
+    rdfs:label "HEAD_OF" ;
+    rdfs:comment "Character is (or was) head of the house."@en ;
+    rdfs:domain got:Character ;
+    rdfs:range got:House .
+
+got:KILLED a rdf:Property ;
+    rdfs:label "KILLED" ;
+    rdfs:comment "Character killed (or had killed) another."@en ;
+    rdfs:domain got:Character ;
+    rdfs:range got:Character .
+
+got:MARRIED_TO a rdf:Property ;
+    rdfs:label "MARRIED_TO" ;
+    rdfs:comment "Marriage (symmetric in meaning)."@en ;
+    rdfs:domain got:Character ;
+    rdfs:range got:Character .
+
+got:MEMBER_OF a rdf:Property ;
+    rdfs:label "MEMBER_OF" ;
+    rdfs:comment "Character belongs to a noble house."@en ;
+    rdfs:domain got:Character ;
+    rdfs:range got:House .
+
+got:ORCHESTRATED a rdf:Property ;
+    rdfs:label "ORCHESTRATED" ;
+    rdfs:comment "Character planned / ordered an event."@en ;
+    rdfs:domain got:Character ;
+    rdfs:range got:Event .
+
+got:PARENT_OF a rdf:Property ;
+    rdfs:label "PARENT_OF" ;
+    rdfs:comment "Parent -> child."@en ;
+    rdfs:domain got:Character ;
+    rdfs:range got:Character .
+
+got:PART_OF a rdf:Property ;
+    rdfs:label "PART_OF" ;
+    rdfs:comment "Sub-event of a larger event."@en ;
+    rdfs:domain got:Event ;
+    rdfs:range got:Event .
+
+got:PLAYED_BY a rdf:Property ;
+    rdfs:label "PLAYED_BY" ;
+    rdfs:comment "WIKIDATA (P175 performer): actor who played the character."@en ;
+    rdfs:domain got:Character ;
+    rdfs:range got:Actor .
+
+got:RULES_FROM a rdf:Property ;
+    rdfs:label "RULES_FROM" ;
+    rdfs:comment "Seat of power of a claimed king."@en ;
+    rdfs:domain got:King ;
+    rdfs:range got:Location .
+
+got:SEATED_AT a rdf:Property ;
+    rdfs:label "SEATED_AT" ;
+    rdfs:comment "Ancestral seat of a house."@en ;
+    rdfs:domain got:House ;
+    rdfs:range got:Location .
+
+got:SEIZED a rdf:Property ;
+    rdfs:label "SEIZED" ;
+    rdfs:comment "Character took control of a place."@en ;
+    rdfs:domain got:Character ;
+    rdfs:range got:Location .
+
+got:SERVES a rdf:Property ;
+    rdfs:label "SERVES" ;
+    rdfs:comment "Character serves a king."@en ;
+    rdfs:domain got:Character ;
+    rdfs:range got:King .
+
+got:SIBLING_OF a rdf:Property ;
+    rdfs:label "SIBLING_OF" ;
+    rdfs:comment "Siblings (symmetric). Stated explicitly or INFERRED by R4."@en ;
+    rdfs:domain got:Character ;
+    rdfs:range got:Character .
+
+got:STAYED_AT a rdf:Property ;
+    rdfs:label "STAYED_AT" ;
+    rdfs:comment "Character lived or was held at a place during the war."@en ;
+    rdfs:domain got:Character ;
+    rdfs:range got:Location .
+
+got:SUCCEEDED a rdf:Property ;
+    rdfs:label "SUCCEEDED" ;
+    rdfs:comment "Successor -> predecessor in a title (property 'title')."@en ;
+    rdfs:domain got:Character ;
+    rdfs:range got:Character .
+
+got:SWORN_TO a rdf:Property ;
+    rdfs:label "SWORN_TO" ;
+    rdfs:comment "Vassal house -> liege house."@en ;
+    rdfs:domain got:House ;
+    rdfs:range got:House .
+
+got:TOOK_PLACE_AT a rdf:Property ;
+    rdfs:label "TOOK_PLACE_AT" ;
+    rdfs:comment "Where an event happened."@en ;
+    rdfs:domain got:Event ;
+    rdfs:range got:Location .
+
+got:TRIGGERED a rdf:Property ;
+    rdfs:label "TRIGGERED" ;
+    rdfs:comment "Event caused another event."@en ;
+    rdfs:domain got:Event ;
+    rdfs:range got:Event .
+
+got:UNCLE_OR_AUNT_OF a rdf:Property ;
+    rdfs:label "UNCLE_OR_AUNT_OF" ;
+    rdfs:comment "INFERRED (R8, chained on SIBLING_OF): sibling of a parent."@en ;
+    rdfs:domain got:Character ;
+    rdfs:range got:Character .
+
+got:VICTIM_OF a rdf:Property ;
+    rdfs:label "VICTIM_OF" ;
+    rdfs:comment "Character died / suffered in an event."@en ;
+    rdfs:domain got:Character ;
+    rdfs:range got:Event .
+

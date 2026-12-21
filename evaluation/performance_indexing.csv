@@ -1,0 +1,9 @@
+query,plan before,plan after,db hits before,db hits after,db hits saved,avg ms before,avg ms after
+Entity lookup,NodeByLabelScan,NodeIndexSeek,96,3,97%,1.567,1.533
+Relationship,DirectedRelationshipTypeScan,NodeIndexSeek,34,20,41%,1.933,1.9
+Listing,NodeByLabelScan,NodeByLabelScan,47,47,0%,1.8,1.767
+Path (5 hops),NodeByLabelScan,MultiNodeIndexSeek,447,261,42%,2.5,1.867
+Comparison,DirectedRelationshipTypeScan,NodeIndexSeek,62,11,82%,1.933,1.6
+Events by year,NodeByLabelScan,NodeIndexSeek,31,11,65%,1.533,1.533
+Class instances,NodeByLabelScan,NodeIndexSeek,71,50,30%,1.6,1.533
+TOTAL,,,788,403,49%,12.866,11.733
