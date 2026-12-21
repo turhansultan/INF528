@@ -11,6 +11,7 @@ Our Python app turns a question into Cypher, checks it, runs a read query in Neo
 - [Slides in English](docs/Slides.pdf)
 - [Course repository](https://github.com/turhansultan/INF528)
 - [Group repository](https://github.com/nebulut/INF528)
+- [Pull request #2](https://github.com/turhansultan/INF528/pull/2)
 
 ## Running the project
 
