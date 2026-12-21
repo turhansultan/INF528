@@ -7,7 +7,7 @@
 ## Repository & Pull Request Links
 - **Course Repository:** https://github.com/turhansultan/INF528
 - **Forked Repository Link:** https://github.com/SB1lal/INF528
-- **Pull Request Link:** `https://github.com/turhansultan/INF528/pull/<PR_NUMBER>` *(to be updated upon opening PR)*
+- **Pull Request Link:** https://github.com/turhansultan/INF528/pull/5
 - **HW4 Base Repository:** https://github.com/SB1lal/Solar-System-KG
 
 ---
