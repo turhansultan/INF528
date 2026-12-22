@@ -1,0 +1,82 @@
+[
+  {
+    "id": "E1",
+    "question_type": "Entity information",
+    "expected_provenance": "explicit",
+    "question": "Tell me about Europa, including its diameter, orbital period, discovery year, and notable feature.",
+    "gold_answer": "Europa is a moon with a diameter of 3,122 km, an orbital period of 3.55 days, discovered in 1610, known for its icy crust covering a subsurface liquid water ocean. (Explicit KG fact)",
+    "required_facts": ["3122", "3.55", "1610", "ocean"]
+  },
+  {
+    "id": "E2",
+    "question_type": "Entity information",
+    "expected_provenance": "wikidata",
+    "question": "According to Wikidata, what are the Wikidata QID, surface gravity, and orbital eccentricity of Mars?",
+    "gold_answer": "According to Wikidata, Mars has QID Q111, a surface gravity of 3.71 m/s^2, and an orbital eccentricity of 0.0934. (Wikidata external KB)",
+    "required_facts": ["Q111", "3.71", "0.0934", "wikidata"]
+  },
+  {
+    "id": "E3",
+    "question_type": "Relationship",
+    "expected_provenance": "inferred",
+    "question": "Does Charon indirectly orbit the Sun, and via which celestial body?",
+    "gold_answer": "Yes, Charon indirectly orbits the Sun via the dwarf planet Pluto. (Inferred via ORBITS_SUN_INDIRECTLY, inferred: true)",
+    "required_facts": ["Charon", "Pluto", "Sun", "infer"]
+  },
+  {
+    "id": "E4",
+    "question_type": "Relationship",
+    "expected_provenance": "inferred",
+    "question": "Which Solar System region did Apollo 11 explore according to the graph's chained inference rule?",
+    "gold_answer": "Apollo 11 explored the Inner Solar System, derived by chaining Apollo 11 EXPLORED Moon with the inferred Moon INDIRECTLY_LOCATED_IN Inner Solar System edge. (Inferred via EXPLORED_REGION, inferred: true)",
+    "required_facts": ["Apollo 11", "Inner Solar System", "infer"]
+  },
+  {
+    "id": "E5",
+    "question_type": "Listing",
+    "expected_provenance": "wikidata",
+    "question": "Which moons in the Knowledge Graph were discovered by Galileo Galilei according to Wikidata?",
+    "gold_answer": "According to Wikidata (DISCOVERED_BY, source: 'wikidata'), Galileo Galilei discovered four modeled moons: Io, Europa, Ganymede, and Callisto.",
+    "required_facts": ["Io", "Europa", "Ganymede", "Callisto", "wikidata"]
+  },
+  {
+    "id": "E6",
+    "question_type": "Listing",
+    "expected_provenance": "inferred",
+    "question": "Which moons are indirectly located in the Outer Solar System?",
+    "gold_answer": "Eight modeled moons are indirectly located in the Outer Solar System: Io, Europa, Ganymede, Callisto (via Jupiter), Titan, Enceladus, Rhea (via Saturn), and Triton (via Neptune). (Inferred via INDIRECTLY_LOCATED_IN, inferred: true)",
+    "required_facts": ["Io", "Europa", "Ganymede", "Callisto", "Titan", "Enceladus", "Rhea", "Triton", "infer"]
+  },
+  {
+    "id": "E7",
+    "question_type": "Path-finding",
+    "expected_provenance": "explicit",
+    "question": "Find the shortest path using only explicit ORBITS and EXPLORED relationships from Apollo 11 to Charon.",
+    "gold_answer": "A 5-hop explicit path connects Apollo 11 to Charon: Apollo 11 -[EXPLORED]-> Moon -[ORBITS]-> Earth -[ORBITS]-> Sun <-[ORBITS]- Pluto <-[ORBITS]- Charon.",
+    "required_facts": ["Apollo 11", "Moon", "Earth", "Sun", "Pluto", "Charon"]
+  },
+  {
+    "id": "E8",
+    "question_type": "Path-finding",
+    "expected_provenance": "mixed",
+    "question": "How are the astronomers Christiaan Huygens and William Lassell connected through the Solar System graph?",
+    "gold_answer": "A 5-hop mixed path (combining Wikidata DISCOVERED_BY with explicit ORBITS and EXPLORED edges) connects them: Christiaan Huygens <-[DISCOVERED_BY]- Titan -[ORBITS]-> Saturn <-[EXPLORED]- Voyager 2 -[EXPLORED]-> Triton -[DISCOVERED_BY]-> William Lassell.",
+    "required_facts": ["Christiaan Huygens", "Titan", "Voyager 2", "Triton", "William Lassell", "wikidata"]
+  },
+  {
+    "id": "E9",
+    "question_type": "Comparison",
+    "expected_provenance": "explicit",
+    "question": "Compare the number of moons of Jupiter and Saturn, including both total known moons and modeled moons in the Knowledge Graph.",
+    "gold_answer": "Jupiter has 115 total known moons (4 modeled in the KG: Io, Europa, Ganymede, Callisto), whereas Saturn has 293 total known moons (3 modeled in the KG: Titan, Enceladus, Rhea). (Explicit KG facts)",
+    "required_facts": ["115", "293", "4", "3"]
+  },
+  {
+    "id": "E10",
+    "question_type": "Comparison",
+    "expected_provenance": "wikidata",
+    "question": "Using Wikidata data, compare the launch date, COSPAR ID, and operating agency of Voyager 1 and New Horizons.",
+    "gold_answer": "According to Wikidata, Voyager 1 launched on 1977-09-05 (COSPAR ID 1977-084A, operated by NASA), while New Horizons launched on 2006-01-19 (COSPAR ID 2006-001A, operated by NASA). (Wikidata external KB)",
+    "required_facts": ["1977-09-05|september 5, 1977", "1977-084A", "2006-01-19|january 19, 2006", "2006-001A", "NASA", "wikidata"]
+  }
+]

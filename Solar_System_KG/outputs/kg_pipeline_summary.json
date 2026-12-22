@@ -1,0 +1,112 @@
+{
+  "stage1_lpg": {
+    "nodes": 36,
+    "relationships": 59,
+    "pre_inference_query": 0
+  },
+  "inferred_breakdown": [
+    {
+      "rel_type": "EXPLORED_REGION",
+      "cnt": 10
+    },
+    {
+      "rel_type": "INDIRECTLY_LOCATED_IN",
+      "cnt": 12
+    },
+    {
+      "rel_type": "ORBITS_SUN_INDIRECTLY",
+      "cnt": 12
+    }
+  ],
+  "unlinked_domain_nodes": 0,
+  "validation_total_checked": 121,
+  "validation_total_violations": 0,
+  "validation_audit": [
+    {
+      "rel_type": "DISCOVERED_BY",
+      "expected_domain": "CelestialBody",
+      "expected_range": "Astronomer",
+      "checked_edges": 19,
+      "valid_edges": 19,
+      "violations": 0
+    },
+    {
+      "rel_type": "EXPLORED",
+      "expected_domain": "SpaceMission",
+      "expected_range": "CelestialBody",
+      "checked_edges": 24,
+      "valid_edges": 24,
+      "violations": 0
+    },
+    {
+      "rel_type": "EXPLORED_REGION",
+      "expected_domain": "SpaceMission",
+      "expected_range": "Region",
+      "checked_edges": 10,
+      "valid_edges": 10,
+      "violations": 0
+    },
+    {
+      "rel_type": "INDIRECTLY_LOCATED_IN",
+      "expected_domain": "Moon",
+      "expected_range": "Region",
+      "checked_edges": 12,
+      "valid_edges": 12,
+      "violations": 0
+    },
+    {
+      "rel_type": "LOCATED_IN",
+      "expected_domain": "CelestialBody",
+      "expected_range": "Region",
+      "checked_edges": 10,
+      "valid_edges": 10,
+      "violations": 0
+    },
+    {
+      "rel_type": "NEXT_REGION",
+      "expected_domain": "Region",
+      "expected_range": "Region",
+      "checked_edges": 3,
+      "valid_edges": 3,
+      "violations": 0
+    },
+    {
+      "rel_type": "OPERATED_BY",
+      "expected_domain": "SpaceMission",
+      "expected_range": "SpaceAgency",
+      "checked_edges": 9,
+      "valid_edges": 9,
+      "violations": 0
+    },
+    {
+      "rel_type": "ORBITS",
+      "expected_domain": "CelestialBody",
+      "expected_range": "CelestialBody",
+      "checked_edges": 22,
+      "valid_edges": 22,
+      "violations": 0
+    },
+    {
+      "rel_type": "ORBITS_SUN_INDIRECTLY",
+      "expected_domain": "Moon",
+      "expected_range": "Star",
+      "checked_edges": 12,
+      "valid_edges": 12,
+      "violations": 0
+    }
+  ],
+  "final_kg": {
+    "total_nodes": 73,
+    "domain_nodes": 53,
+    "hand_built_nodes": 36,
+    "wikidata_new_nodes": 17,
+    "wikidata_enriched_nodes": 32,
+    "rdfs_classes": 11,
+    "rdfs_properties": 9,
+    "total_relationships": 199,
+    "explicit_rels": 59,
+    "inferred_rels": 34,
+    "wikidata_rels": 28,
+    "instance_of_rels": 53
+  }
+}
