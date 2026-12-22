@@ -1,0 +1,356 @@
+{
+ "head": {
+  "vars": [
+   "item",
+   "label",
+   "desc",
+   "ord",
+   "franchises",
+   "types"
+  ]
+ },
+ "results": {
+  "bindings": [
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q174097"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "fictional Scottish school of magic from the Harry Potter universe"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "0"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q30739117"
+    },
+    "types": {
+     "type": "literal",
+     "value": "wizard school in Harry Potter universe"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hogwarts"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q27924622"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "fictional building in the Harry Potter universe"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "1"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q30739117"
+    },
+    "types": {
+     "type": "literal",
+     "value": "fictional location; fictional castle"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hogwarts Castle"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q15299049"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "fictional area in the Harry Potter universe"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "2"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q30739117"
+    },
+    "types": {
+     "type": "literal",
+     "value": "fictional location"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hogwarts grounds"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q221726"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "group of fictional characters in Harry potter series"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "3"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q30739117"
+    },
+    "types": {
+     "type": "literal",
+     "value": "group of fictional characters"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hogwarts staff"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q99397854"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "2023 open-world role-playing video game developed by Avalanche Software"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "4"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q30739117"
+    },
+    "types": {
+     "type": "literal",
+     "value": "video game"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1647221"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "fictional school subject in the Harry Potter universe"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "5"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q30739117"
+    },
+    "types": {
+     "type": "literal",
+     "value": "class of fictional entities"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "schools subject at Hogwarts"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1251275"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "fictional train"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "6"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q30739117"
+    },
+    "types": {
+     "type": "literal",
+     "value": "means of transport in the Harry Potter universe; fictional train"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hogwarts-Express"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q933971"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "community to which Hogwarts students are divided to in the Harry Potter universe"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "7"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q30739117"
+    },
+    "types": {
+     "type": "literal",
+     "value": "class of fictional entities"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hogwarts House"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q33295419"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "fictional group of characters from the Harry Potter universe"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "8"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q30739117"
+    },
+    "types": {
+     "type": "literal",
+     "value": "group of fictional characters"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hogwarts student"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108704392"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Harry Potter fanfiction"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "9"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hogwarts School of Prayer and Miracles"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q20657009"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "funicular railway people mover and attraction within Universal Studios Florida Resort"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "10"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "people mover; funicular"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hogwarts Express"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2646546"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "11"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q30739117"
+    },
+    "types": {
+     "type": "literal",
+     "value": "position; group of fictional characters"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hogwarts prefect"
+    }
+   }
+  ]
+ },
+ "retrieved": "2026-12-18T15:57:31Z",
+ "query": "\nSELECT ?item ?label ?desc ?ord (GROUP_CONCAT(DISTINCT ?franchise; separator=\" \") AS ?franchises)\n       (GROUP_CONCAT(DISTINCT ?typeLabel; separator=\"; \") AS ?types) WHERE {\n  SERVICE wikibase:mwapi {\n    bd:serviceParam wikibase:endpoint \"www.wikidata.org\"; wikibase:api \"EntitySearch\";\n                    mwapi:search \"Hogwarts\"; mwapi:language \"en\"; mwapi:limit \"12\" .\n    ?item wikibase:apiOutputItem mwapi:item . ?ord wikibase:apiOrdinal true . }\n  OPTIONAL { ?item rdfs:label ?label FILTER(lang(?label) = \"en\") }\n  OPTIONAL { ?item schema:description ?desc FILTER(lang(?desc) = \"en\") }\n  OPTIONAL { ?item wdt:P8345 ?franchise }\n  OPTIONAL { ?item wdt:P31 ?type . ?type rdfs:label ?typeLabel FILTER(lang(?typeLabel) = \"en\") }\n} GROUP BY ?item ?label ?desc ?ord ORDER BY ?ord\n"
+}

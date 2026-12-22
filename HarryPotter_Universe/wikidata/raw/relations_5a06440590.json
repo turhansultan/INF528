@@ -1,0 +1,3075 @@
+{
+ "head": {
+  "vars": [
+   "item",
+   "prop",
+   "target",
+   "targetLabel"
+  ]
+ },
+ "results": {
+  "bindings": [
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q181291"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Death Eater"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3244512"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P7047"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q181291"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Death Eater"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q713701"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P7047"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q181291"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Death Eater"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q712548"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P7047"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q181291"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Death Eater"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q842178"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q187923"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Ginny Weasley"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3174865"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P3373"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q187923"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Ginny Weasley"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3430858"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P3373"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q187923"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Ginny Weasley"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3284911"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P3373"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q187923"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Ginny Weasley"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3244512"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P26"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q176132"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Lord Voldemort"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q754837"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P7047"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q176132"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Lord Voldemort"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q717594"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P7047"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q176132"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Lord Voldemort"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3244512"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P7047"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q176132"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Lord Voldemort"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q712548"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P7047"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q176772"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Severus Snape"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q717594"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P7047"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q179641"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Draco Malfoy"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3244512"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P7047"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q178453"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Order of the Phoenix"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q7881262"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q178453"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Order of the Phoenix"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q754837"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q178453"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Order of the Phoenix"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q717594"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q178453"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Order of the Phoenix"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q715312"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q178453"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Order of the Phoenix"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q713701"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q178453"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Order of the Phoenix"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3430858"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q178453"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Order of the Phoenix"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q712548"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q178453"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Order of the Phoenix"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3255012"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q178453"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Order of the Phoenix"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3244512"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q178453"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Order of the Phoenix"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3174865"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q173998"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Ron Weasley"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3174865"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P3373"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q173998"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Ron Weasley"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3430858"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P3373"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q173998"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Ron Weasley"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3284911"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P3373"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q190125"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Dumbledore's Army"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q840305"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q190125"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Dumbledore's Army"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q715312"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q190125"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Dumbledore's Army"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q6136284"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q190125"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Dumbledore's Army"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q5956830"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q190125"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Dumbledore's Army"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q5891802"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q190125"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Dumbledore's Army"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q4199500"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q190125"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Dumbledore's Army"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3350144"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q190125"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Dumbledore's Army"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3244512"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q190125"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Dumbledore's Army"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3226215"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q190125"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Dumbledore's Army"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3221667"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q190366"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Neville Longbottom"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q5891802"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P26"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q192179"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Minerva McGonagall"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q716941"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P7047"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q193584"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Ministry of Magic"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q7881262"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q193584"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Ministry of Magic"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3284911"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q208657"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Remus Lupin"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q715312"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P26"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q208657"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Remus Lupin"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3740888"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P22"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q904719"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Aberforth Dumbledore"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q712548"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P3373"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1000118"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Peter Pettigrew"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q713701"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P7047"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q754837"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Lily Potter"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q717594"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P26"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q754837"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Lily Potter"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3244512"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P25"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q842408"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Gryffindor"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q754837"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q842408"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Gryffindor"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q717594"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q842408"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Gryffindor"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q713701"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q842408"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Gryffindor"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q4199500"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q842408"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Gryffindor"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3735046"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q842408"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Gryffindor"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3430858"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q842408"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Gryffindor"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3349480"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q842408"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Gryffindor"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3306068"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q842408"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Gryffindor"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q712548"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q842408"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Gryffindor"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3284911"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q842408"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Gryffindor"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3255012"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q842408"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Gryffindor"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3244512"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q842408"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Gryffindor"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3226215"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q842408"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Gryffindor"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3221958"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q842408"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Gryffindor"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3221667"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q842408"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Gryffindor"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3174865"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1317575"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Marauders"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q717594"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1317575"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Marauders"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q713701"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1377227"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Gellert Grindelwald"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q712548"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P7047"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1770841"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Regulus Black"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q713701"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P3373"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1057918"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Bellatrix Lestrange"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3278614"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P3373"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1159850"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Slug Club"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q842178"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1159850"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Slug Club"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q754837"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1159850"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Slug Club"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q717594"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1159850"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "The Slug Club"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3244512"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1250338"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Narcissa Malfoy"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3278614"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P3373"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1250338"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Narcissa Malfoy"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q842178"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P26"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q715312"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Nymphadora Tonks"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3740888"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P25"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q716534"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Weasley family"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3430858"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q716534"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Weasley family"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3284911"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q716534"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Weasley family"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3174865"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1875912"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Ariana Dumbledore"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q712548"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P3373"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1884607"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Amos Diggory"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q841669"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P22"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1963397"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Petunia Dursley"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q754837"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P3373"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2250580"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Duelling Club"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q5956830"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2250580"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Duelling Club"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3244512"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2250580"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Duelling Club"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3221958"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q717594"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "James Potter"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q754837"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P26"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q717594"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "James Potter"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3244512"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P22"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q719274"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Fleur Delacour"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3174865"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P26"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3185275"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hufflepuff"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q841669"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3185275"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hufflepuff"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q715312"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3185275"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hufflepuff"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q6136284"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3185275"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hufflepuff"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q5956830"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3185275"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hufflepuff"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q5891802"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3185275"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hufflepuff"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q5864615"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3185275"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hufflepuff"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3740888"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3185275"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hufflepuff"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3080574"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3187163"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Ravenclaw"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q840305"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3187163"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Ravenclaw"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q5893672"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3187163"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Ravenclaw"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3350144"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2674728"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Rowena Ravenclaw"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q5893672"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P25"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3174865"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Bill Weasley"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3430858"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P3373"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3174865"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Bill Weasley"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3284911"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P3373"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3185264"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Slytherin"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q842178"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3185264"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Slytherin"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q6594826"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3185264"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Slytherin"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q6052969"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3185264"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Slytherin"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3432058"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3185264"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Slytherin"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3278614"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3185264"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Slytherin"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3224418"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3221667"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Parvati Patil"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3350144"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P3373"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3255012"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Molly Weasley"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q7881262"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P26"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3255012"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Molly Weasley"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3174865"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P25"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3255012"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Molly Weasley"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3430858"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P25"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3255012"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Molly Weasley"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3284911"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P25"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q108360461"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Fabian Prewett"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3255012"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P3373"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q141728092"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Blaise Zabini's mother"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q6024003"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P25"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q141867709"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Orford Umbridge"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q716941"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P22"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q141867882"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Ellen Cracknell"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q716941"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P25"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q141867900"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Euphemia Potter"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q717594"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P25"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3278614"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Andromeda Tonks"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q715312"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P25"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3284911"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Percy Weasley"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3174865"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P3373"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3284911"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Percy Weasley"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3430858"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P3373"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3317229"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Inquisitorial Squad"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3432058"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3317229"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Inquisitorial Squad"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3224418"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10746986"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Wizengamot"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q716941"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10746986"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Wizengamot"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q712548"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q11330978"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Bilius Weasley"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q7881262"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P3373"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q13090126"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Pollux Black"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q6594826"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P22"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q13359612"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Fred Weasley"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3174865"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P3373"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q13359612"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Fred Weasley"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3430858"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P3373"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q13359612"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Fred Weasley"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3284911"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P3373"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q13359613"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "George Weasley"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3174865"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P3373"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q13359613"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "George Weasley"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3430858"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P3373"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q13359613"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "George Weasley"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3284911"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P3373"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q5959014"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Kendra Dumbledore"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q712548"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P25"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q6052969"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Orion Black"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q6594826"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P26"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q6052969"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Orion Black"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q713701"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P22"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q6072130"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Percival Dumbledore"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q712548"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P22"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q6594826"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Walburga Black"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q6052969"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P26"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q6594826"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Walburga Black"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q713701"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P25"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q7881262"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Arthur Weasley"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3255012"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P26"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q7881262"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Arthur Weasley"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3430858"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P22"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q7881262"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Arthur Weasley"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3284911"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P22"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q7881262"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Arthur Weasley"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3174865"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P22"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3350144"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Padma Patil"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3221667"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P3373"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3430858"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Charlie Weasley"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3174865"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P3373"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3430858"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Charlie Weasley"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3284911"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P3373"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3434010"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "S.P.E.W."
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3244512"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3740882"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Ted Tonks"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3278614"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P26"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3740882"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Ted Tonks"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q715312"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P22"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q15269000"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Mr. Evans"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q754837"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P22"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q15269001"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Mrs. Evans"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q754837"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P25"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q15269284"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Septimus Weasley"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q7881262"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P22"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q15269290"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Cedrella Black"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q7881262"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P25"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q15272723"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Cygnus Black III"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q6594826"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P3373"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q15272723"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Cygnus Black III"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3278614"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P22"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q15272727"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Druella Rosier"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3278614"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P25"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q15272731"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Abraxas Malfoy"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q842178"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P22"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q15272785"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Melania Macmillan"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q6052969"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P25"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q15272804"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Arcturus Black III"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q6052969"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P22"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q15272816"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Lucretia Black"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q6052969"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P3373"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q15272913"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Alphard Black"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q6594826"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P3373"
+    }
+   },
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q15272917"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Irma Crabbe"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q6594826"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P25"
+    }
+   }
+  ]
+ },
+ "retrieved": "2026-12-18T16:05:19Z",
+ "query": "\nSELECT ?item ?prop ?target ?targetLabel WHERE {\n  VALUES ?item { wd:Q3080574 wd:Q3174865 wd:Q3185264 wd:Q3185275 wd:Q3187163 wd:Q3221667 wd:Q3221958 wd:Q3224418 wd:Q3226215 wd:Q3244512 wd:Q3255012 wd:Q3278614 wd:Q3284911 wd:Q3306068 wd:Q3349480 wd:Q3350144 wd:Q3430858 wd:Q3432058 wd:Q3735046 wd:Q3740888 wd:Q4199500 wd:Q5864615 wd:Q5891802 wd:Q5893672 wd:Q5956830 wd:Q6024003 wd:Q6052969 wd:Q6136284 wd:Q6594826 wd:Q712548 wd:Q713701 wd:Q715312 wd:Q716941 wd:Q717594 wd:Q754837 wd:Q7881262 wd:Q840305 wd:Q841669 wd:Q842178 wd:Q842408 }\n  VALUES ?prop { \"P22\" \"P25\" \"P26\" \"P3373\" \"P463\" \"P7047\" }\n  ?item ?direct ?target . ?p wikibase:directClaim ?direct . BIND(STRAFTER(STR(?p), \"entity/\") AS ?prop)\n  OPTIONAL { ?target rdfs:label ?targetLabel FILTER(lang(?targetLabel) = \"en\") }\n}\n"
+}

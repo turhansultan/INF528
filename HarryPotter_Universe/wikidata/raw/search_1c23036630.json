@@ -1,0 +1,351 @@
+{
+ "head": {
+  "vars": [
+   "item",
+   "label",
+   "desc",
+   "ord",
+   "franchises",
+   "types"
+  ]
+ },
+ "results": {
+  "bindings": [
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q840305"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Cho Chang"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Harry Potter character"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "0"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q30739117"
+    },
+    "types": {
+     "type": "literal",
+     "value": "literary character; film character; wizard in the Harry Potter universe; Ravenclaw student"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q4517259"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "cho chang"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Thai letter"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "1"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "letter of the Thai alphabet"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q63885723"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Cho Chang"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "character in the musical A Very Potter Musical (2009)"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "2"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "musical theatre character; fictional human"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q12617102"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Cho Chang-ho"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "South Korean film director and screenwriter"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "3"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "human"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q18815745"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Cho Chang-geun"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "South Korean actor"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "4"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "human"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q12617100"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Cho Chang-ho"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "South Korean military officer"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "5"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "human"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q94638872"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Cho Chang-jae"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "South Korean diver"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "6"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "human"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q12617101"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Cho Chang-ho"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Wikimedia disambiguation page"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "7"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "Wikimedia human name disambiguation page"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q85985301"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Jo Chang-jo"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "veteran figure in South Korea's organized crime circles"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "8"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "human"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q130397829"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Cho Chang-Gul"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "9"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "human"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q16261870"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Cho Chang-son"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "10"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "human"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q141548808"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Cho chang"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "11"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "Wikimedia disambiguation page"
+    }
+   }
+  ]
+ },
+ "retrieved": "2026-12-18T15:47:42Z",
+ "query": "\nSELECT ?item ?label ?desc ?ord (GROUP_CONCAT(DISTINCT ?franchise; separator=\" \") AS ?franchises)\n       (GROUP_CONCAT(DISTINCT ?typeLabel; separator=\"; \") AS ?types) WHERE {\n  SERVICE wikibase:mwapi {\n    bd:serviceParam wikibase:endpoint \"www.wikidata.org\"; wikibase:api \"EntitySearch\";\n                    mwapi:search \"Cho Chang\"; mwapi:language \"en\"; mwapi:limit \"12\" .\n    ?item wikibase:apiOutputItem mwapi:item . ?ord wikibase:apiOrdinal true . }\n  OPTIONAL { ?item rdfs:label ?label FILTER(lang(?label) = \"en\") }\n  OPTIONAL { ?item schema:description ?desc FILTER(lang(?desc) = \"en\") }\n  OPTIONAL { ?item wdt:P8345 ?franchise }\n  OPTIONAL { ?item wdt:P31 ?type . ?type rdfs:label ?typeLabel FILTER(lang(?typeLabel) = \"en\") }\n} GROUP BY ?item ?label ?desc ?ord ORDER BY ?ord\n"
+}

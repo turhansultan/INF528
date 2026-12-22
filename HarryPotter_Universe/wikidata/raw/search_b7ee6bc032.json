@@ -1,0 +1,366 @@
+{
+ "head": {
+  "vars": [
+   "item",
+   "label",
+   "desc",
+   "ord",
+   "franchises",
+   "types"
+  ]
+ },
+ "results": {
+  "bindings": [
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q1503547"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "potions"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "fictional class in Harry Potter"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "0"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q30739117"
+    },
+    "types": {
+     "type": "literal",
+     "value": "schools subject at Hogwarts"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q65042772"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Potions"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "2019 single by Slander and Said the Sky"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "1"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "single"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q77369161"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Potions: A Curious Tale"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "video game by Stumbling Cat"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "2"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "video game"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q7234950"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Potions"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "album by Gerard Starkie"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "3"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "album"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q135020766"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Potions!"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "2022 video game developed by Rockwell Studios"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "4"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "video game"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q142109912"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Potions of Azerland"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "board game"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "5"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "board game"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q123404220"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Potions & Emotions"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "2023 video game"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "6"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "video game"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q135017465"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Potions War"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "video game developed by TigerQiuQiu"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "7"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "video game"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q135061737"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Potions In Motion"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "2024 video game developed by Three-Eared Bear"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "8"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "video game"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q11967096"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "list of potions in Harry Potter"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Wikimedia list article"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "9"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "Wikimedia list article"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q112700853"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Potions and Notions"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "1966 Honey Halfwitch short film by Shamus Culhane"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "10"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "animated short film"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q114501654"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Potions 11 / Moves Like Jabba"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "episode of Mad (S2 E24)"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "11"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "television series episode"
+    }
+   }
+  ]
+ },
+ "retrieved": "2026-12-18T15:57:52Z",
+ "query": "\nSELECT ?item ?label ?desc ?ord (GROUP_CONCAT(DISTINCT ?franchise; separator=\" \") AS ?franchises)\n       (GROUP_CONCAT(DISTINCT ?typeLabel; separator=\"; \") AS ?types) WHERE {\n  SERVICE wikibase:mwapi {\n    bd:serviceParam wikibase:endpoint \"www.wikidata.org\"; wikibase:api \"EntitySearch\";\n                    mwapi:search \"Potions\"; mwapi:language \"en\"; mwapi:limit \"12\" .\n    ?item wikibase:apiOutputItem mwapi:item . ?ord wikibase:apiOrdinal true . }\n  OPTIONAL { ?item rdfs:label ?label FILTER(lang(?label) = \"en\") }\n  OPTIONAL { ?item schema:description ?desc FILTER(lang(?desc) = \"en\") }\n  OPTIONAL { ?item wdt:P8345 ?franchise }\n  OPTIONAL { ?item wdt:P31 ?type . ?type rdfs:label ?typeLabel FILTER(lang(?typeLabel) = \"en\") }\n} GROUP BY ?item ?label ?desc ?ord ORDER BY ?ord\n"
+}

@@ -1,0 +1,8 @@
+[
+  {"id": "D1", "question": "Which ghost haunts Gryffindor?", "gold_items": ["Nearly Headless Nick"]},
+  {"id": "D2", "question": "Who are the cousins of Regulus Black?", "gold_items": ["Bellatrix", "Andromeda", "Narcissa"]},
+  {"id": "D3", "question": "What is the shortest path between Hermione Granger and Molly Weasley using MARRIED_TO and CHILD_OF links?", "gold_items": ["Ron Weasley"]},
+  {"id": "D4", "question": "Which actors portrayed Sirius Black?", "gold_items": ["Gary Oldman", "Wikidata"]},
+  {"id": "D5", "question": "How many students are in Slytherin compared with Ravenclaw?", "gold_items": ["5", "4"]},
+  {"id": "D6", "question": "Who are the ancestors of Scorpius Malfoy?", "gold_items": ["Draco", "Narcissa", "Lucius", "Cygnus", "Pollux"]}
+]

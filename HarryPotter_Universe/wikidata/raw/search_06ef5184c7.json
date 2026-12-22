@@ -1,0 +1,356 @@
+{
+ "head": {
+  "vars": [
+   "item",
+   "label",
+   "desc",
+   "ord",
+   "franchises",
+   "types"
+  ]
+ },
+ "results": {
+  "bindings": [
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q5891802"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hannah Abbott"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "fictional character in the Harry Potter series"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "0"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q30739117"
+    },
+    "types": {
+     "type": "literal",
+     "value": "literary character; wizard in the Harry Potter universe; film character; Hufflepuff student"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q75786694"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hannah Danforth"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "(1698-1788)"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "1"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "human"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q75611829"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hannah Abbott"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "(died 1873)"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "2"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "human"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q75786386"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hannah Abbott"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "(1723-1813)"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "3"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "human"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q111919379"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hannah Ingalls"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "22 Sep 1668 - 3 May 1753"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "4"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "human"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q75786179"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hannah Abbott"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "(1721-1722)"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "5"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "human"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q123982641"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hannah Chandler"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "9 Jun 1650 - 2 Mar 1741"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "6"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "human"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q125858476"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hannah Holt"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "5 Apr 1701 - 11 Feb 1752"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "7"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "human"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q137506252"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "American needleworker (1800–1868)"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "8"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "human"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q131313781"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hannah Osgood"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "est. 27 Feb 1685 - 25 Dec 1774"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "9"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "human"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q124006021"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hannah Abbott Bartholomew"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "10"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "human"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q107339105"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Hannah Abbotts"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Content manager at Northern Institute of Applied Climate Science"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "11"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "human"
+    }
+   }
+  ]
+ },
+ "retrieved": "2026-12-18T15:53:38Z",
+ "query": "\nSELECT ?item ?label ?desc ?ord (GROUP_CONCAT(DISTINCT ?franchise; separator=\" \") AS ?franchises)\n       (GROUP_CONCAT(DISTINCT ?typeLabel; separator=\"; \") AS ?types) WHERE {\n  SERVICE wikibase:mwapi {\n    bd:serviceParam wikibase:endpoint \"www.wikidata.org\"; wikibase:api \"EntitySearch\";\n                    mwapi:search \"Hannah Abbott\"; mwapi:language \"en\"; mwapi:limit \"12\" .\n    ?item wikibase:apiOutputItem mwapi:item . ?ord wikibase:apiOrdinal true . }\n  OPTIONAL { ?item rdfs:label ?label FILTER(lang(?label) = \"en\") }\n  OPTIONAL { ?item schema:description ?desc FILTER(lang(?desc) = \"en\") }\n  OPTIONAL { ?item wdt:P8345 ?franchise }\n  OPTIONAL { ?item wdt:P31 ?type . ?type rdfs:label ?typeLabel FILTER(lang(?typeLabel) = \"en\") }\n} GROUP BY ?item ?label ?desc ?ord ORDER BY ?ord\n"
+}

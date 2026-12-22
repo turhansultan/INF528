@@ -1,0 +1,6 @@
+{
+  "source": "20261219T204902Z-4e1b863a",
+  "method": "Archived Neo4j evidence replay. No new API call.",
+  "before": "[Inferred (R2)] 1 hops: Draco Malfoy -[COUSIN_OF, R2]- Nymphadora Tonks",
+  "after": "Draco Malfoy and Nymphadora Tonks are cousins. Their parents Narcissa Malfoy and Andromeda Tonks are siblings (rule R2).\n1 hop: Draco Malfoy -[COUSIN_OF, R2]- Nymphadora Tonks"
+}

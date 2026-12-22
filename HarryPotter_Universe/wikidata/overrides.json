@@ -1,0 +1,7 @@
+{
+  "harry": {"qid": "Q3244512", "label": "Harry Potter", "reason": "two in-universe items share the label; Q3244512 is the character, the other is the book series (Q8337)"},
+  "voldemort": {"qid": "Q176132", "label": "Lord Voldemort", "reason": "Q63885714 is a musical-theatre character outside the Wizarding World; alias search 'Tom Riddle' returns Q2182794, Voldemort's Muggle father"},
+  "cygnus": {"qid": "Q15272723", "label": "Cygnus Black III", "reason": "three Wizarding World items are named Cygnus Black; only Cygnus Black III is the son of Pollux and father of Bellatrix, Andromeda and Narcissa (checked with P22/P40 on Wikidata)"},
+  "teddy": {"qid": "Q3740888", "label": "Ted Lupin", "reason": "Wikidata label is 'Ted Lupin'; description and P22/P25 (Remus Lupin, Nymphadora Tonks) match our node"},
+  "greylady": {"qid": "Q5893672", "label": "Helena Ravenclaw", "reason": "Wikidata files the Grey Lady under her living name; all other 'Grey Lady' hits are ships, films or places"}
+}

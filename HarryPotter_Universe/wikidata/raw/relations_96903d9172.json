@@ -1,0 +1,35 @@
+{
+ "head": {
+  "vars": [
+   "item",
+   "prop",
+   "target",
+   "targetLabel"
+  ]
+ },
+ "results": {
+  "bindings": [
+   {
+    "target": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3185264"
+    },
+    "targetLabel": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Slytherin"
+    },
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q928596"
+    },
+    "prop": {
+     "type": "literal",
+     "value": "P463"
+    }
+   }
+  ]
+ },
+ "retrieved": "2026-12-18T16:05:58Z",
+ "query": "\nSELECT ?item ?prop ?target ?targetLabel WHERE {\n  VALUES ?item { wd:Q928596 }\n  VALUES ?prop { \"P22\" \"P25\" \"P26\" \"P3373\" \"P463\" \"P7047\" }\n  ?item ?direct ?target . ?p wikibase:directClaim ?direct . BIND(STRAFTER(STR(?p), \"entity/\") AS ?prop)\n  OPTIONAL { ?target rdfs:label ?targetLabel FILTER(lang(?targetLabel) = \"en\") }\n}\n"
+}

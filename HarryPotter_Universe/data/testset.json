@@ -1,0 +1,196 @@
+[
+  {
+    "id": "E1",
+    "type": "Entity information",
+    "question": "Which house does Luna Lovegood belong to, and in which year did she start at Hogwarts?",
+    "gold_answer": "Luna Lovegood is in Ravenclaw and started at Hogwarts in 1992.",
+    "gold_items": [
+      "Ravenclaw",
+      "1992"
+    ],
+    "gold_provenance": "Explicit",
+    "gold_cypher": "MATCH (p:Person {name: 'Luna Lovegood'})-[r:MEMBER_OF]->(h:House) RETURN h.name AS house, p.entry_year AS entry_year, [r] AS evidence"
+  },
+  {
+    "id": "E2",
+    "type": "Entity information",
+    "question": "Which subjects does Severus Snape teach?",
+    "gold_answer": "Severus Snape teaches Potions and Defence Against the Dark Arts.",
+    "gold_items": [
+      "Potions",
+      "Defence Against the Dark Arts"
+    ],
+    "gold_provenance": "Explicit",
+    "gold_cypher": "MATCH (p:Person {name: 'Severus Snape'})-[r:TEACHES]->(s:Subject) RETURN s.name AS subject, [r] AS evidence ORDER BY subject"
+  },
+  {
+    "id": "E3",
+    "type": "Entity information (Wikidata only)",
+    "question": "Which actor portrayed Harry Potter?",
+    "gold_answer": "According to Wikidata, Harry Potter was portrayed by Daniel Radcliffe.",
+    "gold_items": [
+      "Daniel Radcliffe",
+      "Wikidata"
+    ],
+    "gold_provenance": "Wikidata",
+    "gold_cypher": "MATCH (p:Person {name: 'Harry Potter'})-[r:PORTRAYED_BY]->(a:Actor) RETURN a.name AS actor, [r] AS evidence"
+  },
+  {
+    "id": "R1",
+    "type": "Relationship",
+    "question": "Are Draco Malfoy and Nymphadora Tonks related, and if so, how?",
+    "gold_answer": "Yes. They are cousins (rule R2): their mothers Narcissa Malfoy and Andromeda Tonks are sisters.",
+    "gold_items": [
+      "cousin"
+    ],
+    "gold_provenance": "Inferred",
+    "gold_cypher": "MATCH (a:Person {name: 'Draco Malfoy'})-[r:COUSIN_OF]-(b:Person {name: 'Nymphadora Tonks'}) RETURN type(r) AS relation, r.via AS via, [r] AS evidence"
+  },
+  {
+    "id": "R2",
+    "type": "Relationship",
+    "question": "Who are the siblings of Bill Weasley?",
+    "gold_answer": "Charlie, Percy, Fred, George, Ron and Ginny Weasley (inferred by rule R1 from their shared parents).",
+    "gold_items": [
+      "Charlie",
+      "Percy",
+      "Fred",
+      "George",
+      "Ron",
+      "Ginny"
+    ],
+    "gold_provenance": "Inferred",
+    "gold_cypher": "MATCH (p:Person {name: 'Bill Weasley'})-[r:SIBLING_OF]-(s:Person) RETURN s.name AS sibling, [r] AS evidence ORDER BY sibling"
+  },
+  {
+    "id": "R3",
+    "type": "Relationship",
+    "question": "Who is the head of the house that Cedric Diggory belongs to?",
+    "gold_answer": "Cedric Diggory is in Hufflepuff, whose head of house is Pomona Sprout.",
+    "gold_items": [
+      "Pomona Sprout"
+    ],
+    "gold_provenance": "Explicit",
+    "gold_cypher": "MATCH (c:Person {name: 'Cedric Diggory'})-[m:MEMBER_OF]->(h:House)<-[r:HEAD_OF_HOUSE]-(t:Person) RETURN h.name AS house, t.name AS head, [m, r] AS evidence"
+  },
+  {
+    "id": "P1",
+    "type": "Path-finding",
+    "question": "Following only parent-child links, how is Teddy Lupin connected to Draco Malfoy?",
+    "gold_answer": "Teddy Lupin -> Nymphadora Tonks -> Andromeda Tonks -> Cygnus Black <- Narcissa Malfoy <- Draco Malfoy (5 CHILD_OF links).",
+    "gold_items": [
+      "Nymphadora Tonks",
+      "Andromeda Tonks",
+      "Cygnus Black",
+      "Narcissa Malfoy"
+    ],
+    "gold_provenance": "Explicit",
+    "gold_cypher": "MATCH (a:Person {name: 'Teddy Lupin'}), (b:Person {name: 'Draco Malfoy'}) MATCH p = shortestPath((a)-[:CHILD_OF*..8]-(b)) RETURN [n IN nodes(p) | n.name] AS path, [r IN relationships(p) | type(r)] AS types, relationships(p) AS evidence"
+  },
+  {
+    "id": "P2",
+    "type": "Path-finding",
+    "question": "What is the shortest path from Gregory Goyle to Remus Lupin using only FRIEND_OF, CHILD_OF, SIBLING_OF and MARRIED_TO links?",
+    "gold_answer": "Gregory Goyle -FRIEND_OF- Draco Malfoy -CHILD_OF- Narcissa Malfoy -SIBLING_OF (inferred, R1)- Andromeda Tonks -CHILD_OF- Nymphadora Tonks -MARRIED_TO- Remus Lupin (5 links).",
+    "gold_items": [
+      "Draco Malfoy",
+      "Narcissa Malfoy",
+      "Andromeda Tonks",
+      "Nymphadora Tonks"
+    ],
+    "gold_provenance": "Explicit + Inferred",
+    "gold_cypher": "MATCH (a:Person {name: 'Gregory Goyle'}), (b:Person {name: 'Remus Lupin'}) MATCH p = shortestPath((a)-[:FRIEND_OF|CHILD_OF|SIBLING_OF|MARRIED_TO*..8]-(b)) RETURN [n IN nodes(p) | n.name] AS path, [r IN relationships(p) | type(r)] AS types, relationships(p) AS evidence"
+  },
+  {
+    "id": "P3",
+    "type": "Path-finding",
+    "question": "What is the shortest chain of friendship, marriage and godfather links between Ginny Weasley and Lily Potter?",
+    "gold_answer": "Ginny Weasley -MARRIED_TO- Harry Potter -GODFATHER_OF- Sirius Black -FRIEND_OF- James Potter -MARRIED_TO- Lily Potter (4 links).",
+    "gold_items": [
+      "Harry Potter",
+      "Sirius Black",
+      "James Potter"
+    ],
+    "gold_provenance": "Explicit",
+    "gold_cypher": "MATCH (a:Person {name: 'Ginny Weasley'}), (b:Person {name: 'Lily Potter'}) MATCH p = shortestPath((a)-[:FRIEND_OF|MARRIED_TO|GODFATHER_OF*..8]-(b)) RETURN [n IN nodes(p) | n.name] AS path, [r IN relationships(p) | type(r)] AS types, relationships(p) AS evidence"
+  },
+  {
+    "id": "L1",
+    "type": "Listing",
+    "question": "According to the enriched graph, which characters have taught Defence Against the Dark Arts?",
+    "gold_answer": "Gilderoy Lockhart, Quirinus Quirrell, Remus Lupin, Severus Snape and Dolores Umbridge.",
+    "gold_items": [
+      "Lockhart",
+      "Quirrell",
+      "Lupin",
+      "Snape",
+      "Umbridge"
+    ],
+    "gold_provenance": "Explicit",
+    "gold_cypher": "MATCH (t:Person)-[r:TEACHES]->(:Subject {name: 'Defence Against the Dark Arts'}) RETURN t.name AS teacher, [r] AS evidence ORDER BY teacher"
+  },
+  {
+    "id": "L2",
+    "type": "Listing",
+    "question": "According to the enriched graph, list the members of Dumbledore's Army who belong to Ravenclaw.",
+    "gold_answer": "Cho Chang, Luna Lovegood, Padma Patil and Terry Boot.",
+    "gold_items": [
+      "Cho Chang",
+      "Luna Lovegood",
+      "Padma Patil",
+      "Terry Boot"
+    ],
+    "gold_provenance": "Explicit",
+    "gold_cypher": "MATCH (p:Person)-[b:BELONGS_TO]->(:Organization {name: \"Dumbledore's Army\"}), (p)-[m:MEMBER_OF]->(:House {name: 'Ravenclaw'}) RETURN DISTINCT p.name AS member, [b, m] AS evidence ORDER BY member"
+  },
+  {
+    "id": "L3",
+    "type": "Listing",
+    "question": "According to the enriched graph, which members of the Order of the Phoenix also belong to the Death Eaters?",
+    "gold_answer": "Severus Snape and Peter Pettigrew.",
+    "gold_items": [
+      "Severus Snape",
+      "Peter Pettigrew"
+    ],
+    "gold_provenance": "Explicit",
+    "gold_cypher": "MATCH (p:Person)-[o:BELONGS_TO]->(:Organization {name: 'Order of the Phoenix'}), (p)-[d:BELONGS_TO]->(:Organization {name: 'Death Eaters'}) RETURN p.name AS person, [o, d] AS evidence ORDER BY person"
+  },
+  {
+    "id": "C1",
+    "type": "Comparison",
+    "question": "According to the enriched graph, which house has more members in Dumbledore's Army, Gryffindor or Hufflepuff?",
+    "gold_answer": "Gryffindor, with 11 members against 5 for Hufflepuff (Nymphadora Tonks's membership comes from Wikidata).",
+    "gold_items": [
+      "Gryffindor",
+      "11",
+      "5"
+    ],
+    "gold_provenance": "Explicit + Wikidata",
+    "gold_cypher": "MATCH (h:House) WHERE h.name IN ['Gryffindor', 'Hufflepuff'] MATCH (p:Person)-[m:MEMBER_OF]->(h), (p)-[b:BELONGS_TO]->(:Organization {name: \"Dumbledore's Army\"}) RETURN h.name AS house, count(DISTINCT p) AS members, collect(b) + collect(m) AS evidence ORDER BY members DESC"
+  },
+  {
+    "id": "C2",
+    "type": "Comparison",
+    "question": "Who started at Hogwarts earlier, Cho Chang or Cedric Diggory?",
+    "gold_answer": "Cedric Diggory started earlier (1989) than Cho Chang (1990).",
+    "gold_items": [
+      "Cedric Diggory",
+      "1989",
+      "1990"
+    ],
+    "gold_provenance": "Explicit",
+    "gold_cypher": "MATCH (p:Student) WHERE p.name IN ['Cho Chang', 'Cedric Diggory'] RETURN p.name AS student, p.entry_year AS entry_year, [] AS evidence ORDER BY entry_year"
+  },
+  {
+    "id": "C3",
+    "type": "Comparison",
+    "question": "According to the enriched graph, how many Death Eaters belong to Slytherin compared with Gryffindor?",
+    "gold_answer": "Seven Death Eaters are in Slytherin and one (Peter Pettigrew) is in Gryffindor. Lord Voldemort's and Narcissa Malfoy's Death Eater membership comes from Wikidata.",
+    "gold_items": [
+      "7",
+      "1"
+    ],
+    "gold_provenance": "Explicit + Wikidata",
+    "gold_cypher": "MATCH (h:House) WHERE h.name IN ['Slytherin', 'Gryffindor'] MATCH (p:Person)-[m:MEMBER_OF]->(h), (p)-[b:BELONGS_TO]->(:Organization {name: 'Death Eaters'}) RETURN h.name AS house, count(DISTINCT p) AS death_eaters, collect(p.name) AS names, collect(b) + collect(m) AS evidence ORDER BY death_eaters DESC"
+  }
+]

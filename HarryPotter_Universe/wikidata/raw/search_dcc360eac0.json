@@ -1,0 +1,361 @@
+{
+ "head": {
+  "vars": [
+   "item",
+   "label",
+   "desc",
+   "ord",
+   "franchises",
+   "types"
+  ]
+ },
+ "results": {
+  "bindings": [
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q201201"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Transfiguration of Jesus"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "episode in the life of Jesus"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "0"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "miracles of Jesus; artistic theme; gospel episode"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q77252196"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Transfiguration"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Short Story"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "1"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q1092"
+    },
+    "types": {
+     "type": "literal",
+     "value": "literary work"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q124977501"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Transfiguration"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "2024 studio album by James Brandon Lewis"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "2"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "album"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q112856345"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Transfiguration"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "hamlet in Saint-Michel-du-Squatec, Quebec, Canada"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "3"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "hamlet"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q140955366"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Transfiguration"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "painting by Domenico Pugliani"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "4"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "painting"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q378701"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "perfection"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "absence of flaws; quality of an ideal object"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "5"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "property; subjective assessment attribute"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q2344437"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Transfiguration"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "painting by Raphael"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "6"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "painting"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q10384139"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "transfiguration"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "7"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q30739117"
+    },
+    "types": {
+     "type": "literal",
+     "value": "schools subject at Hogwarts"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q27058070"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Transfiguration"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "painting by Gerard David"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "8"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "painting"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3997721"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Transfiguration"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "painting by Girolamo Savoldo"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "9"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "painting"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q55692072"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Transfiguration"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "painting by Andrea Previtali"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "10"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "painting"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3537507"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Transfiguration"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "fresco by Perugino in the Collegio del Cambio"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "11"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "fresco"
+    }
+   }
+  ]
+ },
+ "retrieved": "2026-12-18T15:57:54Z",
+ "query": "\nSELECT ?item ?label ?desc ?ord (GROUP_CONCAT(DISTINCT ?franchise; separator=\" \") AS ?franchises)\n       (GROUP_CONCAT(DISTINCT ?typeLabel; separator=\"; \") AS ?types) WHERE {\n  SERVICE wikibase:mwapi {\n    bd:serviceParam wikibase:endpoint \"www.wikidata.org\"; wikibase:api \"EntitySearch\";\n                    mwapi:search \"Transfiguration\"; mwapi:language \"en\"; mwapi:limit \"12\" .\n    ?item wikibase:apiOutputItem mwapi:item . ?ord wikibase:apiOrdinal true . }\n  OPTIONAL { ?item rdfs:label ?label FILTER(lang(?label) = \"en\") }\n  OPTIONAL { ?item schema:description ?desc FILTER(lang(?desc) = \"en\") }\n  OPTIONAL { ?item wdt:P8345 ?franchise }\n  OPTIONAL { ?item wdt:P31 ?type . ?type rdfs:label ?typeLabel FILTER(lang(?typeLabel) = \"en\") }\n} GROUP BY ?item ?label ?desc ?ord ORDER BY ?ord\n"
+}

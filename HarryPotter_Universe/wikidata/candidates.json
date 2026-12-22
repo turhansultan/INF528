@@ -1,0 +1,2377 @@
+{
+ "harry": {
+  "name": "Harry Potter",
+  "candidates": [
+   {
+    "qid": "Q8337",
+    "label": null,
+    "description": "1997–2007 fantasy book series by J. K. Rowling",
+    "types": "canon; heptalogy; novel series; children's book series",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q3244512",
+    "label": "Harry Potter",
+    "description": "main character of the book, film and video game series of the same name",
+    "types": "literary character; film character",
+    "rank": 1,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q5892520",
+    "label": "Harry Potter",
+    "description": "British soldier (1921–1939)",
+    "types": "human",
+    "rank": 2,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q43361",
+    "label": "Harry Potter and the Philosopher's Stone",
+    "description": "1997 novel by J. K. Rowling",
+    "types": "literary work",
+    "rank": 3,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q216930",
+    "label": "Harry Potter",
+    "description": "film series of eight fantasy films from 2001–2011 based on the novels of the same name by writer J. K. Rowling",
+    "types": "film series",
+    "rank": 4,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q117662601",
+    "label": "Harry Potter",
+    "description": "upcoming HBO TV series",
+    "types": "television series",
+    "rank": 5,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q102438",
+    "label": null,
+    "description": "2001 film directed by Chris Columbus",
+    "types": "film",
+    "rank": 6,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q17146193",
+    "label": "Harry Potter",
+    "description": "Australian journalist",
+    "types": "human",
+    "rank": 7,
+    "in_wizarding_world": false
+   }
+  ],
+  "method": "manual: two in-universe items share the label; Q3244512 is the character, the other is the book series (Q8337)",
+  "qid": "Q3244512"
+ },
+ "ron": {
+  "name": "Ron Weasley",
+  "candidates": [
+   {
+    "qid": "Q173998",
+    "label": "Ron Weasley",
+    "description": "fictional character of Harry Potter series",
+    "types": "theatrical character; literary character; film character; pureblood; wizard in the Harry Potter universe; Gryffindor student",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q63885708",
+    "label": "Ron Weasley",
+    "description": "character in the musical A Very Potter Musical (2009)",
+    "types": "fictional human; musical theatre character",
+    "rank": 1,
+    "in_wizarding_world": false
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q173998"
+ },
+ "hermione": {
+  "name": "Hermione Granger",
+  "candidates": [
+   {
+    "qid": "Q174009",
+    "label": "Hermione Granger",
+    "description": "fictional character from the Harry Potter stories",
+    "types": "theatrical character; literary character; wizard in the Harry Potter universe; muggle-born; Gryffindor student; film character",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q63885710",
+    "label": "Hermione Granger",
+    "description": "character in the musical A Very Potter Musical (2009)",
+    "types": "fictional human; musical theatre character",
+    "rank": 1,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q60464498",
+    "label": "Hermione Granger and the Quarter Life Crisis",
+    "description": "fan-created TV series focused on Hermione Granger's life after Hogwarts",
+    "types": "television series",
+    "rank": 2,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q174009"
+ },
+ "neville": {
+  "name": "Neville Longbottom",
+  "candidates": [
+   {
+    "qid": "Q190366",
+    "label": "Neville Longbottom",
+    "description": "fictional character in the Harry Potter universe",
+    "types": "literary character; pureblood; wizard in the Harry Potter universe; film character; Gryffindor student",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q63885724",
+    "label": "Neville Longbottom",
+    "description": "character in the musical A Very Potter Musical (2009)",
+    "types": "musical theatre character; fictional human",
+    "rank": 1,
+    "in_wizarding_world": false
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q190366"
+ },
+ "fred": {
+  "name": "Fred Weasley",
+  "candidates": [
+   {
+    "qid": "Q13359612",
+    "label": "Fred Weasley",
+    "description": "fictional character of the Harry Potter series",
+    "types": "literary character; Gryffindor student; pureblood; wizard in the Harry Potter universe; film character",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q15269422",
+    "label": "Fred Weasley II",
+    "description": "",
+    "types": "literary character; wizard in the Harry Potter universe",
+    "rank": 1,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q13359612"
+ },
+ "george": {
+  "name": "George Weasley",
+  "candidates": [
+   {
+    "qid": "Q13359613",
+    "label": "George Weasley",
+    "description": "fictional character of the Harry Potter series",
+    "types": "Gryffindor student; film character; literary character; pureblood; wizard in the Harry Potter universe",
+    "rank": 0,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q13359613"
+ },
+ "ginny": {
+  "name": "Ginny Weasley",
+  "candidates": [
+   {
+    "qid": "Q187923",
+    "label": "Ginny Weasley",
+    "description": "fictional character in J. K. Rowling's Harry Potter series",
+    "types": "pureblood; wizard in the Harry Potter universe; film character; Gryffindor student; theatrical character; literary character",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q131339554",
+    "label": "Harry and Ginny Potter",
+    "description": "fictional characters in the Harry Potter universe",
+    "types": "fictional married couple; husband and wife",
+    "rank": 1,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q187923"
+ },
+ "percy": {
+  "name": "Percy Weasley",
+  "candidates": [
+   {
+    "qid": "Q3284911",
+    "label": "Percy Weasley",
+    "description": "fictional character from Harry Potter",
+    "types": "Gryffindor student; pureblood; wizard in the Harry Potter universe; film character",
+    "rank": 0,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q3284911"
+ },
+ "draco": {
+  "name": "Draco Malfoy",
+  "candidates": [
+   {
+    "qid": "Q179641",
+    "label": "Draco Malfoy",
+    "description": "fictional character of the Harry Potter series",
+    "types": "theatrical character; literary character; Slytherin student; pureblood; wizard in the Harry Potter universe; film character",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q63885712",
+    "label": "Draco Malfoy",
+    "description": "character in the musical A Very Potter Musical (2009)",
+    "types": "musical theatre character; fictional human",
+    "rank": 1,
+    "in_wizarding_world": false
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q179641"
+ },
+ "vincent": {
+  "name": "Vincent Crabbe",
+  "candidates": [
+   {
+    "qid": "Q3224418",
+    "label": "Vincent Crabbe",
+    "description": "fictional character of the Harry Potter series",
+    "types": "wizard in the Harry Potter universe; Slytherin student; film character; literary character; pureblood",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q63885725",
+    "label": "Vincent Crabbe",
+    "description": "character in the musical A Very Potter Musical (2009)",
+    "types": "fictional human; musical theatre character",
+    "rank": 1,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q2071286",
+    "label": "Crabbe and Goyle",
+    "description": "characters from Harry Potter",
+    "types": "group of fictional characters",
+    "rank": 2,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q3224418"
+ },
+ "gregory": {
+  "name": "Gregory Goyle",
+  "candidates": [
+   {
+    "qid": "Q15242205",
+    "label": "Gregory Goyle",
+    "description": "fictional character of the Harry Potter series",
+    "types": "literary character; pureblood; wizard in the Harry Potter universe; film character",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q63885730",
+    "label": "Gregory Goyle",
+    "description": "character in the musical A Very Potter Musical (2009)",
+    "types": "fictional human; musical theatre character",
+    "rank": 1,
+    "in_wizarding_world": false
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q15242205"
+ },
+ "cho": {
+  "name": "Cho Chang",
+  "candidates": [
+   {
+    "qid": "Q840305",
+    "label": "Cho Chang",
+    "description": "Harry Potter character",
+    "types": "literary character; film character; wizard in the Harry Potter universe; Ravenclaw student",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q4517259",
+    "label": "cho chang",
+    "description": "Thai letter",
+    "types": "letter of the Thai alphabet",
+    "rank": 1,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q63885723",
+    "label": "Cho Chang",
+    "description": "character in the musical A Very Potter Musical (2009)",
+    "types": "musical theatre character; fictional human",
+    "rank": 2,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q12617102",
+    "label": "Cho Chang-ho",
+    "description": "South Korean film director and screenwriter",
+    "types": "human",
+    "rank": 3,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q18815745",
+    "label": "Cho Chang-geun",
+    "description": "South Korean actor",
+    "types": "human",
+    "rank": 4,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q12617100",
+    "label": "Cho Chang-ho",
+    "description": "South Korean military officer",
+    "types": "human",
+    "rank": 5,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q94638872",
+    "label": "Cho Chang-jae",
+    "description": "South Korean diver",
+    "types": "human",
+    "rank": 6,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q12617101",
+    "label": "Cho Chang-ho",
+    "description": "Wikimedia disambiguation page",
+    "types": "Wikimedia human name disambiguation page",
+    "rank": 7,
+    "in_wizarding_world": false
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q840305"
+ },
+ "luna": {
+  "name": "Luna Lovegood",
+  "candidates": [
+   {
+    "qid": "Q190282",
+    "label": "Luna Lovegood",
+    "description": "fictional character in the Harry Potter universe",
+    "types": "literary character; wizard in the Harry Potter universe; film character; Ravenclaw student",
+    "rank": 0,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q190282"
+ },
+ "cedric": {
+  "name": "Cedric Diggory",
+  "candidates": [
+   {
+    "qid": "Q841669",
+    "label": "Cedric Diggory",
+    "description": "wizard in the Harry Potter universe",
+    "types": "theatrical character; literary character; wizard in the Harry Potter universe; Hufflepuff student; film character",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q63885721",
+    "label": "Cedric Diggory",
+    "description": "character in the musical A Very Potter Musical (2009)",
+    "types": "fictional human; musical theatre character",
+    "rank": 1,
+    "in_wizarding_world": false
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q841669"
+ },
+ "justin": {
+  "name": "Justin Finch-Fletchley",
+  "candidates": [
+   {
+    "qid": "Q5956830",
+    "label": "Justin Finch-Fletchley",
+    "description": "fictional character of the Harry Potter series",
+    "types": "Hufflepuff student; literary character; wizard in the Harry Potter universe; film character; muggle-born",
+    "rank": 0,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q5956830"
+ },
+ "seamus": {
+  "name": "Seamus Finnigan",
+  "candidates": [
+   {
+    "qid": "Q3221958",
+    "label": "Seamus Finnigan",
+    "description": "fictional character of the Harry Potter series",
+    "types": "fictional human; literary character; wizard in the Harry Potter universe; film character; Gryffindor student; half-blood",
+    "rank": 0,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q3221958"
+ },
+ "dean": {
+  "name": "Dean Thomas",
+  "candidates": [
+   {
+    "qid": "Q3226215",
+    "label": "Dean Thomas",
+    "description": "wizard in the Harry Potter universe",
+    "types": "Gryffindor student; half-blood; literary character; wizard in the Harry Potter universe; film character",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q3020663",
+    "label": "Dean Thomas",
+    "description": "sound engineer",
+    "types": "human",
+    "rank": 1,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q1183735",
+    "label": "Dean Thomas",
+    "description": "Wikimedia disambiguation page",
+    "types": "Wikimedia human name disambiguation page",
+    "rank": 2,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q64481621",
+    "label": "Dean Thomas",
+    "description": "researcher",
+    "types": "human",
+    "rank": 3,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q1181139",
+    "label": "Dean Thomas",
+    "description": "footballer; football manager (born 1961)",
+    "types": "human",
+    "rank": 4,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q5246504",
+    "label": "Dean Thomas",
+    "description": "Australian motorcycle racer",
+    "types": "human",
+    "rank": 5,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q21932259",
+    "label": "Dean Thomas",
+    "description": "English rugby league footballer and coach",
+    "types": "human",
+    "rank": 6,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q767662",
+    "label": "Dean Holden",
+    "description": "English footballer and manager (born 1979)",
+    "types": "human",
+    "rank": 7,
+    "in_wizarding_world": false
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q3226215"
+ },
+ "parvati": {
+  "name": "Parvati Patil",
+  "candidates": [
+   {
+    "qid": "Q3221667",
+    "label": "Parvati Patil",
+    "description": "fictional character of the Harry Potter series",
+    "types": "film character; Gryffindor student; literary character; wizard in the Harry Potter universe",
+    "rank": 0,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q3221667"
+ },
+ "padma": {
+  "name": "Padma Patil",
+  "candidates": [
+   {
+    "qid": "Q3350144",
+    "label": "Padma Patil",
+    "description": "fictional character of the Harry Potter series",
+    "types": "film character; Ravenclaw student; literary character; wizard in the Harry Potter universe",
+    "rank": 0,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q3350144"
+ },
+ "terry": {
+  "name": "Terry Boot",
+  "candidates": [
+   {
+    "qid": "Q10380489",
+    "label": "Terry Boot",
+    "description": "character from Harry Potter",
+    "types": "literary character; wizard in the Harry Potter universe; Ravenclaw student",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q26315354",
+    "label": "Terry Booth Farmhouse",
+    "description": "farmhouse in Amber Hill, Boston, Lincolnshire, England, UK",
+    "types": "farmhouse",
+    "rank": 1,
+    "in_wizarding_world": false
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q10380489"
+ },
+ "oliver": {
+  "name": "Oliver Wood",
+  "candidates": [
+   {
+    "qid": "Q1449586",
+    "label": "Oliver Wood",
+    "description": "British cinematographer (1942–2023)",
+    "types": "human",
+    "rank": 0,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q3306068",
+    "label": "Oliver Wood",
+    "description": "fictional character of the Harry Potter series",
+    "types": "literary character; wizard in the Harry Potter universe; Gryffindor student; film character",
+    "rank": 1,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q133836655",
+    "label": "Oliver Wood",
+    "description": "Canadian soldier (1886-1918)",
+    "types": "human",
+    "rank": 2,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q20824186",
+    "label": "Oliver Wood",
+    "description": "British cyclist",
+    "types": "human",
+    "rank": 3,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q7087947",
+    "label": "Oliver Wood",
+    "description": "Wikimedia disambiguation page",
+    "types": "Wikimedia human name disambiguation page",
+    "rank": 4,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q7087946",
+    "label": "Oliver Wood",
+    "description": "Union Army general (1825–1893)",
+    "types": "human",
+    "rank": 5,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q59692678",
+    "label": "Oliver Ellsworth Wood",
+    "description": "American military officer",
+    "types": "human",
+    "rank": 6,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q7087951",
+    "label": "Oliver Woodward",
+    "description": "Australian soldier (1885-1966)",
+    "types": "human",
+    "rank": 7,
+    "in_wizarding_world": false
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q3306068"
+ },
+ "lee": {
+  "name": "Lee Jordan",
+  "candidates": [
+   {
+    "qid": "Q4199500",
+    "label": "Lee Jordan",
+    "description": "fictional character in the Harry Potter universe",
+    "types": "Gryffindor student; literary character; wizard in the Harry Potter universe; film character",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q1811864",
+    "label": "Lee Jordan",
+    "description": "Wikimedia disambiguation page",
+    "types": "Wikimedia human name disambiguation page",
+    "rank": 1,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q16233980",
+    "label": "Lee Lynch",
+    "description": "Irish footballer",
+    "types": "human",
+    "rank": 2,
+    "in_wizarding_world": false
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q4199500"
+ },
+ "pansy": {
+  "name": "Pansy Parkinson",
+  "candidates": [
+   {
+    "qid": "Q3432058",
+    "label": "Pansy Parkinson",
+    "description": "fictional Slytherin in Harry Potter",
+    "types": "literary character; wizard in the Harry Potter universe; film character; Slytherin student",
+    "rank": 0,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q3432058"
+ },
+ "blaise": {
+  "name": "Blaise Zabini",
+  "candidates": [
+   {
+    "qid": "Q6024003",
+    "label": "Blaise Zabini",
+    "description": "fictional character in the Harry Potter series",
+    "types": "wizard in the Harry Potter universe",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q141728092",
+    "label": "Blaise Zabini's mother",
+    "description": "character mentioned in Harry Potter and the Half-Blood Prince",
+    "types": "literary character; wizard in the Harry Potter universe",
+    "rank": 1,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q6024003"
+ },
+ "ernie": {
+  "name": "Ernie Macmillan",
+  "candidates": [
+   {
+    "qid": "Q11285688",
+    "label": "Ernie Macmillan",
+    "description": "fictional character in the Harry Potter universe",
+    "types": "Hufflepuff student; literary character; pureblood; wizard in the Harry Potter universe; film character",
+    "rank": 0,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q11285688"
+ },
+ "hannah": {
+  "name": "Hannah Abbott",
+  "candidates": [
+   {
+    "qid": "Q5891802",
+    "label": "Hannah Abbott",
+    "description": "fictional character in the Harry Potter series",
+    "types": "literary character; wizard in the Harry Potter universe; film character; Hufflepuff student",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q75786694",
+    "label": "Hannah Danforth",
+    "description": "(1698-1788)",
+    "types": "human",
+    "rank": 1,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q75611829",
+    "label": "Hannah Abbott",
+    "description": "(died 1873)",
+    "types": "human",
+    "rank": 2,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q75786386",
+    "label": "Hannah Abbott",
+    "description": "(1723-1813)",
+    "types": "human",
+    "rank": 3,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q111919379",
+    "label": "Hannah Ingalls",
+    "description": "22 Sep 1668 - 3 May 1753",
+    "types": "human",
+    "rank": 4,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q75786179",
+    "label": "Hannah Abbott",
+    "description": "(1721-1722)",
+    "types": "human",
+    "rank": 5,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q123982641",
+    "label": "Hannah Chandler",
+    "description": "9 Jun 1650 - 2 Mar 1741",
+    "types": "human",
+    "rank": 6,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q125858476",
+    "label": "Hannah Holt",
+    "description": "5 Apr 1701 - 11 Feb 1752",
+    "types": "human",
+    "rank": 7,
+    "in_wizarding_world": false
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q5891802"
+ },
+ "susan": {
+  "name": "Susan Bones",
+  "candidates": [
+   {
+    "qid": "Q6136284",
+    "label": "Susan Bones",
+    "description": "",
+    "types": "half-blood; film character; Hufflepuff student; literary character; wizard in the Harry Potter universe",
+    "rank": 0,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q6136284"
+ },
+ "dumbledore": {
+  "name": "Albus Dumbledore",
+  "candidates": [
+   {
+    "qid": "Q712548",
+    "label": "Albus Dumbledore",
+    "description": "fictional character from Harry Potter",
+    "types": "wizard in the Harry Potter universe; theatrical character; literary character; Gryffindor student; half-blood; film character",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q63885715",
+    "label": "Albus Dumbledore",
+    "description": "character in the musical A Very Potter Musical (2009)",
+    "types": "fictional human; musical theatre character",
+    "rank": 1,
+    "in_wizarding_world": false
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q712548"
+ },
+ "snape": {
+  "name": "Severus Snape",
+  "candidates": [
+   {
+    "qid": "Q176772",
+    "label": "Severus Snape",
+    "description": "fictional character in the Harry Potter series",
+    "types": "Slytherin student; half-blood; film character; wizard in the Harry Potter universe; literary character; theatrical character",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q63885719",
+    "label": "Severus Snape",
+    "description": "character in the musical A Very Potter Musical (2009)",
+    "types": "musical theatre character; fictional human",
+    "rank": 1,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q28146833",
+    "label": "Severus Snape and the Marauders",
+    "description": "2016 short film by Justin Zagri",
+    "types": "short film",
+    "rank": 2,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q176772"
+ },
+ "umbridge": {
+  "name": "Dolores Umbridge",
+  "candidates": [
+   {
+    "qid": "Q716941",
+    "label": "Dolores Umbridge",
+    "description": "Harry Potter character",
+    "types": "theatrical character; literary character; wizard in the Harry Potter universe; film character",
+    "rank": 0,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q716941"
+ },
+ "mcgonagall": {
+  "name": "Minerva McGonagall",
+  "candidates": [
+   {
+    "qid": "Q192179",
+    "label": "Minerva McGonagall",
+    "description": "fictional character in the Harry Potter universe",
+    "types": "wizard in the Harry Potter universe; film character; animagus; theatrical character; literary character; Gryffindor student; half-blood",
+    "rank": 0,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q192179"
+ },
+ "flitwick": {
+  "name": "Filius Flitwick",
+  "candidates": [
+   {
+    "qid": "Q1256952",
+    "label": "Filius Flitwick",
+    "description": "wizard in the Harry Potter universe",
+    "types": "literary character; wizard in the Harry Potter universe; film character; Ravenclaw student",
+    "rank": 0,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q1256952"
+ },
+ "sprout": {
+  "name": "Pomona Sprout",
+  "candidates": [
+   {
+    "qid": "Q1254860",
+    "label": "Pomona Sprout",
+    "description": "wizard in the Harry Potter universe",
+    "types": "film character; Hufflepuff student; literary character; wizard in the Harry Potter universe",
+    "rank": 0,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q1254860"
+ },
+ "hagrid": {
+  "name": "Rubeus Hagrid",
+  "candidates": [
+   {
+    "qid": "Q177439",
+    "label": "Rubeus Hagrid",
+    "description": "fictional character from J. K. Rowling's Harry Potter series",
+    "types": "theatrical character; literary character; wizard in the Harry Potter universe; half giant in the Harry Potter universe; film character; Gryffindor student",
+    "rank": 0,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q177439"
+ },
+ "slughorn": {
+  "name": "Horace Slughorn",
+  "candidates": [
+   {
+    "qid": "Q1637813",
+    "label": "Horace Slughorn",
+    "description": "wizard in the Harry Potter universe",
+    "types": "film character; Slytherin student; literary character; wizard in the Harry Potter universe",
+    "rank": 0,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q1637813"
+ },
+ "lupin": {
+  "name": "Remus Lupin",
+  "candidates": [
+   {
+    "qid": "Q208657",
+    "label": "Remus Lupin",
+    "description": "fictional character from the Harry Potter universe",
+    "types": "film character; half-blood; werewolves in Harry Potter; literary character; wizard in the Harry Potter universe",
+    "rank": 0,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q208657"
+ },
+ "quirrell": {
+  "name": "Quirinus Quirrell",
+  "candidates": [
+   {
+    "qid": "Q1258661",
+    "label": "Quirinus Quirrell",
+    "description": "wizard in the Harry Potter universe",
+    "types": "film character; Ravenclaw student; literary character; wizard in the Harry Potter universe",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q63885718",
+    "label": "Quirinus Quirrell",
+    "description": "character in the musical A Very Potter Musical (2009)",
+    "types": "fictional human; musical theatre character",
+    "rank": 1,
+    "in_wizarding_world": false
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q1258661"
+ },
+ "lockhart": {
+  "name": "Gilderoy Lockhart",
+  "candidates": [
+   {
+    "qid": "Q1114418",
+    "label": "Gilderoy Lockhart",
+    "description": "wizard in the Harry Potter universe",
+    "types": "Ravenclaw student; literary character; wizard in the Harry Potter universe; film character",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q141867679",
+    "label": "Gilderoy Lockhart's mother",
+    "description": "character in the Harry Potter universe",
+    "types": "wizard in the Harry Potter universe",
+    "rank": 1,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q1114418"
+ },
+ "james": {
+  "name": "James Potter",
+  "candidates": [
+   {
+    "qid": "Q717594",
+    "label": "James Potter",
+    "description": "character in the Harry Potter franchise",
+    "types": "animagus; theatrical character; literary character; pureblood; wizard in the Harry Potter universe; film character; Gryffindor student",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q105760590",
+    "label": null,
+    "description": "politician in Massachusetts, US (1870–1946)",
+    "types": "human",
+    "rank": 1,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q109856757",
+    "label": "James Potter",
+    "description": "American physician (1736–1804)",
+    "types": "human",
+    "rank": 2,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q9010722",
+    "label": "James Sirius Potter",
+    "description": "fictional character in the Harry Potter universe",
+    "types": "theatrical character; literary character; wizard in the Harry Potter universe; film character; Gryffindor student",
+    "rank": 3,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q6141379",
+    "label": "James Potter",
+    "description": "Irish-American colonial soldier",
+    "types": "human",
+    "rank": 4,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q20863042",
+    "label": "James Potter",
+    "description": "painting by Thomas Sully",
+    "types": "painting",
+    "rank": 5,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q75553599",
+    "label": "James Potter",
+    "description": "(1776-1821)",
+    "types": "human",
+    "rank": 6,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q75629934",
+    "label": "James Raymond Arthur Potter",
+    "description": "(born 1970)",
+    "types": "human",
+    "rank": 7,
+    "in_wizarding_world": false
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q717594"
+ },
+ "lily": {
+  "name": "Lily Potter",
+  "candidates": [
+   {
+    "qid": "Q754837",
+    "label": "Lily Potter",
+    "description": "fictional character of the Harry Potter series",
+    "types": "theatrical character; literary character; film character; muggle-born; wizard in the Harry Potter universe; Gryffindor student",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q3745681",
+    "label": "Lily Luna Potter",
+    "description": "fictional character in the Harry Potter universe",
+    "types": "theatrical character; literary character; film character; wizard in the Harry Potter universe; Gryffindor student",
+    "rank": 1,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q11931937",
+    "label": "Lily Potter",
+    "description": "Wikimedia disambiguation page",
+    "types": "Wikimedia human name disambiguation page",
+    "rank": 2,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q3287136",
+    "label": "James and Lily Potter",
+    "description": "fictional characters in the Harry Potter universe",
+    "types": "fictional married couple; husband and wife",
+    "rank": 3,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q50379593",
+    "label": "Lilly Evans",
+    "description": "American pornographic actress",
+    "types": "human",
+    "rank": 2,
+    "in_wizarding_world": false
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q754837"
+ },
+ "sirius": {
+  "name": "Sirius Black",
+  "candidates": [
+   {
+    "qid": "Q713701",
+    "label": "Sirius Black",
+    "description": "fictional character in J. K. Rowling's Harry Potter novels",
+    "types": "pureblood; wizard in the Harry Potter universe; Gryffindor student; animagus; literary character; film character",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q15269539",
+    "label": "Sirius Black I",
+    "description": "fictional character in the Harry Potter series",
+    "types": "pureblood; wizard in the Harry Potter universe; literary character",
+    "rank": 1,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q15269521",
+    "label": "Sirius Black II",
+    "description": "fictional character of the Harry Potter series",
+    "types": "pureblood; wizard in the Harry Potter universe; literary character",
+    "rank": 2,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q713701"
+ },
+ "peter": {
+  "name": "Peter Pettigrew",
+  "candidates": [
+   {
+    "qid": "Q1000118",
+    "label": "Peter Pettigrew",
+    "description": "fictional character of the Harry Potter series",
+    "types": "animagus; literary character; wizard in the Harry Potter universe; film character; Gryffindor student",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q19662293",
+    "label": "Peter Pettigrew",
+    "description": "Australian rules footballer",
+    "types": "human",
+    "rank": 1,
+    "in_wizarding_world": false
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q1000118"
+ },
+ "arthur": {
+  "name": "Arthur Weasley",
+  "candidates": [
+   {
+    "qid": "Q7881262",
+    "label": "Arthur Weasley",
+    "description": "fictional character in the Harry Potter universe",
+    "types": "Gryffindor student; wizard in the Harry Potter universe; film character; literary character; pureblood",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q48973911",
+    "label": "Nobu Tamura",
+    "description": "Paleoartist and physicist",
+    "types": "human",
+    "rank": 1,
+    "in_wizarding_world": false
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q7881262"
+ },
+ "molly": {
+  "name": "Molly Weasley",
+  "candidates": [
+   {
+    "qid": "Q3255012",
+    "label": "Molly Weasley",
+    "description": "fictional character in the Harry Potter universe",
+    "types": "literary character; Gryffindor student; film character; pureblood; wizard in the Harry Potter universe",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q63885732",
+    "label": "Molly Weasley",
+    "description": "character in the musical A Very Potter Musical (2009)",
+    "types": "musical theatre character; fictional human",
+    "rank": 1,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q12735852",
+    "label": "Molly Weasley",
+    "description": "Wikimedia disambiguation page",
+    "types": "Wikimedia disambiguation page",
+    "rank": 2,
+    "in_wizarding_world": false
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q3255012"
+ },
+ "bill": {
+  "name": "Bill Weasley",
+  "candidates": [
+   {
+    "qid": "Q3174865",
+    "label": "Bill Weasley",
+    "description": "ficitonal character in the Harry Potter universe",
+    "types": "literary character; pureblood; wizard in the Harry Potter universe; Gryffindor student; film character",
+    "rank": 0,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q3174865"
+ },
+ "charlie": {
+  "name": "Charlie Weasley",
+  "candidates": [
+   {
+    "qid": "Q3430858",
+    "label": "Charlie Weasley",
+    "description": "",
+    "types": "Gryffindor student; film character; literary character; pureblood; wizard in the Harry Potter universe",
+    "rank": 0,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q3430858"
+ },
+ "pollux": {
+  "name": "Pollux Black",
+  "candidates": [
+   {
+    "qid": "Q13090126",
+    "label": "Pollux Black",
+    "description": "",
+    "types": "literary character; pureblood; wizard in the Harry Potter universe",
+    "rank": 0,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q13090126"
+ },
+ "walburga": {
+  "name": "Walburga Black",
+  "candidates": [
+   {
+    "qid": "Q6594826",
+    "label": "Walburga Black",
+    "description": "fictional wizard from Harry Potter universe, mother of Sirius Black",
+    "types": "Slytherin student; literary character; pureblood; wizard in the Harry Potter universe",
+    "rank": 0,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q6594826"
+ },
+ "orion": {
+  "name": "Orion Black",
+  "candidates": [
+   {
+    "qid": "Q6052969",
+    "label": "Orion Black",
+    "description": "",
+    "types": "literary character; pureblood; wizard in the Harry Potter universe; Slytherin student",
+    "rank": 0,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q6052969"
+ },
+ "cygnus": {
+  "name": "Cygnus Black",
+  "candidates": [
+   {
+    "qid": "Q13081508",
+    "label": "Cygnus Black",
+    "description": "Wikimedia list article",
+    "types": "Wikimedia list of fictional characters",
+    "rank": 0,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q15269510",
+    "label": "Cygnus Black II",
+    "description": "",
+    "types": "literary character; pureblood; wizard in the Harry Potter universe",
+    "rank": 1,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q15272796",
+    "label": "Cygnus Black I",
+    "description": "",
+    "types": "literary character; pureblood; wizard in the Harry Potter universe",
+    "rank": 2,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q15272723",
+    "label": "Cygnus Black III",
+    "description": "",
+    "types": "literary character; pureblood; wizard in the Harry Potter universe; Slytherin student",
+    "rank": 3,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "manual: three Wizarding World items are named Cygnus Black; only Cygnus Black III is the son of Pollux and father of Bellatrix, Andromeda and Narcissa (checked with P22/P40 on Wikidata)",
+  "qid": "Q15272723"
+ },
+ "regulus": {
+  "name": "Regulus Black",
+  "candidates": [
+   {
+    "qid": "Q1770841",
+    "label": "Regulus Black",
+    "description": "",
+    "types": "literary character; fictional human; pureblood; wizard in the Harry Potter universe; Slytherin student",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q15272868",
+    "label": "Regulus Black I",
+    "description": "",
+    "types": "literary character; pureblood; wizard in the Harry Potter universe",
+    "rank": 1,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q1770841"
+ },
+ "bellatrix": {
+  "name": "Bellatrix Lestrange",
+  "candidates": [
+   {
+    "qid": "Q1057918",
+    "label": "Bellatrix Lestrange",
+    "description": "fictional character of the Harry Potter series",
+    "types": "Slytherin student; literary character; pureblood; wizard in the Harry Potter universe; film character",
+    "rank": 0,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q1057918"
+ },
+ "andromeda": {
+  "name": "Andromeda Tonks",
+  "candidates": [
+   {
+    "qid": "Q3278614",
+    "label": "Andromeda Tonks",
+    "description": "character in the Harry Potter series of novels and films",
+    "types": "literary character; pureblood; wizard in the Harry Potter universe; Slytherin student",
+    "rank": 0,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q3278614"
+ },
+ "narcissa": {
+  "name": "Narcissa Malfoy",
+  "candidates": [
+   {
+    "qid": "Q1250338",
+    "label": "Narcissa Malfoy",
+    "description": "fictional character of the Harry Potter series",
+    "types": "film character; literary character; pureblood; wizard in the Harry Potter universe; Slytherin student",
+    "rank": 0,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q1250338"
+ },
+ "lucius": {
+  "name": "Lucius Malfoy",
+  "candidates": [
+   {
+    "qid": "Q842178",
+    "label": "Lucius Malfoy",
+    "description": "fictional character of the Harry Potter series",
+    "types": "Slytherin student; film character; literary character; pureblood; wizard in the Harry Potter universe",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q141867614",
+    "label": "Lucius Malfoy I",
+    "description": "suitor of Elizabeth I in the Harry Potter universe",
+    "types": "wizard in the Harry Potter universe",
+    "rank": 1,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q842178"
+ },
+ "tonks": {
+  "name": "Nymphadora Tonks",
+  "candidates": [
+   {
+    "qid": "Q715312",
+    "label": "Nymphadora Tonks",
+    "description": "fictional wizard",
+    "types": "Metamorphmagus; literary character; film character; Hufflepuff student; half-blood",
+    "rank": 0,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q715312"
+ },
+ "teddy": {
+  "name": "Teddy Lupin",
+  "candidates": [
+   {
+    "qid": "Q3740888",
+    "label": "Ted Lupin",
+    "description": "Harry Potter character",
+    "types": "half-blood; film character; Hufflepuff student; Metamorphmagus; literary character; wizard in the Harry Potter universe",
+    "rank": 0,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "manual: Wikidata label is 'Ted Lupin'; description and P22/P25 (Remus Lupin, Nymphadora Tonks) match our node",
+  "qid": "Q3740888"
+ },
+ "scorpius": {
+  "name": "Scorpius Malfoy",
+  "candidates": [
+   {
+    "qid": "Q2838011",
+    "label": "Scorpius Malfoy",
+    "description": "fictional Harry Potter character",
+    "types": "wizard in the Harry Potter universe; theatrical character; literary character; Slytherin student; film character",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q179641",
+    "label": "Draco Malfoy",
+    "description": "fictional character of the Harry Potter series",
+    "types": "pureblood; wizard in the Harry Potter universe; theatrical character; literary character; Slytherin student; film character",
+    "rank": 1,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q2838011"
+ },
+ "voldemort": {
+  "name": "Lord Voldemort",
+  "candidates": [
+   {
+    "qid": "Q176132",
+    "label": "Lord Voldemort",
+    "description": "main antagonist of J. K. Rowling's Harry Potter series",
+    "types": "wizard in the Harry Potter universe; theatrical character; literary character; Slytherin student; half-blood; film character",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q63885714",
+    "label": "Lord Voldemort",
+    "description": "character in the musical A Very Potter Musical (2009)",
+    "types": "musical theatre character; fictional human",
+    "rank": 1,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q5692040",
+    "label": "Tom Riddle's diary",
+    "description": "fictional item from the Harry Potter universe",
+    "types": "Horcrux; fictional object",
+    "rank": 2,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q2182794",
+    "label": "Tom Riddle",
+    "description": "fictional character in the Harry Potter series",
+    "types": "muggle; literary character",
+    "rank": 1,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "manual: Q63885714 is a musical-theatre character outside the Wizarding World; alias search 'Tom Riddle' returns Q2182794, Voldemort's Muggle father",
+  "qid": "Q176132"
+ },
+ "godric": {
+  "name": "Godric Gryffindor",
+  "candidates": [
+   {
+    "qid": "Q3349480",
+    "label": "Godric Gryffindor",
+    "description": "fictitious character, in the Harry Potter universe",
+    "types": "literary character; wizard in the Harry Potter universe",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q3737498",
+    "label": "Sword of Gryffindor",
+    "description": "fictional magical sword in the Harry Potter universe",
+    "types": "fictional magic sword",
+    "rank": 1,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q3349480"
+ },
+ "helga": {
+  "name": "Helga Hufflepuff",
+  "candidates": [
+   {
+    "qid": "Q3080574",
+    "label": "Helga Hufflepuff",
+    "description": "witch in the Harry Potter universe",
+    "types": "wizard in the Harry Potter universe; literary character",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q2236280",
+    "label": "Helga Hufflepuff's Cup",
+    "description": "",
+    "types": "Horcrux",
+    "rank": 1,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q3080574"
+ },
+ "rowena": {
+  "name": "Rowena Ravenclaw",
+  "candidates": [
+   {
+    "qid": "Q2674728",
+    "label": "Rowena Ravenclaw",
+    "description": "fictional witch in the Harry Potter franchise, one of the four founders of Hogwarts, creator of Rowena Ravenclaw's diadem, mother of Helena Ravenclaw",
+    "types": "fictional human; literary character; wizard in the Harry Potter universe",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q2217118",
+    "label": "Rowena Ravenclaw's diadem",
+    "description": "fictional item in Harry Potter, one of Voldemort's horcruxes",
+    "types": "diadem; Horcrux; fictional object",
+    "rank": 1,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q2674728"
+ },
+ "salazar": {
+  "name": "Salazar Slytherin",
+  "candidates": [
+   {
+    "qid": "Q928596",
+    "label": "Salazar Slytherin",
+    "description": "wizard in the Harry Potter universe",
+    "types": "pureblood; wizard in the Harry Potter universe; literary character",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q2377785",
+    "label": "Salazar Slytherin's locket",
+    "description": "",
+    "types": "locket; Horcrux",
+    "rank": 1,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q928596"
+ },
+ "nick": {
+  "name": "Nearly Headless Nick",
+  "candidates": [
+   {
+    "qid": "Q3735046",
+    "label": "Nearly Headless Nick",
+    "description": "wizard in the Harry Potter universe",
+    "types": "literary character; wizard in the Harry Potter universe; film character; Hogwarts Houses' ghosts",
+    "rank": 0,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q3735046"
+ },
+ "baron": {
+  "name": "Bloody Baron",
+  "candidates": [
+   {
+    "qid": "Q15241967",
+    "label": "Bloody Baron",
+    "description": "ghost in Harry Potter",
+    "types": "Hogwarts Houses' ghosts",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q114969724",
+    "label": "Phillip Strenger",
+    "description": "character in The Witcher 3",
+    "types": "video game character; fictional human",
+    "rank": 1,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q4928050",
+    "label": "Bloody Baron",
+    "description": "Wikimedia disambiguation page",
+    "types": "Wikimedia disambiguation page",
+    "rank": 2,
+    "in_wizarding_world": false
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q15241967"
+ },
+ "friar": {
+  "name": "Fat Friar",
+  "candidates": [
+   {
+    "qid": "Q5864615",
+    "label": "The Fat Friar",
+    "description": "ghost in Harry Potter",
+    "types": "Hogwarts Houses' ghosts; Hufflepuff student; literary character; film character",
+    "rank": 0,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "first in-universe hit",
+  "qid": "Q5864615"
+ },
+ "greylady": {
+  "name": "Grey Lady",
+  "candidates": [
+   {
+    "qid": "Q5893672",
+    "label": "Helena Ravenclaw",
+    "description": "fictional ghost from Harry Potter franchise",
+    "types": "Hogwarts Houses' ghosts",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q83649513",
+    "label": "Grey Lady",
+    "description": "ship built in 2003",
+    "types": "ferry",
+    "rank": 1,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q21517521",
+    "label": "The Grey Lady",
+    "description": "1937 film directed by Erich Engels",
+    "types": "film",
+    "rank": 2,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q27958098",
+    "label": "Grey Lady",
+    "description": "2017 film by John Shea",
+    "types": "film",
+    "rank": 3,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q31918029",
+    "label": "Grey Lady",
+    "description": "mine in Zimbabwe, Zimbabwe",
+    "types": "mine",
+    "rank": 4,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q300786",
+    "label": "Aafia Siddiqui",
+    "description": "Pakistani-American neuroscientist and terrorist (born 1972)",
+    "types": "human",
+    "rank": 5,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q20486870",
+    "label": "Grey lady (Mrs Ince)",
+    "description": "painting by Tom Roberts",
+    "types": "painting",
+    "rank": 6,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q17428256",
+    "label": null,
+    "description": "",
+    "types": "fictional character",
+    "rank": 7,
+    "in_wizarding_world": false
+   }
+  ],
+  "method": "manual: Wikidata files the Grey Lady under her living name; all other 'Grey Lady' hits are ships, films or places",
+  "qid": "Q5893672"
+ },
+ "hogwarts": {
+  "name": "Hogwarts",
+  "candidates": [
+   {
+    "qid": "Q174097",
+    "label": "Hogwarts",
+    "description": "fictional Scottish school of magic from the Harry Potter universe",
+    "types": "wizard school in Harry Potter universe",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q27924622",
+    "label": "Hogwarts Castle",
+    "description": "fictional building in the Harry Potter universe",
+    "types": "fictional location; fictional castle",
+    "rank": 1,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q15299049",
+    "label": "Hogwarts grounds",
+    "description": "fictional area in the Harry Potter universe",
+    "types": "fictional location",
+    "rank": 2,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q221726",
+    "label": "Hogwarts staff",
+    "description": "group of fictional characters in Harry potter series",
+    "types": "group of fictional characters",
+    "rank": 3,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q99397854",
+    "label": null,
+    "description": "2023 open-world role-playing video game developed by Avalanche Software",
+    "types": "video game",
+    "rank": 4,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q1647221",
+    "label": "schools subject at Hogwarts",
+    "description": "fictional school subject in the Harry Potter universe",
+    "types": "class of fictional entities",
+    "rank": 5,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q1251275",
+    "label": "Hogwarts-Express",
+    "description": "fictional train",
+    "types": "means of transport in the Harry Potter universe; fictional train",
+    "rank": 6,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q933971",
+    "label": "Hogwarts House",
+    "description": "community to which Hogwarts students are divided to in the Harry Potter universe",
+    "types": "class of fictional entities",
+    "rank": 7,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q174097"
+ },
+ "gryffindor": {
+  "name": "Gryffindor",
+  "candidates": [
+   {
+    "qid": "Q842408",
+    "label": "Gryffindor",
+    "description": "fictional Hogwarts school house in the Harry Potter universe",
+    "types": "Hogwarts House",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q33179355",
+    "label": "Gryffindor student",
+    "description": "fictional group of characters from Rowling's Harry Potter novels",
+    "types": "group of fictional characters",
+    "rank": 1,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q4833247",
+    "label": "Gryffindor quidditch team",
+    "description": "sports team in the Harry Potter universe",
+    "types": "Quidditch teams in Hogwarts",
+    "rank": 2,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q9281624",
+    "label": "Gryffindor students",
+    "description": "Wikimedia list article",
+    "types": "Wikimedia list article",
+    "rank": 3,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q61045941",
+    "label": "Gryffindor Tower",
+    "description": "",
+    "types": "fictional tower; fictional location",
+    "rank": 4,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q174097",
+    "label": "Hogwarts",
+    "description": "fictional Scottish school of magic from the Harry Potter universe",
+    "types": "wizard school in Harry Potter universe",
+    "rank": 5,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q3737498",
+    "label": "Sword of Gryffindor",
+    "description": "fictional magical sword in the Harry Potter universe",
+    "types": "fictional magic sword",
+    "rank": 6,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q2547846",
+    "label": "list of minor Gryffindor characters",
+    "description": "Wikimedia list article",
+    "types": "class of fictional entities; Wikimedia list of fictional characters",
+    "rank": 7,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q842408"
+ },
+ "slytherin": {
+  "name": "Slytherin",
+  "candidates": [
+   {
+    "qid": "Q3185264",
+    "label": "Slytherin",
+    "description": "fictional Howgarts school house in the Harry Potter universe",
+    "types": "Hogwarts House",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q33297169",
+    "label": "Slytherin student",
+    "description": "fictional group of characters from the Harry Potter universe",
+    "types": "group of fictional characters",
+    "rank": 1,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q2377785",
+    "label": "Salazar Slytherin's locket",
+    "description": "",
+    "types": "locket; Horcrux",
+    "rank": 2,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q3185264"
+ },
+ "ravenclaw": {
+  "name": "Ravenclaw",
+  "candidates": [
+   {
+    "qid": "Q3187163",
+    "label": "Ravenclaw",
+    "description": "one of four Hogwarts houses in the Harry Potter universe",
+    "types": "Hogwarts House",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q33295822",
+    "label": "Ravenclaw student",
+    "description": "fictional group of characters from the Harry Potter universe",
+    "types": "group of fictional characters",
+    "rank": 1,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q30276449",
+    "label": "Ravenclaw",
+    "description": "Slovak power metal band",
+    "types": "",
+    "rank": 2,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q2309875",
+    "label": "list of Ravenclaw students",
+    "description": "Wikimedia list article",
+    "types": "Wikimedia list article",
+    "rank": 3,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q2674728",
+    "label": "Rowena Ravenclaw",
+    "description": "fictional witch in the Harry Potter franchise, one of the four founders of Hogwarts, creator of Rowena Ravenclaw's diadem, mother of Helena Ravenclaw",
+    "types": "literary character; wizard in the Harry Potter universe; fictional human",
+    "rank": 4,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q3187163"
+ },
+ "hufflepuff": {
+  "name": "Hufflepuff",
+  "candidates": [
+   {
+    "qid": "Q3185275",
+    "label": "Hufflepuff",
+    "description": "fictional Howgarts school house in the Harry Potter universe",
+    "types": "Hogwarts House",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q33296715",
+    "label": "Hufflepuff student",
+    "description": "group of fictional characters from the Harry Potter universe",
+    "types": "group of fictional characters",
+    "rank": 1,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q3185275"
+ },
+ "order": {
+  "name": "Order of the Phoenix",
+  "candidates": [
+   {
+    "qid": "Q80817",
+    "label": "Harry Potter and the Order of the Phoenix",
+    "description": "2003 fantasy novel by J. K. Rowling",
+    "types": "literary work",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q178453",
+    "label": "Order of the Phoenix",
+    "description": "fictional secret organisation from Harry Potter",
+    "types": "organisation in Harry Potter series; fictional resistance movement; group of fictional characters; fictional secret society",
+    "rank": 1,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q1536485",
+    "label": "Order of the Phoenix",
+    "description": "Greek order of merit",
+    "types": "order",
+    "rank": 2,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q322240",
+    "label": "Order of the Phoenix",
+    "description": "Hohenlohe",
+    "types": "order of chivalry",
+    "rank": 3,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q3885320",
+    "label": "Order of the Phoenix",
+    "description": "order of knighthood in the Kingdom of Tonga",
+    "types": "state decoration",
+    "rank": 4,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q3356349",
+    "label": "Order of the Phoenix members",
+    "description": "Wikimedia list article",
+    "types": "Wikimedia list article",
+    "rank": 5,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q1174283",
+    "label": "Order of the Phoenix",
+    "description": "Wikimedia disambiguation page",
+    "types": "Wikimedia disambiguation page",
+    "rank": 6,
+    "in_wizarding_world": false
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q178453"
+ },
+ "deatheaters": {
+  "name": "Death Eaters",
+  "candidates": [
+   {
+    "qid": "Q181291",
+    "label": "Death Eater",
+    "description": "fictional characters in the Harry Potter series of novels and films",
+    "types": "organisation in Harry Potter series; group of fictional characters; fictional terrorist organization",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q39773909",
+    "label": null,
+    "description": "",
+    "types": "",
+    "rank": 1,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q91380167",
+    "label": null,
+    "description": "",
+    "types": "",
+    "rank": 2,
+    "in_wizarding_world": false
+   }
+  ],
+  "method": "first in-universe hit",
+  "qid": "Q181291"
+ },
+ "da": {
+  "name": "Dumbledore's Army",
+  "candidates": [
+   {
+    "qid": "Q190125",
+    "label": "Dumbledore's Army",
+    "description": "fictional student organisation in the Harry Potter series",
+    "types": "organisation in Harry Potter series; fictional resistance movement; fictional secret society",
+    "rank": 0,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q190125"
+ },
+ "potions": {
+  "name": "Potions",
+  "candidates": [
+   {
+    "qid": "Q1503547",
+    "label": "potions",
+    "description": "fictional class in Harry Potter",
+    "types": "schools subject at Hogwarts",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q65042772",
+    "label": "Potions",
+    "description": "2019 single by Slander and Said the Sky",
+    "types": "single",
+    "rank": 1,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q77369161",
+    "label": "Potions: A Curious Tale",
+    "description": "video game by Stumbling Cat",
+    "types": "video game",
+    "rank": 2,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q7234950",
+    "label": "Potions",
+    "description": "album by Gerard Starkie",
+    "types": "album",
+    "rank": 3,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q135020766",
+    "label": "Potions!",
+    "description": "2022 video game developed by Rockwell Studios",
+    "types": "video game",
+    "rank": 4,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q142109912",
+    "label": "Potions of Azerland",
+    "description": "board game",
+    "types": "board game",
+    "rank": 5,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q123404220",
+    "label": "Potions & Emotions",
+    "description": "2023 video game",
+    "types": "video game",
+    "rank": 6,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q135017465",
+    "label": "Potions War",
+    "description": "video game developed by TigerQiuQiu",
+    "types": "video game",
+    "rank": 7,
+    "in_wizarding_world": false
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q1503547"
+ },
+ "transfiguration": {
+  "name": "Transfiguration",
+  "candidates": [
+   {
+    "qid": "Q201201",
+    "label": "Transfiguration of Jesus",
+    "description": "episode in the life of Jesus",
+    "types": "miracles of Jesus; artistic theme; gospel episode",
+    "rank": 0,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q77252196",
+    "label": "Transfiguration",
+    "description": "Short Story",
+    "types": "literary work",
+    "rank": 1,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q124977501",
+    "label": "Transfiguration",
+    "description": "2024 studio album by James Brandon Lewis",
+    "types": "album",
+    "rank": 2,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q112856345",
+    "label": "Transfiguration",
+    "description": "hamlet in Saint-Michel-du-Squatec, Quebec, Canada",
+    "types": "hamlet",
+    "rank": 3,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q140955366",
+    "label": "Transfiguration",
+    "description": "painting by Domenico Pugliani",
+    "types": "painting",
+    "rank": 4,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q378701",
+    "label": "perfection",
+    "description": "absence of flaws; quality of an ideal object",
+    "types": "property; subjective assessment attribute",
+    "rank": 5,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q2344437",
+    "label": "Transfiguration",
+    "description": "painting by Raphael",
+    "types": "painting",
+    "rank": 6,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q10384139",
+    "label": "transfiguration",
+    "description": "",
+    "types": "schools subject at Hogwarts",
+    "rank": 7,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q10384139"
+ },
+ "charms": {
+  "name": "Charms",
+  "candidates": [
+   {
+    "qid": "Q12012684",
+    "label": "charms",
+    "description": "fictional class at Hogwarts",
+    "types": "schools subject at Hogwarts",
+    "rank": 0,
+    "in_wizarding_world": true
+   },
+   {
+    "qid": "Q17583611",
+    "label": "Czary",
+    "description": "Lied composed by Frédéric Chopin",
+    "types": "musical work/composition",
+    "rank": 1,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q74262370",
+    "label": "Charms",
+    "description": "family name",
+    "types": "family name",
+    "rank": 2,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q18159870",
+    "label": "Charms",
+    "description": "1963 single by Bobby Vee",
+    "types": "single",
+    "rank": 3,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q60189586",
+    "label": "Charms of the Cynical Reason : Tricksters in Soviet and Post-Soviet Culture",
+    "description": "non-fiction book",
+    "types": "version, edition or translation",
+    "rank": 4,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q141759519",
+    "label": "Charms",
+    "description": "Greek 1960s pop band",
+    "types": "musical group",
+    "rank": 5,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q56324405",
+    "label": "Charms",
+    "description": "Italian candy",
+    "types": "candy",
+    "rank": 6,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q110652679",
+    "label": "Charms",
+    "description": "1995 song by The Philosopher Kings",
+    "types": "song",
+    "rank": 7,
+    "in_wizarding_world": false
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q12012684"
+ },
+ "herbology": {
+  "name": "Herbology",
+  "candidates": [
+   {
+    "qid": "Q861699",
+    "label": "herbalism",
+    "description": "study and use of medicinal properties of plants",
+    "types": "",
+    "rank": 0,
+    "in_wizarding_world": false
+   },
+   {
+    "qid": "Q15730475",
+    "label": "herbology",
+    "description": "a school subject in the Harry Potter world",
+    "types": "schools subject at Hogwarts",
+    "rank": 1,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q15730475"
+ },
+ "dada": {
+  "name": "Defence Against the Dark Arts",
+  "candidates": [
+   {
+    "qid": "Q10264736",
+    "label": "Defense Against the Dark Arts",
+    "description": "fictional class in Harry Potter",
+    "types": "schools subject at Hogwarts",
+    "rank": 0,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "first in-universe hit",
+  "qid": "Q10264736"
+ },
+ "comc": {
+  "name": "Care of Magical Creatures",
+  "candidates": [
+   {
+    "qid": "Q14513915",
+    "label": "Care of Magical Creatures",
+    "description": "fictional class at Hogwarts",
+    "types": "schools subject at Hogwarts",
+    "rank": 0,
+    "in_wizarding_world": true
+   }
+  ],
+  "method": "exact label",
+  "qid": "Q14513915"
+ }
+}

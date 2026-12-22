@@ -1,0 +1,53 @@
+{
+  "run": "20261220T202553Z-6743ff4a",
+  "model": "gpt-6-luna",
+  "language": "fr",
+  "observed_tiers": [
+    "flex"
+  ],
+  "grading": "Automatic screen only",
+  "modes": {
+    "full": {
+      "correct": 15,
+      "total": 15,
+      "by_type": {
+        "Entity information": 3,
+        "Relationship": 3,
+        "Path-finding": 3,
+        "Listing": 3,
+        "Comparison": 3
+      },
+      "incorrect": [],
+      "accuracy_pct": 100.0,
+      "first_input": 1630.53,
+      "first_seconds": 5.27,
+      "elapsed": 9.767,
+      "tokens_in": 31143,
+      "cached": 4764,
+      "tokens_out": 3471,
+      "requests": 30,
+      "repairs": 0
+    },
+    "pruned": {
+      "correct": 15,
+      "total": 15,
+      "by_type": {
+        "Entity information": 3,
+        "Relationship": 3,
+        "Path-finding": 3,
+        "Listing": 3,
+        "Comparison": 3
+      },
+      "incorrect": [],
+      "accuracy_pct": 100.0,
+      "first_input": 729.93,
+      "first_seconds": 5.261,
+      "elapsed": 10.067,
+      "tokens_in": 17543,
+      "cached": 0,
+      "tokens_out": 3597,
+      "requests": 30,
+      "repairs": 0
+    }
+  }
+}

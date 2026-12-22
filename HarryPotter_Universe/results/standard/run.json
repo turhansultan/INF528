@@ -1,0 +1,9 @@
+{
+  "run": "20261219T204902Z-4e1b863a",
+  "model": "gpt-6-luna",
+  "started_utc": "2026-12-19T20:49:02.026063+00:00",
+  "fingerprint": "1f8d6f6591ca0f6be112f6bd3361d75e61e004d1cbfb2118378a3e3c8df42417",
+  "complete": true,
+  "order": "Question order fixed. First mode alternates.",
+  "finished_utc": "2026-12-19T20:50:02.172274+00:00"
+}

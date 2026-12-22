@@ -1,0 +1,14 @@
+{
+ "head": {
+  "vars": [
+   "item",
+   "actor",
+   "actorLabel"
+  ]
+ },
+ "results": {
+  "bindings": []
+ },
+ "retrieved": "2026-12-18T16:05:59Z",
+ "query": "\nSELECT ?item ?actor ?actorLabel WHERE {\n  VALUES ?item { wd:Q928596 }\n  ?item wdt:P175 ?actor .\n  ?actor wdt:P31 wd:Q5 .\n  OPTIONAL { ?actor rdfs:label ?actorLabel FILTER(lang(?actorLabel) = \"en\") }\n}\n"
+}

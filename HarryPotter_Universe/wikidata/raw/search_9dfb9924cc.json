@@ -1,0 +1,356 @@
+{
+ "head": {
+  "vars": [
+   "item",
+   "label",
+   "desc",
+   "ord",
+   "franchises",
+   "types"
+  ]
+ },
+ "results": {
+  "bindings": [
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q8337"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "1997–2007 fantasy book series by J. K. Rowling"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "0"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q30739117"
+    },
+    "types": {
+     "type": "literal",
+     "value": "canon; heptalogy; novel series; children's book series"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q3244512"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "main character of the book, film and video game series of the same name"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "1"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q30739117"
+    },
+    "types": {
+     "type": "literal",
+     "value": "literary character; film character"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Harry Potter"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q5892520"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "British soldier (1921–1939)"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "2"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "human"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Harry Potter"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q43361"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "1997 novel by J. K. Rowling"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "3"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q30739117"
+    },
+    "types": {
+     "type": "literal",
+     "value": "literary work"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Harry Potter and the Philosopher's Stone"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q216930"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "film series of eight fantasy films from 2001–2011 based on the novels of the same name by writer J. K. Rowling"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "4"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "film series"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Harry Potter"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q117662601"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "upcoming HBO TV series"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "5"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "television series"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Harry Potter"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q102438"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "2001 film directed by Chris Columbus"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "6"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q30739117"
+    },
+    "types": {
+     "type": "literal",
+     "value": "film"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q17146193"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Australian journalist"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "7"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": ""
+    },
+    "types": {
+     "type": "literal",
+     "value": "human"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Harry Potter"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q726167"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "2002 video game"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "8"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q30739117"
+    },
+    "types": {
+     "type": "literal",
+     "value": "video game"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Harry Potter and the Chamber of Secrets"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q4040432"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "video game series"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "9"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q30739117"
+    },
+    "types": {
+     "type": "literal",
+     "value": "video game series"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Harry Potter"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q254851"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "2007 video game"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "10"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q30739117"
+    },
+    "types": {
+     "type": "literal",
+     "value": "video game"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Harry Potter and the Order of the Phoenix"
+    }
+   },
+   {
+    "item": {
+     "type": "uri",
+     "value": "http://www.wikidata.org/entity/Q862524"
+    },
+    "desc": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "2009 video game"
+    },
+    "ord": {
+     "datatype": "http://www.w3.org/2001/XMLSchema#int",
+     "type": "literal",
+     "value": "11"
+    },
+    "franchises": {
+     "type": "literal",
+     "value": "http://www.wikidata.org/entity/Q30739117"
+    },
+    "types": {
+     "type": "literal",
+     "value": "video game"
+    },
+    "label": {
+     "xml:lang": "en",
+     "type": "literal",
+     "value": "Harry Potter and the Half-Blood Prince"
+    }
+   }
+  ]
+ },
+ "retrieved": "2026-12-18T15:47:08Z",
+ "query": "\nSELECT ?item ?label ?desc ?ord (GROUP_CONCAT(DISTINCT ?franchise; separator=\" \") AS ?franchises)\n       (GROUP_CONCAT(DISTINCT ?typeLabel; separator=\"; \") AS ?types) WHERE {\n  SERVICE wikibase:mwapi {\n    bd:serviceParam wikibase:endpoint \"www.wikidata.org\"; wikibase:api \"EntitySearch\";\n                    mwapi:search \"Harry Potter\"; mwapi:language \"en\"; mwapi:limit \"12\" .\n    ?item wikibase:apiOutputItem mwapi:item . ?ord wikibase:apiOrdinal true . }\n  OPTIONAL { ?item rdfs:label ?label FILTER(lang(?label) = \"en\") }\n  OPTIONAL { ?item schema:description ?desc FILTER(lang(?desc) = \"en\") }\n  OPTIONAL { ?item wdt:P8345 ?franchise }\n  OPTIONAL { ?item wdt:P31 ?type . ?type rdfs:label ?typeLabel FILTER(lang(?typeLabel) = \"en\") }\n} GROUP BY ?item ?label ?desc ?ord ORDER BY ?ord\n"
+}
