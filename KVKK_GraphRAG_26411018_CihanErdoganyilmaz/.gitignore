@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.zip
+INF528_FinalProject.pdf
+INF528_FinalProject_26411018_CihanErdoganyilmaz/

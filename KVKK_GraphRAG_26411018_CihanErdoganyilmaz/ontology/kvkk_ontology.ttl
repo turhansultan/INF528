@@ -1,0 +1,462 @@
+@prefix kvkk: <http://example.org/turkish-law/kvkk#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+kvkk:AdministrativeFine a rdfs:Class ;
+    rdfs:label "AdministrativeFine" ;
+    rdfs:comment "KVKK Kurulu tarafından KVKK m. 18 uyarınca uygulanan idari para cezaları (Kabahatler). (Administrative monetary fines imposed by the SupervisoryAuthority.)" ;
+    rdfs:subClassOf kvkk:Sanction .
+
+kvkk:AmendmentLaw a rdfs:Class ;
+    rdfs:label "AmendmentLaw" ;
+    rdfs:comment "Mevcut kanunlarda değişiklik yapan reform kanunları (ör. 7499 sayılı 2024 Reform Kanunu). (Amending statutes modifying existing primary legislation.)" ;
+    rdfs:subClassOf kvkk:Statute .
+
+kvkk:Article a rdfs:Class ;
+    rdfs:label "Article" ;
+    rdfs:comment "Bir mevzuat belgesinin içindeki bağımsız madde hükmü. (Individual statutory, constitutional, regulatory, or treaty article.)" ;
+    rdfs:subClassOf kvkk:LegalNorm .
+
+kvkk:BoardDecision a rdfs:Class ;
+    rdfs:label "BoardDecision" ;
+    rdfs:comment "KVKK Kurulu tarafından yayımlanan bağlayıcı ilke kararları ve emsal düzenleyici kararlar. (Binding KVKK Board principle decisions and regulatory precedents.)" ;
+    rdfs:subClassOf kvkk:SecondaryLegislation .
+
+kvkk:Communique a rdfs:Class ;
+    rdfs:label "Communique" ;
+    rdfs:comment "Yönetmelik ve kanun hükümlerinin usul-esas detaylarını açıklayan tebliğler. (Official communiques detailing procedural rules.)" ;
+    rdfs:subClassOf kvkk:SecondaryLegislation .
+
+kvkk:ConsentBasedBasis a rdfs:Class ;
+    rdfs:label "ConsentBasedBasis" ;
+    rdfs:comment "İlgili kişinin bilgilendirmeye dayalı özgür iradesiyle verdiği açık rıza temelli hukuki sebep. (Processing grounded in explicit consent.)" ;
+    rdfs:subClassOf kvkk:LegalBasis .
+
+kvkk:Constitution a rdfs:Class ;
+    rdfs:label "Constitution" ;
+    rdfs:comment "Normlar hiyerarşisinin en üstündeki temel norm (T.C. Anayasası). (Supreme constitutional norm.)" ;
+    rdfs:subClassOf kvkk:PrimaryLegislation .
+
+kvkk:CriminalPenalty a rdfs:Class ;
+    rdfs:label "CriminalPenalty" ;
+    rdfs:comment "Ceza mahkemelerince TCK m. 135–138 uyarınca verilen hapis cezaları (Suçlar). (Criminal imprisonment penalties under the Turkish Penal Code.)" ;
+    rdfs:subClassOf kvkk:Sanction .
+
+kvkk:CrossBorderMechanism a rdfs:Class ;
+    rdfs:label "CrossBorderMechanism" ;
+    rdfs:comment "KVKK m. 9 kapsamında yurt dışına aktarım için yeterlilik kararı veya standart sözleşme mekanizmaları. (Cross-border data transfer legal mechanisms under KVKK m. 9.)" ;
+    rdfs:subClassOf kvkk:LegalBasis .
+
+kvkk:DataController a rdfs:Class ;
+    rdfs:label "DataController" ;
+    rdfs:comment "Veri işleme amaç ve vasıtalarını belirleyen asıl yükümlü aktör (Veri Sorumlusu — m. 3). (Party determining purposes and means of processing.)" ;
+    rdfs:subClassOf kvkk:RegulatedEntity .
+
+kvkk:DataProcessor a rdfs:Class ;
+    rdfs:label "DataProcessor" ;
+    rdfs:comment "Veri sorumlusunun yetkisiyle onun adına veri işleyen aktör (Veri İşleyen — m. 3, m. 12/2). (Party processing data on behalf of a DataController.)" ;
+    rdfs:subClassOf kvkk:RegulatedEntity .
+
+kvkk:DataSubject a rdfs:Class ;
+    rdfs:label "DataSubject" ;
+    rdfs:comment "Kişisel verisi işlenen gerçek kişi (İlgili Kişi — m. 3). (Natural person whose personal data is processed.)" ;
+    rdfs:subClassOf kvkk:ProtectedParty .
+
+kvkk:DataSubjectRight a rdfs:Class ;
+    rdfs:label "DataSubjectRight" ;
+    rdfs:comment "KVKK m. 11–14 kapsamında ilgili kişiye tanınan temel hak ve başvuru yolları. (Statutory rights granted to DataSubjects.)" .
+
+kvkk:ExternalEntity a rdfs:Class ;
+    rdfs:label "ExternalEntity" ;
+    rdfs:comment "Wikidata harici bilgi tabanından zenginleştirme sırasında bağlanan coğrafi, kurumsal veya kavramsal varlıklar. (External reference entities imported via Wikidata SPARQL enrichment.)" .
+
+kvkk:InternationalInstrument a rdfs:Class ;
+    rdfs:label "InternationalInstrument" ;
+    rdfs:comment "Türk veri koruma hukukunu etkileyen uluslararası sözleşme, direktif ve tüzükler (GDPR, CoE 108, 95/46/EC). (International treaties, directives, and regulations shaping domestic data protection law.)" ;
+    rdfs:subClassOf kvkk:LegalDocument .
+
+kvkk:InternationalOrganization a rdfs:Class ;
+    rdfs:label "InternationalOrganization" ;
+    rdfs:comment "Uluslararası veri koruma sözleşmelerini kabul eden uluslararası kuruluşlar (Avrupa Konseyi). (Intergovernmental organization.)" ;
+    rdfs:subClassOf kvkk:PublicAuthority .
+
+kvkk:JudicialBody a rdfs:Class ;
+    rdfs:label "JudicialBody" ;
+    rdfs:comment "Anayasal, cezai veya idari yargı denetimi yapan mahkemeler (AYM, Ceza ve İdare Mahkemeleri). (Constitutional, criminal, and administrative courts.)" ;
+    rdfs:subClassOf kvkk:PublicAuthority .
+
+kvkk:LegalActor a rdfs:Class ;
+    rdfs:label "LegalActor" ;
+    rdfs:comment "Veri koruma ekosisteminde hak sahibi, yükümlü, yasama, yargı veya düzenleyici konumundaki tüm aktörler. (All legal actors and institutions participating in data governance.)" .
+
+kvkk:LegalBasis a rdfs:Class ;
+    rdfs:label "LegalBasis" ;
+    rdfs:comment "Kişisel veri işlemenin hukuka uygunluk sebeplerinin üst sınıfı (KVKK m. 5, 6, 9). (Top-level class for lawful grounds of processing.)" .
+
+kvkk:LegalDocument a rdfs:Class ;
+    rdfs:label "LegalDocument" ;
+    rdfs:comment "Anayasa, kanun, yönetmelik, tebliğ, uluslararası sözleşme ve kurul kararları gibi tam belgeler. (Complete legislative, regulatory, international, or precedent instruments.)" ;
+    rdfs:subClassOf kvkk:LegalNorm .
+
+kvkk:LegalNorm a rdfs:Class ;
+    rdfs:label "LegalNorm" ;
+    rdfs:comment "Türk ve uluslararası veri koruma hukukundaki tüm bağlayıcı veya referans normların üst sınıfı. (Top-level class for all legal instruments, statutory provisions, and binding board precedents.)" .
+
+kvkk:LegislativeBody a rdfs:Class ;
+    rdfs:label "LegislativeBody" ;
+    rdfs:comment "Kanun yapma yetkisine sahip yasama organı (TBMM). (Parliamentary legislative body.)" ;
+    rdfs:subClassOf kvkk:PublicAuthority .
+
+kvkk:Ministry a rdfs:Class ;
+    rdfs:label "Ministry" ;
+    rdfs:comment "Yürütme organı içinde ilgili bakanlıklar (T.C. Adalet Bakanlığı). (Government ministry.)" ;
+    rdfs:subClassOf kvkk:PublicAuthority .
+
+kvkk:Obligation a rdfs:Class ;
+    rdfs:label "Obligation" ;
+    rdfs:comment "KVKK kapsamında veri sorumlularına yüklenen hukuki görevlerin üst sınıfı. (Top-level class for statutory compliance obligations.)" .
+
+kvkk:PersonalData a rdfs:Class ;
+    rdfs:label "PersonalData" ;
+    rdfs:comment "Kimliği belirli veya belirlenebilir gerçek kişiye ilişkin her türlü bilgi (KVKK m. 3). (Any information relating to an identified or identifiable natural person.)" .
+
+kvkk:PreventiveObligation a rdfs:Class ;
+    rdfs:label "PreventiveObligation" ;
+    rdfs:comment "Veri işlemeye başlamadan veya işleme anında sağlanması gereken önleyici yükümlülükler. (Ex-ante / preventive compliance duties.)" ;
+    rdfs:subClassOf kvkk:Obligation .
+
+kvkk:PrimaryLegislation a rdfs:Class ;
+    rdfs:label "PrimaryLegislation" ;
+    rdfs:comment "Normlar hiyerarşisinin üst basamağındaki asli mevzuat: Anayasa ve Kanunlar. (Higher-rank primary domestic legislation: Constitution and Statutes.)" ;
+    rdfs:subClassOf kvkk:LegalDocument .
+
+kvkk:ProcessingActivity a rdfs:Class ;
+    rdfs:label "ProcessingActivity" ;
+    rdfs:comment "Bir veri sorumlusunun yürüttüğü somut kurumsal veya kamusal kişisel veri işleme faaliyeti. (Concrete organizational data processing activity evaluated for compliance.)" .
+
+kvkk:ProtectedParty a rdfs:Class ;
+    rdfs:label "ProtectedParty" ;
+    rdfs:comment "KVKK ile temel hakları korunan gerçek kişi kategorisi. (Category of legally protected natural persons.)" ;
+    rdfs:subClassOf kvkk:LegalActor .
+
+kvkk:PublicAuthority a rdfs:Class ;
+    rdfs:label "PublicAuthority" ;
+    rdfs:comment "Yasama, yargı, yürütme, düzenleme veya uluslararası norm koyma yetkisine sahip kamu/uluslararası kurumlar. (Domestic or international public institutions holding legislative, judicial, or regulatory authority.)" ;
+    rdfs:subClassOf kvkk:LegalActor .
+
+kvkk:RegulatedEntity a rdfs:Class ;
+    rdfs:label "RegulatedEntity" ;
+    rdfs:comment "KVKK yükümlülüklerine ve Kurul denetimine tabi aktörler (Veri Sorumlusu, Veri İşleyen). (Entities bound by KVKK compliance obligations.)" ;
+    rdfs:subClassOf kvkk:LegalActor .
+
+kvkk:Regulation a rdfs:Class ;
+    rdfs:label "Regulation" ;
+    rdfs:comment "Kanunların uygulanmasını göstermek üzere çıkarılan yönetmelikler. (Administrative regulations implementing statutory provisions.)" ;
+    rdfs:subClassOf kvkk:SecondaryLegislation .
+
+kvkk:RemedialObligation a rdfs:Class ;
+    rdfs:label "RemedialObligation" ;
+    rdfs:comment "Veri ihlali, ilgili kişi başvurusu, Kurul kararı veya imha aşamasında devreye giren düzeltici yükümlülükler. (Protective, incident-response, response-handling, and lifecycle erasure duties.)" ;
+    rdfs:subClassOf kvkk:Obligation .
+
+kvkk:Sanction a rdfs:Class ;
+    rdfs:label "Sanction" ;
+    rdfs:comment "KVKK ve TCK hükümlerinin ihlali halinde doğan tüm hukuki yaptırımların üst sınıfı. (Top-level class for legal sanctions.)" .
+
+kvkk:SecondaryLegislation a rdfs:Class ;
+    rdfs:label "SecondaryLegislation" ;
+    rdfs:comment "Kanunlara dayanarak idari otoritelerce çıkarılan alt mevzuat: Yönetmelik, Tebliğ ve İlke Kararları. (Subordinate regulations, communiques, and regulatory decisions grounded in statutes.)" ;
+    rdfs:subClassOf kvkk:LegalDocument .
+
+kvkk:SecurityMeasure a rdfs:Class ;
+    rdfs:label "SecurityMeasure" ;
+    rdfs:comment "TCK m. 140 & m. 60 uyarınca tüzel kişiler hakkında uygulanan güvenlik tedbirleri (izin iptali, müsadere). (Criminal security measures imposed on legal persons under TCK m. 140.)" ;
+    rdfs:subClassOf kvkk:Sanction .
+
+kvkk:SpecialCategoryData a rdfs:Class ;
+    rdfs:label "SpecialCategoryData" ;
+    rdfs:comment "Sağlık, biyometrik, genetik, ceza mahkumiyeti vb. sıkı şartlara tabi özel nitelikli kişisel veriler (KVKK m. 6). (Sensitive personal data subject to heightened safeguards; inherits all PersonalData obligations.)" ;
+    rdfs:subClassOf kvkk:PersonalData .
+
+kvkk:Statute a rdfs:Class ;
+    rdfs:label "Statute" ;
+    rdfs:comment "TBMM tarafından çıkarılan kanunlar (ör. 6698 KVKK, 5237 TCK). (Parliamentary statutes.)" ;
+    rdfs:subClassOf kvkk:PrimaryLegislation .
+
+kvkk:StatutoryExemptionBasis a rdfs:Class ;
+    rdfs:label "StatutoryExemptionBasis" ;
+    rdfs:comment "Açık rıza aranmaksızın kanunla tanınan işleme şartları (m. 5/2 ve m. 6/3). (Non-consent statutory lawful bases.)" ;
+    rdfs:subClassOf kvkk:LegalBasis .
+
+kvkk:SupervisoryAuthority a rdfs:Class ;
+    rdfs:label "SupervisoryAuthority" ;
+    rdfs:comment "Kişisel Verileri Koruma Kurumu ve Kurulu (KVKK — m. 19–22). (Turkish Personal Data Protection Authority and Board.)" ;
+    rdfs:subClassOf kvkk:PublicAuthority .
+
+kvkk:ACTS_ON_BEHALF_OF a rdf:Property ;
+    rdfs:label "ACTS_ON_BEHALF_OF" ;
+    rdfs:comment "Veri işleyenin veri sorumlusu adına hareket ettiğini gösterir (KVKK m. 3, m. 12/2)." ;
+    rdfs:domain kvkk:DataProcessor ;
+    rdfs:range kvkk:DataController .
+
+kvkk:ADJUDICATES a rdf:Property ;
+    rdfs:label "ADJUDICATES" ;
+    rdfs:comment "Yargı organının hükmettiği ceza/güvenlik tedbiri veya itiraz incelemesini gösterir." ;
+    rdfs:domain kvkk:JudicialBody ;
+    rdfs:range kvkk:Sanction ;
+    rdfs:subPropertyOf kvkk:GOVERNANCE_LINK .
+
+kvkk:AFFILIATED_WITH a rdf:Property ;
+    rdfs:label "AFFILIATED_WITH" ;
+    rdfs:comment "İki kamu otoritesi arasındaki kurumsal ilişki veya üye seçimi bağını gösterir (ör. KVKK — Adalet Bakanlığı, TBMM)." ;
+    rdfs:domain kvkk:PublicAuthority ;
+    rdfs:range kvkk:PublicAuthority ;
+    rdfs:subPropertyOf kvkk:GOVERNANCE_LINK .
+
+kvkk:AGGRAVATED_PENALTY_APPLIES a rdf:Property ;
+    rdfs:label "AGGRAVATED_PENALTY_APPLIES" ;
+    rdfs:comment "[Inferred - Stage 3 Chained] TCK m. 135/2 uyarınca özel nitelikli veri işleyip m. 135 riskine maruz kalan süreçlerde %50 artırımlı ceza." ;
+    rdfs:domain kvkk:ProcessingActivity ;
+    rdfs:range kvkk:CriminalPenalty ;
+    rdfs:subPropertyOf kvkk:SANCTION_LINK .
+
+kvkk:AMENDS a rdf:Property ;
+    rdfs:label "AMENDS" ;
+    rdfs:comment "Bir reform/değişiklik kanununun (ör. 7499 s.K.) değiştirdiği kanun veya maddeleri gösterir." ;
+    rdfs:domain kvkk:AmendmentLaw ;
+    rdfs:range kvkk:LegalNorm ;
+    rdfs:subPropertyOf kvkk:NORMATIVE_DEPENDENCY .
+
+kvkk:APPLIES_TO a rdf:Property ;
+    rdfs:label "APPLIES_TO" ;
+    rdfs:comment "İlgili kişinin KVKK m. 13 uyarınca veri sorumlusuna zorunlu ilk başvuru yolunu gösterir (30 gün)." ;
+    rdfs:domain kvkk:ProtectedParty ;
+    rdfs:range kvkk:DataController .
+
+kvkk:BASED_ON a rdf:Property ;
+    rdfs:label "BASED_ON" ;
+    rdfs:comment "Normlar hiyerarşisi kuralı: Yalnızca ikincil mevzuat bir üst mevzuata (Kanun) dayanabilir." ;
+    rdfs:domain kvkk:SecondaryLegislation ;
+    rdfs:range kvkk:PrimaryLegislation ;
+    rdfs:subPropertyOf kvkk:NORMATIVE_DEPENDENCY .
+
+kvkk:BOUND_BY_PRECEDENT a rdf:Property ;
+    rdfs:label "BOUND_BY_PRECEDENT" ;
+    rdfs:comment "[Inferred - Stage 2 Chained] Bir sürecin tabi olduğu zorunlu yükümlülük veya maddenin yorumlandığı Kurul İlke Kararına bağlanması." ;
+    rdfs:domain kvkk:ProcessingActivity ;
+    rdfs:range kvkk:BoardDecision .
+
+kvkk:COMPLAINS_TO a rdf:Property ;
+    rdfs:label "COMPLAINS_TO" ;
+    rdfs:comment "İlgili kişinin KVKK m. 14 uyarınca Kurula şikayet yolunu gösterir (30/60 gün)." ;
+    rdfs:domain kvkk:ProtectedParty ;
+    rdfs:range kvkk:SupervisoryAuthority .
+
+kvkk:DEFINES_OBLIGATION a rdf:Property ;
+    rdfs:label "DEFINES_OBLIGATION" ;
+    rdfs:comment "Bir kanun maddesinin tanımladığı uyum yükümlülüğünü gösterir." ;
+    rdfs:domain kvkk:Article ;
+    rdfs:range kvkk:Obligation ;
+    rdfs:subPropertyOf kvkk:LEGAL_PROVISION_EFFECT .
+
+kvkk:DERIVES_AUTHORITY_FROM a rdf:Property ;
+    rdfs:label "DERIVES_AUTHORITY_FROM" ;
+    rdfs:comment "[Inferred - Transitive] BASED_ON + GROUNDED_IN geçişliliğiyle tüm ikincil mevzuat ve Kurul kararlarının anayasal dayanağı." ;
+    rdfs:domain kvkk:SecondaryLegislation ;
+    rdfs:range kvkk:Constitution ;
+    rdfs:subPropertyOf kvkk:NORMATIVE_DEPENDENCY .
+
+kvkk:ENACTED_BY a rdf:Property ;
+    rdfs:label "ENACTED_BY" ;
+    rdfs:comment "Bir kanunu yasalaştıran parlamento organını (TBMM) gösterir." ;
+    rdfs:domain kvkk:PrimaryLegislation ;
+    rdfs:range kvkk:LegislativeBody .
+
+kvkk:ENFORCED_BY a rdf:Property ;
+    rdfs:label "ENFORCED_BY" ;
+    rdfs:comment "Bir yükümlülüğün ihlali halinde devreye giren idari veya cezai yaptırımı gösterir." ;
+    rdfs:domain kvkk:Obligation ;
+    rdfs:range kvkk:Sanction ;
+    rdfs:subPropertyOf kvkk:SANCTION_LINK .
+
+kvkk:ESTABLISHES_BASIS a rdf:Property ;
+    rdfs:label "ESTABLISHES_BASIS" ;
+    rdfs:comment "Bir kanun maddesinin öngördüğü veri işleme hukuki sebebini gösterir." ;
+    rdfs:domain kvkk:Article ;
+    rdfs:range kvkk:LegalBasis ;
+    rdfs:subPropertyOf kvkk:LEGAL_PROVISION_EFFECT .
+
+kvkk:EXPOSED_TO_SANCTION a rdf:Property ;
+    rdfs:label "EXPOSED_TO_SANCTION" ;
+    rdfs:comment "[Inferred - Stage 2 Chained] Zorunlu yükümlülükler ile yerine getirilen kontroller arasındaki uyum açığından doğan yaptırım riski." ;
+    rdfs:domain kvkk:ProcessingActivity ;
+    rdfs:range kvkk:Sanction ;
+    rdfs:subPropertyOf kvkk:SANCTION_LINK .
+
+kvkk:FULFILLS a rdf:Property ;
+    rdfs:label "FULFILLS" ;
+    rdfs:comment "Bir faaliyetin fiilen yerine getirdiği gözlemlenen uyum kontrolünü gösterir." ;
+    rdfs:domain kvkk:ProcessingActivity ;
+    rdfs:range kvkk:Obligation .
+
+kvkk:GRANTS_RIGHT a rdf:Property ;
+    rdfs:label "GRANTS_RIGHT" ;
+    rdfs:comment "Bir kanun maddesinin ilgili kişiye tanıdığı temel hakkı gösterir." ;
+    rdfs:domain kvkk:Article ;
+    rdfs:range kvkk:DataSubjectRight ;
+    rdfs:subPropertyOf kvkk:LEGAL_PROVISION_EFFECT .
+
+kvkk:GROUNDED_IN a rdf:Property ;
+    rdfs:label "GROUNDED_IN" ;
+    rdfs:comment "Bir kanunun anayasal dayanağını gösterir." ;
+    rdfs:domain kvkk:Statute ;
+    rdfs:range kvkk:Constitution ;
+    rdfs:subPropertyOf kvkk:NORMATIVE_DEPENDENCY .
+
+kvkk:HARMONIZED_WITH a rdf:Property ;
+    rdfs:label "HARMONIZED_WITH" ;
+    rdfs:comment "Ulusal bir mevzuat veya maddenin uluslararası bir enstrümanla (GDPR, CoE 108, 95/46/EC) uyum/ilham ilişkisini gösterir." ;
+    rdfs:domain kvkk:LegalNorm ;
+    rdfs:range kvkk:LegalNorm ;
+    rdfs:subPropertyOf kvkk:NORMATIVE_DEPENDENCY .
+
+kvkk:HAS_RIGHT a rdf:Property ;
+    rdfs:label "HAS_RIGHT" ;
+    rdfs:comment "İlgili kişinin sahip olduğu kanuni hakları gösterir." ;
+    rdfs:domain kvkk:ProtectedParty ;
+    rdfs:range kvkk:DataSubjectRight .
+
+kvkk:IMPACTS_IF_AMENDED a rdf:Property ;
+    rdfs:label "IMPACTS_IF_AMENDED" ;
+    rdfs:comment "[Inferred - Transitive] Çok adımlı REFERS_TO zinciri (2–5 hop) üzerinden bir madde değişikliğinin dolaylı etkilediği bağlı maddeler." ;
+    rdfs:domain kvkk:Article ;
+    rdfs:range kvkk:Article ;
+    rdfs:subPropertyOf kvkk:NORMATIVE_DEPENDENCY .
+
+kvkk:IMPOSES a rdf:Property ;
+    rdfs:label "IMPOSES" ;
+    rdfs:comment "Yetki sınırı kuralı: KVKK Kurulu yalnızca idari para cezası kesebilir (hapis cezası ceza mahkemelerine aittir)." ;
+    rdfs:domain kvkk:SupervisoryAuthority ;
+    rdfs:range kvkk:AdministrativeFine ;
+    rdfs:subPropertyOf kvkk:GOVERNANCE_LINK .
+
+kvkk:INTERPRETS a rdf:Property ;
+    rdfs:label "INTERPRETS" ;
+    rdfs:comment "KVKK Kurulu ilke kararının yorumladığı ve somutlaştırdığı kanun maddesini gösterir." ;
+    rdfs:domain kvkk:BoardDecision ;
+    rdfs:range kvkk:Article ;
+    rdfs:subPropertyOf kvkk:NORMATIVE_DEPENDENCY .
+
+kvkk:ISSUED_BY a rdf:Property ;
+    rdfs:label "ISSUED_BY" ;
+    rdfs:comment "Bir mevzuatı, ilke kararını veya uluslararası sözleşmeyi çıkaran/kabul eden otoriteyi gösterir." ;
+    rdfs:domain kvkk:LegalDocument ;
+    rdfs:range kvkk:PublicAuthority .
+
+kvkk:JOINTLY_LIABLE_FOR a rdf:Property ;
+    rdfs:label "JOINTLY_LIABLE_FOR" ;
+    rdfs:comment "[Inferred] KVKK m. 12/2 uyarınca veri işleyenin veri güvenliği tedbirlerinde veri sorumlusu ile müşterek sorumluluğu." ;
+    rdfs:domain kvkk:DataProcessor ;
+    rdfs:range kvkk:Obligation .
+
+kvkk:MUST_COMPLY_WITH a rdf:Property ;
+    rdfs:label "MUST_COMPLY_WITH" ;
+    rdfs:comment "[Inferred - Stage 1] RDFS PersonalData/SpecialCategoryData kalıtımı ve yurt dışı aktarım kuralıyla türetilen zorunlu yükümlülük." ;
+    rdfs:domain kvkk:ProcessingActivity ;
+    rdfs:range kvkk:Obligation .
+
+kvkk:PART_OF a rdf:Property ;
+    rdfs:label "PART_OF" ;
+    rdfs:comment "Bir maddenin ait olduğu mevzuat belgesine bağını gösterir." ;
+    rdfs:domain kvkk:Article ;
+    rdfs:range kvkk:LegalDocument .
+
+kvkk:PROCESSES a rdf:Property ;
+    rdfs:label "PROCESSES" ;
+    rdfs:comment "Bir kurumsal faaliyetin işlediği kişisel veri kategorisini gösterir (SpecialCategoryData alt sınıfı geçerlidir)." ;
+    rdfs:domain kvkk:ProcessingActivity ;
+    rdfs:range kvkk:PersonalData .
+
+kvkk:REFERS_TO a rdf:Property ;
+    rdfs:label "REFERS_TO" ;
+    rdfs:comment "Bir mevzuat maddesinin başka bir maddeye açık hukuki atfını gösterir." ;
+    rdfs:domain kvkk:Article ;
+    rdfs:range kvkk:Article ;
+    rdfs:subPropertyOf kvkk:NORMATIVE_DEPENDENCY .
+
+kvkk:RELIES_ON a rdf:Property ;
+    rdfs:label "RELIES_ON" ;
+    rdfs:comment "Bir faaliyetin dayandığı hukuki işleme sebebini gösterir." ;
+    rdfs:domain kvkk:ProcessingActivity ;
+    rdfs:range kvkk:LegalBasis .
+
+kvkk:REVIEWS_APPEALS_AGAINST a rdf:Property ;
+    rdfs:label "REVIEWS_APPEALS_AGAINST" ;
+    rdfs:comment "Yargı organının bir idari otoritenin kararlarına karşı yapılan itiraz/iptal davalarını incelemesini gösterir." ;
+    rdfs:domain kvkk:JudicialBody ;
+    rdfs:range kvkk:PublicAuthority ;
+    rdfs:subPropertyOf kvkk:GOVERNANCE_LINK .
+
+kvkk:SUBJECT_TO_ENFORCEMENT_BY a rdf:Property ;
+    rdfs:label "SUBJECT_TO_ENFORCEMENT_BY" ;
+    rdfs:comment "[Inferred - Stage 3 Chained] Uyum açığı bulunan bir sürecin maruz kaldığı yaptırıma göre yetkili denetim/yargı merciine bağlanması." ;
+    rdfs:domain kvkk:ProcessingActivity ;
+    rdfs:range kvkk:PublicAuthority .
+
+kvkk:TRIGGERS_SANCTION a rdf:Property ;
+    rdfs:label "TRIGGERS_SANCTION" ;
+    rdfs:comment "Bir yaptırım maddesinin öngördüğü cezayı veya güvenlik tedbirini gösterir." ;
+    rdfs:domain kvkk:Article ;
+    rdfs:range kvkk:Sanction ;
+    rdfs:subPropertyOf kvkk:SANCTION_LINK .
+
+kvkk:WD_APPLIES_TO_JURISDICTION a rdf:Property ;
+    rdfs:label "WD_APPLIES_TO_JURISDICTION" ;
+    rdfs:comment "[Wikidata P1001/P17] Bir mevzuat veya kurumun Wikidata'da tanımlı yetki/ülke alanı." ;
+    rdfs:range kvkk:ExternalEntity ;
+    rdfs:subPropertyOf kvkk:EXTERNAL_KB_LINK .
+
+kvkk:WD_HEADQUARTERED_IN a rdf:Property ;
+    rdfs:label "WD_HEADQUARTERED_IN" ;
+    rdfs:comment "[Wikidata P159] Bir kamu veya uluslararası kurumun Wikidata'daki merkez şehri." ;
+    rdfs:domain kvkk:PublicAuthority ;
+    rdfs:range kvkk:ExternalEntity ;
+    rdfs:subPropertyOf kvkk:EXTERNAL_KB_LINK .
+
+kvkk:WD_PART_OF a rdf:Property ;
+    rdfs:label "WD_PART_OF" ;
+    rdfs:comment "[Wikidata P361/P279] Bir kurumun veya hukuki kavramın Wikidata'daki üst sınıfı veya parçası olduğu yapı." ;
+    rdfs:range kvkk:ExternalEntity ;
+    rdfs:subPropertyOf kvkk:EXTERNAL_KB_LINK .
+
+kvkk:WD_REPLACES a rdf:Property ;
+    rdfs:label "WD_REPLACES" ;
+    rdfs:comment "[Wikidata P1365] Bir yasal düzenlemenin Wikidata'ya göre yürürlükten kaldırdığı/yerine geçtiği önceki düzenleme." ;
+    rdfs:domain kvkk:LegalDocument ;
+    rdfs:subPropertyOf kvkk:EXTERNAL_KB_LINK .
+
+kvkk:LEGAL_PROVISION_EFFECT a rdf:Property ;
+    rdfs:label "LEGAL_PROVISION_EFFECT" ;
+    rdfs:comment "Bir kanun maddesinin doğurduğu normatif işlevlerin (yükümlülük, hak veya hukuki sebep) üst ilişkisi." ;
+    rdfs:domain kvkk:Article .
+
+kvkk:EXTERNAL_KB_LINK a rdf:Property ;
+    rdfs:label "EXTERNAL_KB_LINK" ;
+    rdfs:comment "Wikidata harici bilgi tabanından (source: 'wikidata') elde edilen harici bağlantıların üst ilişkisi." .
+
+kvkk:GOVERNANCE_LINK a rdf:Property ;
+    rdfs:label "GOVERNANCE_LINK" ;
+    rdfs:comment "Kamu/uluslararası otoritelerin yasama, yargı, denetim ve atama yetkilerini gruplayan üst ilişki." ;
+    rdfs:domain kvkk:PublicAuthority .
+
+kvkk:SANCTION_LINK a rdf:Property ;
+    rdfs:label "SANCTION_LINK" ;
+    rdfs:comment "Bir madde, yükümlülük veya faaliyetin yaptırımla bağlantısını temsil eden üst ilişki." ;
+    rdfs:range kvkk:Sanction .
+
+kvkk:NORMATIVE_DEPENDENCY a rdf:Property ;
+    rdfs:label "NORMATIVE_DEPENDENCY" ;
+    rdfs:comment "İki hukuk normu arasındaki her türlü dayanak, anayasal temel, değişiklik, yorum veya atıf bağımlılığının üst ilişkisi." ;
+    rdfs:domain kvkk:LegalNorm ;
+    rdfs:range kvkk:LegalNorm .
+

@@ -1,0 +1,8 @@
+neo4j>=5.20.0
+rdflib>=7.0.0
+rdflib-neo4j>=0.0.1b1
+google-genai>=1.0.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+matplotlib>=3.8.0
+python-pptx>=1.0.0

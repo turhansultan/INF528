@@ -1,0 +1,122 @@
+[
+  {
+    "id": "Q01",
+    "question_type": "Entity information",
+    "expected_provenance": "EXPLICIT",
+    "question": "KVKK Madde 19, 21 ve 22'ye göre Kişisel Verileri Koruma Kurumu'nun kurumsal statüsü nedir, hangi bakanlıkla ilişkilidir, Kurul kaç üyeden oluşur ve üyeleri kimler seçer?",
+    "gold_standard": "KVKK m. 19 uyarınca Kişisel Verileri Koruma Kurumu kamu tüzel kişiliğini haiz, idari ve mali özerkliğe sahip bir kurumdur; merkezi Ankara'dadır ve T.C. Adalet Bakanlığı ile ilişkilidir. KVKK m. 21 uyarınca Kurul 9 üyeden oluşur (5 üye TBMM, 4 üye Cumhurbaşkanı tarafından 4 yıllığına seçilir). KVKK m. 22 uyarınca Kurul düzenleyici işlemler yapma, özel nitelikli veri önlemlerini belirleme, VERBİS'i tutma ve idari para cezası verme yetkisine sahiptir. (Açık mevzuat / explicit).",
+    "required_facts": ["Adalet Bakanlığı", "9", "5", "TBMM", "4", "Cumhurbaşkanı", "özerk"]
+  },
+  {
+    "id": "Q02",
+    "question_type": "Entity information",
+    "expected_provenance": "EXPLICIT",
+    "question": "TCK Madde 139 ve Madde 140'a göre kişisel verilere karşı işlenen suçlar şikayete tabi midir ve bu suçlar bir şirket (tüzel kişi) yararına işlenirse şirket hakkında ne uygulanır?",
+    "gold_standard": "TCK m. 139 uyarınca TCK m. 135, 136 ve 138'deki kişisel veri suçları şikayete bağlı değildir; Cumhuriyet savcılığınca resen soruşturulur. TCK m. 140 ve m. 20 uyarınca tüzel kişilere hapis cezası verilemez; sorumlu gerçek kişiler yargılanır, tüzel kişi hakkında ise TCK m. 60 kapsamındaki güvenlik tedbirleri (iznin iptali, müsadere) uygulanır. (Açık mevzuat / explicit).",
+    "required_facts": ["şikayete", "resen", "140", "güvenlik tedbir", "gerçek kişi"]
+  },
+  {
+    "id": "Q03",
+    "question_type": "Entity information",
+    "expected_provenance": "WIKIDATA",
+    "question": "Wikidata verilerine göre 1982 T.C. Anayasası hangi anayasanın yerine geçmiştir ve yürürlük/kuruluş tarihi nedir; ayrıca 6698 sayılı KVKK ve AB GDPR'ın tam yayım/yürürlük tarihleri ile yetki alanları nelerdir?",
+    "gold_standard": "Wikidata harici bilgi tabanından alınan verilere göre: T.C. Anayasası (Q646519) 1982-11-07 kuruluş/kabul tarihlidir, Türkiye (Q43) yetki alanına aittir ve 1961 Anayasası'nın (Turkish Constitution of 1961, Q847801) yerine geçmiştir (WD_REPLACES, P1365). 6698 sayılı KVKK (Q12808674) 2016-04-07 tarihinde yayımlanmıştır ve Türkiye (Q43) yetki alanındadır. AB GDPR (Q1172506) 2016-05-04 yayım ve 2018-05-25 yürürlük tarihine sahip olup Avrupa Ekonomik Alanı (European Economic Area, Q8932) yetki alanına uygulanır. (Kaynak: Wikidata).",
+    "required_facts": ["Wikidata", "1961", "1982-11-07", "2016-04-07", "2018-05-25"]
+  },
+  {
+    "id": "Q04",
+    "question_type": "Relationship",
+    "expected_provenance": "EXPLICIT + INFERRED",
+    "question": "Genetik Test ve Yurtdışı Bulut Analiz Laboratuvarı süreci hangi özel nitelikli verileri işlemektedir; çıkarım kurallarına göre hangi yaptırım risklerine, artırımlı TCK m. 135/2 hapis cezasına ve hangi yetkili yaptırım mercilerine tabidir?",
+    "gold_standard": "Süreç genetik veri ve sağlık verisi (SpecialCategoryData) işlemektedir ve yurt dışına aktarım yapmaktadır. Yalnızca aydınlatmayı yerine getirdiği için çıkarım kuralları (MUST_COMPLY_WITH -> EXPOSED_TO_SANCTION -> AGGRAVATED_PENALTY_APPLIES & SUBJECT_TO_ENFORCEMENT_BY) uyarınca: KVKK m. 18/1-b,c,ç (15.000–1.000.000 TL) ve m. 18/1-d Standart Sözleşme bildirimi (50.000–1.000.000 TL) idari para cezaları, TCK m. 135 (özel nitelikli veri nedeniyle TCK m. 135/2 %50 artırımla 1,5–4,5 yıl hapis) ve TCK m. 138 (1–2 yıl hapis) risklerine maruzdur. Yetkili merciler KVKK Kurulu (idari para cezaları) ve Türk Ceza Mahkemeleridir (hapis cezaları). (Explicit + Inferred).",
+    "required_facts": ["Genetik", "Sağlık", "1,5", "4,5", "50.000", "Ceza Mahkeme", "Kurul"]
+  },
+  {
+    "id": "Q05",
+    "question_type": "Relationship",
+    "expected_provenance": "INFERRED",
+    "question": "Veri işleyenin veri güvenliği konusunda veri sorumlusu ile müşterek sorumluluğu hangi kuraldan doğar; ayrıca Fintek Uzaktan Kimlik Doğrulama (e-KYC) süreci çıkarım kurallarına göre hangi KVKK Kurul İlke Kararlarıyla bağlıdır?",
+    "gold_standard": "KVKK m. 12/2 uyarınca veri işleyen, veri sorumlusu adına hareket ettiği için teknik ve idari veri güvenliği tedbirlerinde veri sorumlusu ile müştereken sorumludur (JOINTLY_LIABLE_FOR, inferred: true; ancak 72 saatlik ihlal bildirimi m. 12/5 gereği veri sorumlusuna aittir). Fintek e-KYC süreci biyometrik veri işleyip yurt dışı aktarım yaptığı için zincirleme BOUND_BY_PRECEDENT (inferred: true) kuralıyla Kurul Kararları 2018/10, 2019/10, 2018/119, 2020/167 ve 2024/959 ile bağlıdır.",
+    "required_facts": ["12/2", "müşterek", "2018/10", "2019/10", "2020/167", "2024/959"]
+  },
+  {
+    "id": "Q06",
+    "question_type": "Relationship",
+    "expected_provenance": "EXPLICIT + WIKIDATA",
+    "question": "Wikidata ve mevzuat bilgilerine göre TBMM, Anayasa Mahkemesi, T.C. Adalet Bakanlığı, KVKK Kurumu ve Avrupa Konseyi'nin kuruluş tarihleri, resmi web siteleri ve merkez konumları nelerdir?",
+    "gold_standard": "Wikidata verilerine göre: TBMM (Q274918) kuruluş 1920-04-23, web https://www.tbmm.gov.tr/; Anayasa Mahkemesi (Q2037815) kuruluş 1961-01-01, web https://www.anayasa.gov.tr/, merkez Çankaya; T.C. Adalet Bakanlığı (Q4294877) kuruluş 1920-01-01, web http://www.justice.gov.tr/, merkez Ankara; KVKK Kurumu (Q61072436) web https://www.kvkk.gov.tr/; Avrupa Konseyi (Q8908) kuruluş 1949-05-05, web https://www.coe.int, merkez Palace of Europe (Strasbourg). (Kaynak: Wikidata).",
+    "required_facts": ["Wikidata", "1920", "1949", "kvkk.gov.tr", "tbmm.gov.tr", "coe.int"]
+  },
+  {
+    "id": "Q07",
+    "question_type": "Path-finding",
+    "expected_provenance": "EXPLICIT + INFERRED",
+    "question": "Genetik Test ve Yurtdışı Bulut Analiz Laboratuvarı sürecinden T.C. Anayasası'na ulaşan 5 adımlı (5-hop) hukuki dayanak zincirini (süreç → yükümlülük ← madde → madde → kanun → anayasa) adım adım gösterebilir misin?",
+    "gold_standard": "5 adımlı (5-hop) zincir örneği: Genetik Test ve Yurtdışı Bulut Analiz Laboratuvarı -[MUST_COMPLY_WITH (inferred)]-> Özel Nitelikli Veri / Yurt Dışı Aktarım Yükümlülüğü <-[DEFINES_OBLIGATION (explicit)]- KVKK Madde 6 veya 9 -[REFERS_TO (explicit)]-> KVKK Madde 5 -[PART_OF (explicit)]-> 6698 Sayılı KVKK -[GROUNDED_IN (explicit)]-> T.C. Anayasası (5 hop; hem çıkarımsal hem açık ilişkiler).",
+    "required_facts": ["Genetik", "KVKK", "Anayasa", "5"]
+  },
+  {
+    "id": "Q08",
+    "question_type": "Path-finding",
+    "expected_provenance": "EXPLICIT",
+    "question": "Kurul Kararı 2024/959'dan başlayıp KVKK Madde 9 ve Madde 5 üzerinden T.C. Anayasası'na uzanan 4 adımlı (4-hop) normatif dayanak yolunu adım adım çıkarabilir misin?",
+    "gold_standard": "4 adımlı (4-hop) açık normatif yol: Kurul Kararı 2024/959 -[INTERPRETS]-> KVKK Madde 9 -[REFERS_TO]-> KVKK Madde 5 (veya Madde 6) -[PART_OF]-> 6698 Sayılı KVKK -[GROUNDED_IN]-> Türkiye Cumhuriyeti Anayasası (4 hop, tamamı açık mevzuat ilişkisi).",
+    "required_facts": ["2024/959", "Madde 9", "6698", "Anayasa", "4"]
+  },
+  {
+    "id": "Q09",
+    "question_type": "Path-finding",
+    "expected_provenance": "EXPLICIT",
+    "question": "Aydınlatma Tebliği Madde 4'ten başlayarak KVKK Madde 10, KVKK Madde 18 ve İdari Para Cezası üzerinden KVKK Kurulu'nun itiraz mercii olan İdare Mahkemelerine (veya KVKK Kurulu'na) uzanan 4–5 adımlı yaptırım ve denetim zincirini adım adım göster.",
+    "gold_standard": "5 adımlı (5-hop) yaptırım ve denetim zinciri: Aydınlatma Tebliği Madde 4 -[REFERS_TO]-> KVKK Madde 10 <-[REFERS_TO]- KVKK Madde 18 -[TRIGGERS_SANCTION]-> İdari Para Cezası (KVKK m. 18/1-a) <-[IMPOSES]- Kişisel Verileri Koruma Kurumu ve Kurulu <-[REVIEWS_APPEALS_AGAINST]- İdare Mahkemeleri (5 hop; tamamı açık mevzuat ilişkisi).",
+    "required_facts": ["Aydınlatma Tebliği", "Madde 10", "Madde 18", "İdari Para Cezası", "İdare Mahkeme"]
+  },
+  {
+    "id": "Q10",
+    "question_type": "Listing",
+    "expected_provenance": "EXPLICIT + INFERRED",
+    "question": "RDFS ontolojisine göre 6698 sayılı KVKK'ya dayanılarak çıkarılan TÜM ikincil mevzuatları (Yönetmelik, Tebliğ ve Kurul İlke Kararları) türleriyle birlikte listele ve hangilerinin çıkarımsal olarak T.C. Anayasası'ndan yetki aldığını belirt.",
+    "gold_standard": "SecondaryLegislation üst sınıfı (subClassOf*0..) üzerinden toplam 10 ikincil düzenleme vardır: 3 Yönetmelik (VERBİS, Silme/Yok Etme, Yurt Dışı Aktarım), 2 Tebliğ (Aydınlatma, Başvuru Usul ve Esasları) ve 5 Kurul İlke Kararı (2018/10, 2019/10, 2018/119, 2020/167, 2024/959). Bunların tamamı (10/10) geçişli DERIVES_AUTHORITY_FROM (inferred: true) kuralıyla T.C. Anayasası'ndan yetki alır.",
+    "required_facts": ["VERBİS", "Silme", "Yurt Dışı", "Aydınlatma", "Başvuru", "2018/10", "2019/10", "2024/959", "10"]
+  },
+  {
+    "id": "Q11",
+    "question_type": "Listing",
+    "expected_provenance": "EXPLICIT + INFERRED",
+    "question": "Anayasa Madde 20 veya KVKK Madde 5 değiştirildiğinde çok adımlı atıf zinciri nedeniyle dolaylı olarak etkilenecek (IMPACTS_IF_AMENDED) tüm kanun ve yönetmelik maddelerini hop uzaklıklarıyla birlikte listele.",
+    "gold_standard": "Transitive_Normative_Impact_Rule (IMPACTS_IF_AMENDED, inferred: true, 2–5 hop) uyarınca: Anayasa m. 20 değişirse dolaylı olarak KVKK m. 2, 6, 8, 9, 18, Aydınlatma Tebliği m. 4, Yurt Dışı Aktarım Yönetmeliği m. 10 gibi çok sayıda alt madde (2–4 hop uzaklıkta) etkilenir; KVKK m. 5 değişirse KVKK m. 18 ve Yurt Dışı Aktarım Yönetmeliği m. 10 (2 hop) etkilenir.",
+    "required_facts": ["Madde 18", "Yurt Dışı Aktarım", "Aydınlatma Tebliği", "Madde 6"]
+  },
+  {
+    "id": "Q12",
+    "question_type": "Listing",
+    "expected_provenance": "EXPLICIT",
+    "question": "Grafımızda tanımlı tüm özel nitelikli kişisel veri kategorilerini (SpecialCategoryData) ve 7499 sayılı 2024 Reform Kanunu'nun değiştirdiği KVKK maddelerini listele.",
+    "gold_standard": "4 özel nitelikli kişisel veri kategorisi vardır: Biyometrik Veri (Parmak İzi, Yüz Tanıma), Sağlık Verisi (Tıbbi Teşhis, Reçete, Hasta Kaydı), Genetik Veri (DNA Profili, Kalıtsal Tarama) ve Ceza Mahkumiyeti ve Güvenlik Tedbirleri Verisi (Adli Sicil). 7499 sayılı Reform Kanunu (2024) 6698 sayılı KVKK'nın Madde 6, Madde 9 ve Madde 18 hükümlerini değiştirmiştir (AMENDS, explicit).",
+    "required_facts": ["Biyometrik", "Sağlık", "Genetik", "Ceza Mahkumiyeti", "Madde 6", "Madde 9", "Madde 18"]
+  },
+  {
+    "id": "Q13",
+    "question_type": "Comparison",
+    "expected_provenance": "EXPLICIT + INFERRED",
+    "question": "Sekiz kurumsal/kamusal veri işleme sürecinin tamamını tabi oldukları yükümlülük sayısı, yerine getirdikleri kontrol sayısı ve maruz kaldıkları yaptırım riski sayısı açısından karşılaştır; hangi süreçler tam uyumlu (sıfır yaptırım riski) kontrol grubudur?",
+    "gold_standard": "8 süreç karşılaştırıldığında: İK Bordro ve SGK Yasal Bildirim Süreci (özel sektör, 4/4 yükümlülük yerine getirildi) ile Belediye Vatandaş Çağrı Merkezi ve Başvuru Sistemi (kamu kurumu, 4/4 yükümlülük yerine getirildi) 0 yaptırım riski ile tam uyumlu kontrol gruplarıdır. En yüksek riskli süreçler Genetik Test Laboratuvarı (7 zorunlu yükümlülük, 1 yerine getirilen, 4 yaptırım riski + artırımlı TCK 135/2), Parmak İzi Takibi (6 zorunlu, 1 yerine getirilen, 3 yaptırım + artırımlı TCK 135/2), Fintek e-KYC (7 zorunlu, 4 yerine getirilen, 3 yaptırım + artırımlı TCK 135/2), E-Ticaret (5 zorunlu, 2 yerine getirilen, 3 idari yaptırım), Hastane (6 zorunlu, 4 yerine getirilen, 3 yaptırım + artırımlı) ve İşe Alım Adli Sicil (6 zorunlu, 3 yerine getirilen, 2 yaptırım + artırımlı) süreçleridir.",
+    "required_facts": ["Bordro", "Belediye", "0", "Genetik", "Fintek", "Parmak İzi"]
+  },
+  {
+    "id": "Q14",
+    "question_type": "Comparison",
+    "expected_provenance": "EXPLICIT",
+    "question": "KVKK Madde 18'deki idari para cezası bentleri (a, b/c/ç, d) ile TCK m. 135, 136 ve 138 hapis cezalarını tutar/süre aralıkları ve bunları vermeye yetkili merciler bakımından karşılaştır.",
+    "gold_standard": "KVKK m. 18 idari para cezaları KVKK Kurulu tarafından verilir (itiraz 2024 sonrası İdare Mahkemesi): m. 18/1-a Aydınlatma 5.000–100.000 TL; m. 18/1-b,c,ç Veri Güvenliği/Kurul Kararı/VERBİS 15.000–1.000.000 TL (tabanlar 15k/25k/20k); m. 18/1-d Standart Sözleşme 5 iş günü bildirimi (2024) 50.000–1.000.000 TL. TCK hapis cezaları Türk Ceza Mahkemelerince verilir: TCK m. 135 1–3 yıl (özel nitelikli veride +%50 -> 1,5–4,5 yıl), TCK m. 136 2–4 yıl, TCK m. 138 1–2 yıl. Tüzel kişiler için TCK m. 140 güvenlik tedbiri uygulanır.",
+    "required_facts": ["5.000", "100.000", "50.000", "1.000.000", "1", "3", "2", "4", "Ceza Mahkeme", "Kurul"]
+  },
+  {
+    "id": "Q15",
+    "question_type": "Comparison",
+    "expected_provenance": "EXPLICIT + WIKIDATA",
+    "question": "6698 sayılı KVKK, 7499 sayılı 2024 Reform Kanunu ve AB GDPR'ı hem hukuki uyum bağlantıları hem de Wikidata'daki yayım/yürürlük tarihleri ile yetki alanları bakımından karşılaştır.",
+    "gold_standard": "Açık mevzuat bağlantıları: 6698 sayılı KVKK (2016) başlangıçta AB 95/46/EC Direktifi ve Avrupa Konseyi 108 Sayılı Sözleşmesi ile uyumlu hazırlanmıştır; 7499 sayılı 2024 Reform Kanunu ise KVKK m. 6, 9 ve 18'i değiştirerek AB GDPR (özellikle GDPR m. 46 uygun güvenceler / standart sözleşme) ile uyumlaştırmıştır. Wikidata verilerine göre: 6698 KVKK (Q12808674) 2016-04-07 yayım tarihli olup Türkiye (Q43) yetki alanındadır; AB GDPR (Q1172506) ise 2016-05-04 yayım ve 2018-05-25 yürürlük tarihli olup Avrupa Ekonomik Alanı (Q8932) yetki alanına uygulanır. (Explicit + Wikidata).",
+    "required_facts": ["95/46", "108", "7499", "46", "Wikidata", "2016-04-07", "2018-05-25"]
+  }
+]

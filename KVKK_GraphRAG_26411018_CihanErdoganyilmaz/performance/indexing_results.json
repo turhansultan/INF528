@@ -1,0 +1,404 @@
+{
+  "database": "kvkkfinal",
+  "indexes_created": 22,
+  "online_indexes": [
+    {
+      "name": "idx_activity_id",
+      "labelsOrTypes": [
+        "ProcessingActivity"
+      ],
+      "properties": [
+        "id"
+      ],
+      "state": "ONLINE"
+    },
+    {
+      "name": "idx_activity_name",
+      "labelsOrTypes": [
+        "ProcessingActivity"
+      ],
+      "properties": [
+        "name"
+      ],
+      "state": "ONLINE"
+    },
+    {
+      "name": "idx_activity_sector",
+      "labelsOrTypes": [
+        "ProcessingActivity"
+      ],
+      "properties": [
+        "sector"
+      ],
+      "state": "ONLINE"
+    },
+    {
+      "name": "idx_admin_fine_id",
+      "labelsOrTypes": [
+        "AdministrativeFine"
+      ],
+      "properties": [
+        "id"
+      ],
+      "state": "ONLINE"
+    },
+    {
+      "name": "idx_article_id",
+      "labelsOrTypes": [
+        "Article"
+      ],
+      "properties": [
+        "id"
+      ],
+      "state": "ONLINE"
+    },
+    {
+      "name": "idx_article_name",
+      "labelsOrTypes": [
+        "Article"
+      ],
+      "properties": [
+        "name"
+      ],
+      "state": "ONLINE"
+    },
+    {
+      "name": "idx_article_no",
+      "labelsOrTypes": [
+        "Article"
+      ],
+      "properties": [
+        "articleNo"
+      ],
+      "state": "ONLINE"
+    },
+    {
+      "name": "idx_boarddecision_id",
+      "labelsOrTypes": [
+        "BoardDecision"
+      ],
+      "properties": [
+        "id"
+      ],
+      "state": "ONLINE"
+    },
+    {
+      "name": "idx_communique_id",
+      "labelsOrTypes": [
+        "Communique"
+      ],
+      "properties": [
+        "id"
+      ],
+      "state": "ONLINE"
+    },
+    {
+      "name": "idx_constitution_id",
+      "labelsOrTypes": [
+        "Constitution"
+      ],
+      "properties": [
+        "id"
+      ],
+      "state": "ONLINE"
+    },
+    {
+      "name": "idx_crim_pen_id",
+      "labelsOrTypes": [
+        "CriminalPenalty"
+      ],
+      "properties": [
+        "id"
+      ],
+      "state": "ONLINE"
+    },
+    {
+      "name": "idx_external_wikidata_id",
+      "labelsOrTypes": [
+        "ExternalEntity"
+      ],
+      "properties": [
+        "wikidata_id"
+      ],
+      "state": "ONLINE"
+    },
+    {
+      "name": "idx_intl_id",
+      "labelsOrTypes": [
+        "InternationalInstrument"
+      ],
+      "properties": [
+        "id"
+      ],
+      "state": "ONLINE"
+    },
+    {
+      "name": "idx_ontology_class_label",
+      "labelsOrTypes": [
+        "Class"
+      ],
+      "properties": [
+        "label"
+      ],
+      "state": "ONLINE"
+    },
+    {
+      "name": "idx_ontology_prop_label",
+      "labelsOrTypes": [
+        "Property"
+      ],
+      "properties": [
+        "label"
+      ],
+      "state": "ONLINE"
+    },
+    {
+      "name": "idx_pdata_name",
+      "labelsOrTypes": [
+        "PersonalData"
+      ],
+      "properties": [
+        "name"
+      ],
+      "state": "ONLINE"
+    },
+    {
+      "name": "idx_prev_ob_id",
+      "labelsOrTypes": [
+        "PreventiveObligation"
+      ],
+      "properties": [
+        "id"
+      ],
+      "state": "ONLINE"
+    },
+    {
+      "name": "idx_regulation_id",
+      "labelsOrTypes": [
+        "Regulation"
+      ],
+      "properties": [
+        "id"
+      ],
+      "state": "ONLINE"
+    },
+    {
+      "name": "idx_rem_ob_id",
+      "labelsOrTypes": [
+        "RemedialObligation"
+      ],
+      "properties": [
+        "id"
+      ],
+      "state": "ONLINE"
+    },
+    {
+      "name": "idx_sdata_name",
+      "labelsOrTypes": [
+        "SpecialCategoryData"
+      ],
+      "properties": [
+        "name"
+      ],
+      "state": "ONLINE"
+    },
+    {
+      "name": "idx_statute_id",
+      "labelsOrTypes": [
+        "Statute"
+      ],
+      "properties": [
+        "id"
+      ],
+      "state": "ONLINE"
+    },
+    {
+      "name": "idx_statute_lawno",
+      "labelsOrTypes": [
+        "Statute"
+      ],
+      "properties": [
+        "lawNo"
+      ],
+      "state": "ONLINE"
+    }
+  ],
+  "summary": {
+    "total_db_hits_before": 624,
+    "total_db_hits_after": 308,
+    "overall_db_hits_reduction_pct": 50.64,
+    "sum_median_ms_before": 14.511,
+    "sum_median_ms_after": 12.001,
+    "overall_median_latency_reduction_pct": 17.3
+  },
+  "queries": [
+    {
+      "id": "IQ1",
+      "name": "Article ID Point Lookup",
+      "indexed_target": ":Article(id)",
+      "cypher": "MATCH (a:Article {id: 'art_kvkk_9'}) RETURN a.name AS name, a.summary AS summary",
+      "rows_returned": 1,
+      "before_operators": [
+        "NodeByLabelScan"
+      ],
+      "after_operators": [
+        "NodeIndexSeek"
+      ],
+      "before_db_hits": 75,
+      "after_db_hits": 4,
+      "db_hits_reduction_pct": 94.67,
+      "before_median_ms": 1.215,
+      "after_median_ms": 1.505,
+      "before_mean_ms": 1.605,
+      "after_mean_ms": 1.875,
+      "latency_reduction_pct": -23.87
+    },
+    {
+      "id": "IQ2",
+      "name": "Article Name Lookup + Obligation Join",
+      "indexed_target": ":Article(name)",
+      "cypher": "MATCH (a:Article {name: 'KVKK Madde 12'})-[:DEFINES_OBLIGATION]->(ob) RETURN a.name AS article, ob.name AS obligation",
+      "rows_returned": 1,
+      "before_operators": [
+        "DirectedRelationshipTypeScan"
+      ],
+      "after_operators": [
+        "NodeIndexSeek"
+      ],
+      "before_db_hits": 29,
+      "after_db_hits": 5,
+      "db_hits_reduction_pct": 82.76,
+      "before_median_ms": 1.551,
+      "after_median_ms": 1.436,
+      "before_mean_ms": 1.981,
+      "after_mean_ms": 1.74,
+      "latency_reduction_pct": 7.41
+    },
+    {
+      "id": "IQ3",
+      "name": "Article Range Query (articleNo 10..18)",
+      "indexed_target": ":Article(articleNo)",
+      "cypher": "MATCH (a:Article) WHERE a.articleNo >= 10 AND a.articleNo <= 18 RETURN a.name AS name, a.articleNo AS no ORDER BY no",
+      "rows_returned": 10,
+      "before_operators": [
+        "NodeByLabelScan"
+      ],
+      "after_operators": [
+        "NodeIndexSeekByRange"
+      ],
+      "before_db_hits": 93,
+      "after_db_hits": 21,
+      "db_hits_reduction_pct": 77.42,
+      "before_median_ms": 2.104,
+      "after_median_ms": 1.52,
+      "before_mean_ms": 2.619,
+      "after_mean_ms": 2.034,
+      "latency_reduction_pct": 27.76
+    },
+    {
+      "id": "IQ4",
+      "name": "ProcessingActivity Audit by ID (Inferred)",
+      "indexed_target": ":ProcessingActivity(id)",
+      "cypher": "MATCH (act:ProcessingActivity {id: 'act_genetik_lab'})-[r:EXPOSED_TO_SANCTION]->(s) RETURN act.name AS act, s.name AS sanction, r.inferred AS inferred",
+      "rows_returned": 4,
+      "before_operators": [
+        "NodeByLabelScan"
+      ],
+      "after_operators": [
+        "NodeIndexSeek"
+      ],
+      "before_db_hits": 34,
+      "after_db_hits": 19,
+      "db_hits_reduction_pct": 44.12,
+      "before_median_ms": 1.893,
+      "after_median_ms": 1.493,
+      "before_mean_ms": 2.284,
+      "after_mean_ms": 1.871,
+      "latency_reduction_pct": 21.13
+    },
+    {
+      "id": "IQ5",
+      "name": "ProcessingActivity Filter by Sector",
+      "indexed_target": ":ProcessingActivity(sector)",
+      "cypher": "MATCH (act:ProcessingActivity {sector: 'İnsan Kaynakları'})-[:PROCESSES]->(d) RETURN act.name AS act, d.name AS data",
+      "rows_returned": 5,
+      "before_operators": [
+        "NodeByLabelScan"
+      ],
+      "after_operators": [
+        "NodeIndexSeek"
+      ],
+      "before_db_hits": 35,
+      "after_db_hits": 22,
+      "db_hits_reduction_pct": 37.14,
+      "before_median_ms": 1.683,
+      "after_median_ms": 1.468,
+      "before_mean_ms": 2.16,
+      "after_mean_ms": 1.855,
+      "latency_reduction_pct": 12.77
+    },
+    {
+      "id": "IQ6",
+      "name": "RDFS Ontology subClassOf* Lookup",
+      "indexed_target": ":Class(label)",
+      "cypher": "MATCH (d)-[:INSTANCE_OF]->(c:Class)-[:subClassOf*0..]->(p:Class {label: 'PersonalData'}) RETURN d.name AS data, c.label AS cls",
+      "rows_returned": 8,
+      "before_operators": [
+        "NodeByLabelScan"
+      ],
+      "after_operators": [
+        "NodeIndexSeek"
+      ],
+      "before_db_hits": 118,
+      "after_db_hits": 39,
+      "db_hits_reduction_pct": 66.95,
+      "before_median_ms": 2.221,
+      "after_median_ms": 1.433,
+      "before_mean_ms": 2.715,
+      "after_mean_ms": 1.913,
+      "latency_reduction_pct": 35.48
+    },
+    {
+      "id": "IQ7",
+      "name": "5-Hop Constitutional Grounding Path",
+      "indexed_target": ":ProcessingActivity(id)",
+      "cypher": "MATCH p = (act:ProcessingActivity {id: 'act_genetik_lab'})-[:MUST_COMPLY_WITH]->(ob)<-[:DEFINES_OBLIGATION]-(a1:Article)-[:REFERS_TO]->(a2:Article)-[:PART_OF]->(st:Statute)-[:GROUNDED_IN]->(con:Constitution) RETURN length(p) AS hops, [n IN nodes(p) | n.name] AS path LIMIT 10",
+      "rows_returned": 5,
+      "before_operators": [
+        "NodeByLabelScan"
+      ],
+      "after_operators": [
+        "NodeIndexSeek"
+      ],
+      "before_db_hits": 181,
+      "after_db_hits": 166,
+      "db_hits_reduction_pct": 8.29,
+      "before_median_ms": 2.178,
+      "after_median_ms": 2.017,
+      "before_mean_ms": 2.772,
+      "after_mean_ms": 2.512,
+      "latency_reduction_pct": 7.39
+    },
+    {
+      "id": "IQ8",
+      "name": "Wikidata External Entity Lookup by QID",
+      "indexed_target": ":ExternalEntity(wikidata_id)",
+      "cypher": "MATCH (n)-[r:WD_APPLIES_TO_JURISDICTION {source: 'wikidata'}]->(e:ExternalEntity {wikidata_id: 'Q43'}) RETURN n.name AS entity, e.name AS jurisdiction",
+      "rows_returned": 6,
+      "before_operators": [
+        "NodeByLabelScan"
+      ],
+      "after_operators": [
+        "NodeIndexSeek"
+      ],
+      "before_db_hits": 59,
+      "after_db_hits": 32,
+      "db_hits_reduction_pct": 45.76,
+      "before_median_ms": 1.666,
+      "after_median_ms": 1.129,
+      "before_mean_ms": 2.216,
+      "after_mean_ms": 1.489,
+      "latency_reduction_pct": 32.23
+    }
+  ]
+}

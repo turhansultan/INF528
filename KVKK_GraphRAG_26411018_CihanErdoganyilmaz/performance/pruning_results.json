@@ -1,0 +1,339 @@
+{
+  "model": "gemini-4-hydrogen",
+  "database": "kvkkfinal",
+  "total_questions": 15,
+  "summary": {
+    "full_avg_t2c_prompt_tokens": 5132.3,
+    "pruned_avg_t2c_prompt_tokens": 2839.9,
+    "full_sum_t2c_prompt_tokens": 76984,
+    "pruned_sum_t2c_prompt_tokens": 42599,
+    "t2c_prompt_token_reduction_pct": 44.67,
+    "full_avg_total_prompt_tokens": 12566.9,
+    "pruned_avg_total_prompt_tokens": 9816.1,
+    "total_prompt_token_reduction_pct": 21.89,
+    "full_mean_cypher_ms": 11155.9,
+    "pruned_mean_cypher_ms": 10977.8,
+    "cypher_latency_reduction_pct": 1.6,
+    "full_mean_total_ms": 28968.7,
+    "pruned_mean_total_ms": 27646.4,
+    "total_latency_reduction_pct": 4.56,
+    "full_accuracy_pct": 93.33,
+    "pruned_accuracy_pct": 93.33
+  },
+  "per_question": [
+    {
+      "id": "Q01",
+      "question_type": "Entity information",
+      "selected_modules": [
+        "normative_hierarchy",
+        "actors_governance",
+        "compliance_activities",
+        "rdfs_ontology"
+      ],
+      "modules_count": 4,
+      "full_t2c_prompt_tokens": 5127,
+      "pruned_t2c_prompt_tokens": 3155,
+      "t2c_token_savings_pct": 38.46,
+      "full_cypher_ms": 14309,
+      "pruned_cypher_ms": 13925,
+      "full_total_ms": 24468,
+      "pruned_total_ms": 23009,
+      "full_verdict": "CORRECT",
+      "pruned_verdict": "CORRECT",
+      "pruned_retried": false
+    },
+    {
+      "id": "Q02",
+      "question_type": "Entity information",
+      "selected_modules": [
+        "normative_hierarchy",
+        "compliance_activities",
+        "sanctions_penalties",
+        "rights_remedies"
+      ],
+      "modules_count": 4,
+      "full_t2c_prompt_tokens": 5124,
+      "pruned_t2c_prompt_tokens": 3088,
+      "t2c_token_savings_pct": 39.73,
+      "full_cypher_ms": 5986,
+      "pruned_cypher_ms": 8625,
+      "full_total_ms": 17546,
+      "pruned_total_ms": 17577,
+      "full_verdict": "CORRECT",
+      "pruned_verdict": "CORRECT",
+      "pruned_retried": false
+    },
+    {
+      "id": "Q03",
+      "question_type": "Entity information",
+      "selected_modules": [
+        "normative_hierarchy",
+        "international_law",
+        "actors_governance",
+        "wikidata_external",
+        "rdfs_ontology"
+      ],
+      "modules_count": 5,
+      "full_t2c_prompt_tokens": 5135,
+      "pruned_t2c_prompt_tokens": 3200,
+      "t2c_token_savings_pct": 37.68,
+      "full_cypher_ms": 12643,
+      "pruned_cypher_ms": 6680,
+      "full_total_ms": 26580,
+      "pruned_total_ms": 19379,
+      "full_verdict": "CORRECT",
+      "pruned_verdict": "CORRECT",
+      "pruned_retried": false
+    },
+    {
+      "id": "Q04",
+      "question_type": "Relationship",
+      "selected_modules": [
+        "actors_governance",
+        "compliance_activities",
+        "sanctions_penalties",
+        "rdfs_ontology"
+      ],
+      "modules_count": 4,
+      "full_t2c_prompt_tokens": 5135,
+      "pruned_t2c_prompt_tokens": 2925,
+      "t2c_token_savings_pct": 43.04,
+      "full_cypher_ms": 9264,
+      "pruned_cypher_ms": 8596,
+      "full_total_ms": 25406,
+      "pruned_total_ms": 29599,
+      "full_verdict": "CORRECT",
+      "pruned_verdict": "CORRECT",
+      "pruned_retried": false
+    },
+    {
+      "id": "Q05",
+      "question_type": "Relationship",
+      "selected_modules": [
+        "board_decisions",
+        "actors_governance",
+        "compliance_activities",
+        "rights_remedies",
+        "rdfs_ontology"
+      ],
+      "modules_count": 5,
+      "full_t2c_prompt_tokens": 5129,
+      "pruned_t2c_prompt_tokens": 2944,
+      "t2c_token_savings_pct": 42.6,
+      "full_cypher_ms": 6007,
+      "pruned_cypher_ms": 10650,
+      "full_total_ms": 30965,
+      "pruned_total_ms": 33542,
+      "full_verdict": "CORRECT",
+      "pruned_verdict": "CORRECT",
+      "pruned_retried": false
+    },
+    {
+      "id": "Q06",
+      "question_type": "Relationship",
+      "selected_modules": [
+        "normative_hierarchy",
+        "international_law",
+        "actors_governance",
+        "wikidata_external"
+      ],
+      "modules_count": 4,
+      "full_t2c_prompt_tokens": 5121,
+      "pruned_t2c_prompt_tokens": 2723,
+      "t2c_token_savings_pct": 46.83,
+      "full_cypher_ms": 7386,
+      "pruned_cypher_ms": 6177,
+      "full_total_ms": 21783,
+      "pruned_total_ms": 19995,
+      "full_verdict": "CORRECT",
+      "pruned_verdict": "CORRECT",
+      "pruned_retried": false
+    },
+    {
+      "id": "Q07",
+      "question_type": "Path-finding",
+      "selected_modules": [
+        "normative_hierarchy",
+        "compliance_activities",
+        "rights_remedies",
+        "rdfs_ontology"
+      ],
+      "modules_count": 4,
+      "full_t2c_prompt_tokens": 5144,
+      "pruned_t2c_prompt_tokens": 2995,
+      "t2c_token_savings_pct": 41.78,
+      "full_cypher_ms": 9838,
+      "pruned_cypher_ms": 10398,
+      "full_total_ms": 34643,
+      "pruned_total_ms": 36574,
+      "full_verdict": "CORRECT",
+      "pruned_verdict": "CORRECT",
+      "pruned_retried": false
+    },
+    {
+      "id": "Q08",
+      "question_type": "Path-finding",
+      "selected_modules": [
+        "normative_hierarchy",
+        "board_decisions",
+        "actors_governance",
+        "rdfs_ontology"
+      ],
+      "modules_count": 4,
+      "full_t2c_prompt_tokens": 5132,
+      "pruned_t2c_prompt_tokens": 2755,
+      "t2c_token_savings_pct": 46.32,
+      "full_cypher_ms": 12213,
+      "pruned_cypher_ms": 12568,
+      "full_total_ms": 24414,
+      "pruned_total_ms": 24967,
+      "full_verdict": "CORRECT",
+      "pruned_verdict": "CORRECT",
+      "pruned_retried": false
+    },
+    {
+      "id": "Q09",
+      "question_type": "Path-finding",
+      "selected_modules": [
+        "normative_hierarchy",
+        "actors_governance",
+        "compliance_activities",
+        "sanctions_penalties"
+      ],
+      "modules_count": 4,
+      "full_t2c_prompt_tokens": 5150,
+      "pruned_t2c_prompt_tokens": 3291,
+      "t2c_token_savings_pct": 36.1,
+      "full_cypher_ms": 21772,
+      "pruned_cypher_ms": 22880,
+      "full_total_ms": 41692,
+      "pruned_total_ms": 44886,
+      "full_verdict": "CORRECT",
+      "pruned_verdict": "CORRECT",
+      "pruned_retried": false
+    },
+    {
+      "id": "Q10",
+      "question_type": "Listing",
+      "selected_modules": [
+        "normative_hierarchy",
+        "board_decisions",
+        "actors_governance",
+        "rdfs_ontology"
+      ],
+      "modules_count": 4,
+      "full_t2c_prompt_tokens": 5144,
+      "pruned_t2c_prompt_tokens": 2767,
+      "t2c_token_savings_pct": 46.21,
+      "full_cypher_ms": 8567,
+      "pruned_cypher_ms": 7650,
+      "full_total_ms": 26982,
+      "pruned_total_ms": 21778,
+      "full_verdict": "CORRECT",
+      "pruned_verdict": "CORRECT",
+      "pruned_retried": false
+    },
+    {
+      "id": "Q11",
+      "question_type": "Listing",
+      "selected_modules": [
+        "normative_hierarchy",
+        "rdfs_ontology"
+      ],
+      "modules_count": 2,
+      "full_t2c_prompt_tokens": 5131,
+      "pruned_t2c_prompt_tokens": 1976,
+      "t2c_token_savings_pct": 61.49,
+      "full_cypher_ms": 6988,
+      "pruned_cypher_ms": 6644,
+      "full_total_ms": 25437,
+      "pruned_total_ms": 19453,
+      "full_verdict": "PARTIAL",
+      "pruned_verdict": "PARTIAL",
+      "pruned_retried": false
+    },
+    {
+      "id": "Q12",
+      "question_type": "Listing",
+      "selected_modules": [
+        "normative_hierarchy",
+        "compliance_activities",
+        "rdfs_ontology"
+      ],
+      "modules_count": 3,
+      "full_t2c_prompt_tokens": 5112,
+      "pruned_t2c_prompt_tokens": 2715,
+      "t2c_token_savings_pct": 46.89,
+      "full_cypher_ms": 8976,
+      "pruned_cypher_ms": 7586,
+      "full_total_ms": 25950,
+      "pruned_total_ms": 22656,
+      "full_verdict": "CORRECT",
+      "pruned_verdict": "CORRECT",
+      "pruned_retried": false
+    },
+    {
+      "id": "Q13",
+      "question_type": "Comparison",
+      "selected_modules": [
+        "international_law",
+        "compliance_activities",
+        "sanctions_penalties",
+        "rdfs_ontology"
+      ],
+      "modules_count": 4,
+      "full_t2c_prompt_tokens": 5132,
+      "pruned_t2c_prompt_tokens": 2771,
+      "t2c_token_savings_pct": 46.01,
+      "full_cypher_ms": 12436,
+      "pruned_cypher_ms": 14687,
+      "full_total_ms": 37609,
+      "pruned_total_ms": 35339,
+      "full_verdict": "CORRECT",
+      "pruned_verdict": "CORRECT",
+      "pruned_retried": false
+    },
+    {
+      "id": "Q14",
+      "question_type": "Comparison",
+      "selected_modules": [
+        "international_law",
+        "actors_governance",
+        "sanctions_penalties",
+        "rights_remedies"
+      ],
+      "modules_count": 4,
+      "full_t2c_prompt_tokens": 5141,
+      "pruned_t2c_prompt_tokens": 2232,
+      "t2c_token_savings_pct": 56.58,
+      "full_cypher_ms": 10776,
+      "pruned_cypher_ms": 13385,
+      "full_total_ms": 27269,
+      "pruned_total_ms": 28827,
+      "full_verdict": "CORRECT",
+      "pruned_verdict": "CORRECT",
+      "pruned_retried": false
+    },
+    {
+      "id": "Q15",
+      "question_type": "Comparison",
+      "selected_modules": [
+        "normative_hierarchy",
+        "international_law",
+        "compliance_activities",
+        "wikidata_external"
+      ],
+      "modules_count": 4,
+      "full_t2c_prompt_tokens": 5127,
+      "pruned_t2c_prompt_tokens": 3062,
+      "t2c_token_savings_pct": 40.28,
+      "full_cypher_ms": 20178,
+      "pruned_cypher_ms": 14216,
+      "full_total_ms": 43786,
+      "pruned_total_ms": 37115,
+      "full_verdict": "CORRECT",
+      "pruned_verdict": "CORRECT",
+      "pruned_retried": false
+    }
+  ]
+}
