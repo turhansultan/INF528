@@ -1,0 +1,1953 @@
+{
+  "endpoint": "https://query.wikidata.org/sparql",
+  "query_sha256": "67962372f5284989a46d14cfdef141b3efa55d98e51e8080019a9a78c7f541ed",
+  "processed_utc": "2026-12-21T19:51:08.439924+00:00",
+  "skipped": [
+    {
+      "row": 20,
+      "name": "Mercury",
+      "qid": "Q308",
+      "pid": "P61",
+      "value": "http://www.wikidata.org/.well-known/genid/aadace8dfaae1fae910e742d04526fc5",
+      "kind": "uri",
+      "reason": "Empty or unnamed value"
+    }
+  ],
+  "raw": {
+    "head": {
+      "vars": [
+        "item",
+        "prop",
+        "value",
+        "title"
+      ]
+    },
+    "results": {
+      "bindings": [
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q111"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P138"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q112"
+          },
+          "title": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Mars"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q111"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P18"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Mars%20-%20August%2030%202021%20-%20Flickr%20-%20Kevin%20M.%20Gill.png"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q111"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P373"
+          },
+          "value": {
+            "type": "literal",
+            "value": "Mars (planet)"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q111"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P646"
+          },
+          "value": {
+            "type": "literal",
+            "value": "/m/09cws"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q193"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P138"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q134388"
+          },
+          "title": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Saturn"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q193"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P138"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q218652"
+          },
+          "title": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Wu Xing"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q193"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P18"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://commons.wikimedia.org/wiki/Special:FilePath/8423%2020181%201saturn2016.jpg"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q193"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P373"
+          },
+          "value": {
+            "type": "literal",
+            "value": "Saturn (planet)"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q193"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P646"
+          },
+          "value": {
+            "type": "literal",
+            "value": "/m/0c3s8"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q2"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P138"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q11081619"
+          },
+          "title": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "land"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q2"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P138"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q838611"
+          },
+          "title": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "ball"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q2"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P138"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q36133"
+          },
+          "title": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "soil"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q2"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P18"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Meteosat-12-fci-march-equinox-2025-noon.jpg"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q2"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P373"
+          },
+          "value": {
+            "type": "literal",
+            "value": "Earth"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q2"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P528"
+          },
+          "value": {
+            "type": "literal",
+            "value": "806.4616.0110"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q2"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P646"
+          },
+          "value": {
+            "type": "literal",
+            "value": "/m/02j71"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q308"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P138"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1150"
+          },
+          "title": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Mercury"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q308"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P138"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q41484"
+          },
+          "title": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Hermes"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q308"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P18"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Mercury%20in%20color%20-%20Prockter07%20centered.jpg"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q308"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P61"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/.well-known/genid/aadace8dfaae1fae910e742d04526fc5"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q308"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P373"
+          },
+          "value": {
+            "type": "literal",
+            "value": "Mercury (planet)"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q308"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P646"
+          },
+          "value": {
+            "type": "literal",
+            "value": "/m/09cy8"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q313"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P138"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q47652"
+          },
+          "title": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Venus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q313"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P18"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://commons.wikimedia.org/wiki/Special:FilePath/PIA23791-Venus-RealAndEnhancedContrastViews-20200608%20%28cropped%29.jpg"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q313"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P373"
+          },
+          "value": {
+            "type": "literal",
+            "value": "Venus (planet)"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q313"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P646"
+          },
+          "value": {
+            "type": "literal",
+            "value": "/m/09bcm"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q3143"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P138"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q165170"
+          },
+          "title": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Europa"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q3143"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P18"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Europa-moon.jpg"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q3143"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P61"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q76684"
+          },
+          "title": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Simon Marius"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q3143"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P61"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q307"
+          },
+          "title": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Galileo Galilei"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q3143"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P373"
+          },
+          "value": {
+            "type": "literal",
+            "value": "Europa (moon)"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q3143"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P646"
+          },
+          "value": {
+            "type": "literal",
+            "value": "/m/0bv05"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q319"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P138"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4649"
+          },
+          "title": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Jupiter"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q319"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P18"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Jupiter%20OPAL%202024.png"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q319"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P373"
+          },
+          "value": {
+            "type": "literal",
+            "value": "Jupiter (planet)"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q319"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P646"
+          },
+          "value": {
+            "type": "literal",
+            "value": "/m/09q84"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q324"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P138"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q104002"
+          },
+          "title": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Urania"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q324"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P138"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q79999"
+          },
+          "title": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Uranus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q324"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P18"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Uranus%20Voyager2%20color%20calibrated.png"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q324"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P61"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q14277"
+          },
+          "title": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "William Herschel"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q324"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P373"
+          },
+          "value": {
+            "type": "literal",
+            "value": "Uranus (planet)"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q324"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P646"
+          },
+          "value": {
+            "type": "literal",
+            "value": "/m/0c3ss"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q332"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P138"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q3954"
+          },
+          "title": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Neptune"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q332"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P18"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Neptune%20Voyager2%20color%20calibrated.png"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q332"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P61"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q104154"
+          },
+          "title": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Urbain Le Verrier"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q332"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P61"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q155013"
+          },
+          "title": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Heinrich Louis d'Arrest"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q332"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P61"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q76431"
+          },
+          "title": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Johann Gottfried Galle"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q332"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P61"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q20015"
+          },
+          "title": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "John Couch Adams"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q332"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P373"
+          },
+          "value": {
+            "type": "literal",
+            "value": "Neptune (planet)"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q332"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P646"
+          },
+          "value": {
+            "type": "literal",
+            "value": "/m/0c31h"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q339"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P138"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q152262"
+          },
+          "title": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Pluto"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q339"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P18"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Pluto%20in%20True%20Color%20-%20High-Res.jpg"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q339"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P61"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q190232"
+          },
+          "title": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Clyde Tombaugh"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q339"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P373"
+          },
+          "value": {
+            "type": "literal",
+            "value": "134340 Pluto"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q339"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P646"
+          },
+          "value": {
+            "type": "literal",
+            "value": "/m/0c3qy"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q525"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P18"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://commons.wikimedia.org/wiki/Special:FilePath/The%20Sun%20in%20white%20light.jpg"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q525"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P373"
+          },
+          "value": {
+            "type": "literal",
+            "value": "Sun"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q525"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P646"
+          },
+          "value": {
+            "type": "literal",
+            "value": "/m/06m_p"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q596"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P138"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q32102"
+          },
+          "title": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Ceres"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q596"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P18"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Ceres%20-%20RC3%20-%20Haulani%20Crater%20%2822381131691%29%20%28cropped%29.jpg"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q596"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P61"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q14280"
+          },
+          "title": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Giuseppe Piazzi"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q596"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P373"
+          },
+          "value": {
+            "type": "literal",
+            "value": "Ceres (dwarf planet)"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q596"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P646"
+          },
+          "value": {
+            "type": "literal",
+            "value": "/m/0dv9zp"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q601"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P138"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1514359"
+          },
+          "title": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Haumea"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q601"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P18"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Haumea%20Hubble.png"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q601"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P61"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q53951917"
+          },
+          "title": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Pablo Santos-Sanz"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q601"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P373"
+          },
+          "value": {
+            "type": "literal",
+            "value": "136108 Haumea"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q601"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P646"
+          },
+          "value": {
+            "type": "literal",
+            "value": "/m/074hkr"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q604"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P138"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q233674"
+          },
+          "title": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Makemake"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q604"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P18"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Makemake%20with%20moon.png"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q604"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P61"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q298913"
+          },
+          "title": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Michael E. Brown"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q604"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P61"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q453758"
+          },
+          "title": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "David L. Rabinowitz"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q604"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P61"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q499195"
+          },
+          "title": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Chadwick Trujillo"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q604"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P373"
+          },
+          "value": {
+            "type": "literal",
+            "value": "136472 Makemake"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q604"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P646"
+          },
+          "value": {
+            "type": "literal",
+            "value": "/m/074z2n"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q611"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P138"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q140001"
+          },
+          "title": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Eris"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q611"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P18"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://commons.wikimedia.org/wiki/Special:FilePath/Eris%20and%20dysnomia.jpg"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q611"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P61"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q298913"
+          },
+          "title": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Michael E. Brown"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q611"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P61"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q453758"
+          },
+          "title": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "David L. Rabinowitz"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q611"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P61"
+          },
+          "value": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q499195"
+          },
+          "title": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Chadwick Trujillo"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q611"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P373"
+          },
+          "value": {
+            "type": "literal",
+            "value": "136199 Eris"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q611"
+          },
+          "prop": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/prop/direct/P646"
+          },
+          "value": {
+            "type": "literal",
+            "value": "/m/0gb731"
+          }
+        }
+      ]
+    }
+  },
+  "nodes": [
+    {
+      "name": "Ceres",
+      "label": "SolarDwarfPlanet",
+      "qid": "Q596",
+      "attrs": {
+        "wikidata_id": "Q596",
+        "wd_url": "https://www.wikidata.org/wiki/Q596",
+        "wd_source": "wikidata",
+        "wd_property_ids": [
+          "P138",
+          "P18",
+          "P373",
+          "P61",
+          "P646"
+        ],
+        "wd_images": [
+          "http://commons.wikimedia.org/wiki/Special:FilePath/Ceres%20-%20RC3%20-%20Haulani%20Crater%20%2822381131691%29%20%28cropped%29.jpg"
+        ],
+        "wd_commons_categories": [
+          "Ceres (dwarf planet)"
+        ],
+        "wd_freebase_ids": [
+          "/m/0dv9zp"
+        ]
+      }
+    },
+    {
+      "name": "Earth",
+      "label": "SolarPlanet",
+      "qid": "Q2",
+      "attrs": {
+        "wikidata_id": "Q2",
+        "wd_url": "https://www.wikidata.org/wiki/Q2",
+        "wd_source": "wikidata",
+        "wd_property_ids": [
+          "P138",
+          "P18",
+          "P373",
+          "P528",
+          "P646"
+        ],
+        "wd_images": [
+          "http://commons.wikimedia.org/wiki/Special:FilePath/Meteosat-12-fci-march-equinox-2025-noon.jpg"
+        ],
+        "wd_commons_categories": [
+          "Earth"
+        ],
+        "wd_catalog_codes": [
+          "806.4616.0110"
+        ],
+        "wd_freebase_ids": [
+          "/m/02j71"
+        ]
+      }
+    },
+    {
+      "name": "Eris",
+      "label": "SolarDwarfPlanet",
+      "qid": "Q611",
+      "attrs": {
+        "wikidata_id": "Q611",
+        "wd_url": "https://www.wikidata.org/wiki/Q611",
+        "wd_source": "wikidata",
+        "wd_property_ids": [
+          "P138",
+          "P18",
+          "P373",
+          "P61",
+          "P646"
+        ],
+        "wd_images": [
+          "http://commons.wikimedia.org/wiki/Special:FilePath/Eris%20and%20dysnomia.jpg"
+        ],
+        "wd_commons_categories": [
+          "136199 Eris"
+        ],
+        "wd_freebase_ids": [
+          "/m/0gb731"
+        ]
+      }
+    },
+    {
+      "name": "Europa",
+      "label": "SolarMoon",
+      "qid": "Q3143",
+      "attrs": {
+        "wikidata_id": "Q3143",
+        "wd_url": "https://www.wikidata.org/wiki/Q3143",
+        "wd_source": "wikidata",
+        "wd_property_ids": [
+          "P138",
+          "P18",
+          "P373",
+          "P61",
+          "P646"
+        ],
+        "wd_images": [
+          "http://commons.wikimedia.org/wiki/Special:FilePath/Europa-moon.jpg"
+        ],
+        "wd_commons_categories": [
+          "Europa (moon)"
+        ],
+        "wd_freebase_ids": [
+          "/m/0bv05"
+        ]
+      }
+    },
+    {
+      "name": "Haumea",
+      "label": "SolarDwarfPlanet",
+      "qid": "Q601",
+      "attrs": {
+        "wikidata_id": "Q601",
+        "wd_url": "https://www.wikidata.org/wiki/Q601",
+        "wd_source": "wikidata",
+        "wd_property_ids": [
+          "P138",
+          "P18",
+          "P373",
+          "P61",
+          "P646"
+        ],
+        "wd_images": [
+          "http://commons.wikimedia.org/wiki/Special:FilePath/Haumea%20Hubble.png"
+        ],
+        "wd_commons_categories": [
+          "136108 Haumea"
+        ],
+        "wd_freebase_ids": [
+          "/m/074hkr"
+        ]
+      }
+    },
+    {
+      "name": "Jupiter",
+      "label": "SolarPlanet",
+      "qid": "Q319",
+      "attrs": {
+        "wikidata_id": "Q319",
+        "wd_url": "https://www.wikidata.org/wiki/Q319",
+        "wd_source": "wikidata",
+        "wd_property_ids": [
+          "P138",
+          "P18",
+          "P373",
+          "P646"
+        ],
+        "wd_images": [
+          "http://commons.wikimedia.org/wiki/Special:FilePath/Jupiter%20OPAL%202024.png"
+        ],
+        "wd_commons_categories": [
+          "Jupiter (planet)"
+        ],
+        "wd_freebase_ids": [
+          "/m/09q84"
+        ]
+      }
+    },
+    {
+      "name": "Makemake",
+      "label": "SolarDwarfPlanet",
+      "qid": "Q604",
+      "attrs": {
+        "wikidata_id": "Q604",
+        "wd_url": "https://www.wikidata.org/wiki/Q604",
+        "wd_source": "wikidata",
+        "wd_property_ids": [
+          "P138",
+          "P18",
+          "P373",
+          "P61",
+          "P646"
+        ],
+        "wd_images": [
+          "http://commons.wikimedia.org/wiki/Special:FilePath/Makemake%20with%20moon.png"
+        ],
+        "wd_commons_categories": [
+          "136472 Makemake"
+        ],
+        "wd_freebase_ids": [
+          "/m/074z2n"
+        ]
+      }
+    },
+    {
+      "name": "Mars",
+      "label": "SolarPlanet",
+      "qid": "Q111",
+      "attrs": {
+        "wikidata_id": "Q111",
+        "wd_url": "https://www.wikidata.org/wiki/Q111",
+        "wd_source": "wikidata",
+        "wd_property_ids": [
+          "P138",
+          "P18",
+          "P373",
+          "P646"
+        ],
+        "wd_images": [
+          "http://commons.wikimedia.org/wiki/Special:FilePath/Mars%20-%20August%2030%202021%20-%20Flickr%20-%20Kevin%20M.%20Gill.png"
+        ],
+        "wd_commons_categories": [
+          "Mars (planet)"
+        ],
+        "wd_freebase_ids": [
+          "/m/09cws"
+        ]
+      }
+    },
+    {
+      "name": "Mercury",
+      "label": "SolarPlanet",
+      "qid": "Q308",
+      "attrs": {
+        "wikidata_id": "Q308",
+        "wd_url": "https://www.wikidata.org/wiki/Q308",
+        "wd_source": "wikidata",
+        "wd_property_ids": [
+          "P138",
+          "P18",
+          "P373",
+          "P646"
+        ],
+        "wd_images": [
+          "http://commons.wikimedia.org/wiki/Special:FilePath/Mercury%20in%20color%20-%20Prockter07%20centered.jpg"
+        ],
+        "wd_commons_categories": [
+          "Mercury (planet)"
+        ],
+        "wd_freebase_ids": [
+          "/m/09cy8"
+        ]
+      }
+    },
+    {
+      "name": "Neptune",
+      "label": "SolarPlanet",
+      "qid": "Q332",
+      "attrs": {
+        "wikidata_id": "Q332",
+        "wd_url": "https://www.wikidata.org/wiki/Q332",
+        "wd_source": "wikidata",
+        "wd_property_ids": [
+          "P138",
+          "P18",
+          "P373",
+          "P61",
+          "P646"
+        ],
+        "wd_images": [
+          "http://commons.wikimedia.org/wiki/Special:FilePath/Neptune%20Voyager2%20color%20calibrated.png"
+        ],
+        "wd_commons_categories": [
+          "Neptune (planet)"
+        ],
+        "wd_freebase_ids": [
+          "/m/0c31h"
+        ]
+      }
+    },
+    {
+      "name": "Pluto",
+      "label": "SolarDwarfPlanet",
+      "qid": "Q339",
+      "attrs": {
+        "wikidata_id": "Q339",
+        "wd_url": "https://www.wikidata.org/wiki/Q339",
+        "wd_source": "wikidata",
+        "wd_property_ids": [
+          "P138",
+          "P18",
+          "P373",
+          "P61",
+          "P646"
+        ],
+        "wd_images": [
+          "http://commons.wikimedia.org/wiki/Special:FilePath/Pluto%20in%20True%20Color%20-%20High-Res.jpg"
+        ],
+        "wd_commons_categories": [
+          "134340 Pluto"
+        ],
+        "wd_freebase_ids": [
+          "/m/0c3qy"
+        ]
+      }
+    },
+    {
+      "name": "Saturn",
+      "label": "SolarPlanet",
+      "qid": "Q193",
+      "attrs": {
+        "wikidata_id": "Q193",
+        "wd_url": "https://www.wikidata.org/wiki/Q193",
+        "wd_source": "wikidata",
+        "wd_property_ids": [
+          "P138",
+          "P18",
+          "P373",
+          "P646"
+        ],
+        "wd_images": [
+          "http://commons.wikimedia.org/wiki/Special:FilePath/8423%2020181%201saturn2016.jpg"
+        ],
+        "wd_commons_categories": [
+          "Saturn (planet)"
+        ],
+        "wd_freebase_ids": [
+          "/m/0c3s8"
+        ]
+      }
+    },
+    {
+      "name": "Sun",
+      "label": "SolarStar",
+      "qid": "Q525",
+      "attrs": {
+        "wikidata_id": "Q525",
+        "wd_url": "https://www.wikidata.org/wiki/Q525",
+        "wd_source": "wikidata",
+        "wd_property_ids": [
+          "P18",
+          "P373",
+          "P646"
+        ],
+        "wd_images": [
+          "http://commons.wikimedia.org/wiki/Special:FilePath/The%20Sun%20in%20white%20light.jpg"
+        ],
+        "wd_commons_categories": [
+          "Sun"
+        ],
+        "wd_freebase_ids": [
+          "/m/06m_p"
+        ]
+      }
+    },
+    {
+      "name": "Uranus",
+      "label": "SolarPlanet",
+      "qid": "Q324",
+      "attrs": {
+        "wikidata_id": "Q324",
+        "wd_url": "https://www.wikidata.org/wiki/Q324",
+        "wd_source": "wikidata",
+        "wd_property_ids": [
+          "P138",
+          "P18",
+          "P373",
+          "P61",
+          "P646"
+        ],
+        "wd_images": [
+          "http://commons.wikimedia.org/wiki/Special:FilePath/Uranus%20Voyager2%20color%20calibrated.png"
+        ],
+        "wd_commons_categories": [
+          "Uranus (planet)"
+        ],
+        "wd_freebase_ids": [
+          "/m/0c3ss"
+        ]
+      }
+    },
+    {
+      "name": "Venus",
+      "label": "SolarPlanet",
+      "qid": "Q313",
+      "attrs": {
+        "wikidata_id": "Q313",
+        "wd_url": "https://www.wikidata.org/wiki/Q313",
+        "wd_source": "wikidata",
+        "wd_property_ids": [
+          "P138",
+          "P18",
+          "P373",
+          "P646"
+        ],
+        "wd_images": [
+          "http://commons.wikimedia.org/wiki/Special:FilePath/PIA23791-Venus-RealAndEnhancedContrastViews-20200608%20%28cropped%29.jpg"
+        ],
+        "wd_commons_categories": [
+          "Venus (planet)"
+        ],
+        "wd_freebase_ids": [
+          "/m/09bcm"
+        ]
+      }
+    }
+  ],
+  "edges": [
+    {
+      "qid": "Q596",
+      "pid": "P138",
+      "target": "Q32102",
+      "title": "Ceres"
+    },
+    {
+      "qid": "Q596",
+      "pid": "P61",
+      "target": "Q14280",
+      "title": "Giuseppe Piazzi"
+    },
+    {
+      "qid": "Q2",
+      "pid": "P138",
+      "target": "Q11081619",
+      "title": "land"
+    },
+    {
+      "qid": "Q2",
+      "pid": "P138",
+      "target": "Q838611",
+      "title": "ball"
+    },
+    {
+      "qid": "Q2",
+      "pid": "P138",
+      "target": "Q36133",
+      "title": "soil"
+    },
+    {
+      "qid": "Q611",
+      "pid": "P138",
+      "target": "Q140001",
+      "title": "Eris"
+    },
+    {
+      "qid": "Q611",
+      "pid": "P61",
+      "target": "Q298913",
+      "title": "Michael E. Brown"
+    },
+    {
+      "qid": "Q611",
+      "pid": "P61",
+      "target": "Q453758",
+      "title": "David L. Rabinowitz"
+    },
+    {
+      "qid": "Q611",
+      "pid": "P61",
+      "target": "Q499195",
+      "title": "Chadwick Trujillo"
+    },
+    {
+      "qid": "Q3143",
+      "pid": "P138",
+      "target": "Q165170",
+      "title": "Europa"
+    },
+    {
+      "qid": "Q3143",
+      "pid": "P61",
+      "target": "Q76684",
+      "title": "Simon Marius"
+    },
+    {
+      "qid": "Q3143",
+      "pid": "P61",
+      "target": "Q307",
+      "title": "Galileo Galilei"
+    },
+    {
+      "qid": "Q601",
+      "pid": "P138",
+      "target": "Q1514359",
+      "title": "Haumea"
+    },
+    {
+      "qid": "Q601",
+      "pid": "P61",
+      "target": "Q53951917",
+      "title": "Pablo Santos-Sanz"
+    },
+    {
+      "qid": "Q319",
+      "pid": "P138",
+      "target": "Q4649",
+      "title": "Jupiter"
+    },
+    {
+      "qid": "Q604",
+      "pid": "P138",
+      "target": "Q233674",
+      "title": "Makemake"
+    },
+    {
+      "qid": "Q604",
+      "pid": "P61",
+      "target": "Q298913",
+      "title": "Michael E. Brown"
+    },
+    {
+      "qid": "Q604",
+      "pid": "P61",
+      "target": "Q453758",
+      "title": "David L. Rabinowitz"
+    },
+    {
+      "qid": "Q604",
+      "pid": "P61",
+      "target": "Q499195",
+      "title": "Chadwick Trujillo"
+    },
+    {
+      "qid": "Q111",
+      "pid": "P138",
+      "target": "Q112",
+      "title": "Mars"
+    },
+    {
+      "qid": "Q308",
+      "pid": "P138",
+      "target": "Q1150",
+      "title": "Mercury"
+    },
+    {
+      "qid": "Q308",
+      "pid": "P138",
+      "target": "Q41484",
+      "title": "Hermes"
+    },
+    {
+      "qid": "Q332",
+      "pid": "P138",
+      "target": "Q3954",
+      "title": "Neptune"
+    },
+    {
+      "qid": "Q332",
+      "pid": "P61",
+      "target": "Q104154",
+      "title": "Urbain Le Verrier"
+    },
+    {
+      "qid": "Q332",
+      "pid": "P61",
+      "target": "Q155013",
+      "title": "Heinrich Louis d'Arrest"
+    },
+    {
+      "qid": "Q332",
+      "pid": "P61",
+      "target": "Q76431",
+      "title": "Johann Gottfried Galle"
+    },
+    {
+      "qid": "Q332",
+      "pid": "P61",
+      "target": "Q20015",
+      "title": "John Couch Adams"
+    },
+    {
+      "qid": "Q339",
+      "pid": "P138",
+      "target": "Q152262",
+      "title": "Pluto"
+    },
+    {
+      "qid": "Q339",
+      "pid": "P61",
+      "target": "Q190232",
+      "title": "Clyde Tombaugh"
+    },
+    {
+      "qid": "Q193",
+      "pid": "P138",
+      "target": "Q134388",
+      "title": "Saturn"
+    },
+    {
+      "qid": "Q193",
+      "pid": "P138",
+      "target": "Q218652",
+      "title": "Wu Xing"
+    },
+    {
+      "qid": "Q324",
+      "pid": "P138",
+      "target": "Q104002",
+      "title": "Urania"
+    },
+    {
+      "qid": "Q324",
+      "pid": "P138",
+      "target": "Q79999",
+      "title": "Uranus"
+    },
+    {
+      "qid": "Q324",
+      "pid": "P61",
+      "target": "Q14277",
+      "title": "William Herschel"
+    },
+    {
+      "qid": "Q313",
+      "pid": "P138",
+      "target": "Q47652",
+      "title": "Venus"
+    }
+  ]
+}

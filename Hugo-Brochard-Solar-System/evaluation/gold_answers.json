@@ -1,0 +1,107 @@
+[
+  {
+    "id": "E1",
+    "type": "Entity information",
+    "question": "What type of planet is Uranus, and what is its position from the Sun?",
+    "gold_answer": "Uranus is an ice giant and the seventh planet from the Sun.",
+    "source": "explicit"
+  },
+  {
+    "id": "E2",
+    "type": "Entity information",
+    "question": "How long does Ceres take to orbit the Sun, in Earth years?",
+    "gold_answer": "Ceres takes about 4.61 Earth years to orbit the Sun.",
+    "source": "explicit"
+  },
+  {
+    "id": "E3",
+    "type": "Entity information",
+    "question": "What is the mean radius of Ganymede in kilometres?",
+    "gold_answer": "Ganymede has a mean radius of 2,631.2 km.",
+    "source": "explicit"
+  },
+  {
+    "id": "REL1",
+    "type": "Relationship",
+    "question": "Does Enceladus orbit the Sun indirectly, and if so, through which body?",
+    "gold_answer": "Yes. Enceladus orbits the Sun indirectly via Saturn.",
+    "source": "inferred"
+  },
+  {
+    "id": "REL2",
+    "type": "Relationship",
+    "question": "Which region does the asteroid Vesta belong to?",
+    "gold_answer": "Vesta belongs to the Main Asteroid Belt.",
+    "source": "explicit"
+  },
+  {
+    "id": "REL3",
+    "type": "Relationship",
+    "question": "Does Titania orbit the Sun indirectly through a member of the Planet class? Name the host.",
+    "gold_answer": "Yes. Titania orbits the Sun indirectly via Uranus, a member of the Planet class.",
+    "source": "inferred"
+  },
+  {
+    "id": "P1",
+    "type": "Path-finding",
+    "question": "Starting at Venus, which planets do you pass in order on the outward route to Uranus? Include both endpoints.",
+    "gold_answer": "Venus → Earth → Mars → Jupiter → Saturn → Uranus (5 NEXT_PLANET hops).",
+    "source": "explicit"
+  },
+  {
+    "id": "P2",
+    "type": "Path-finding",
+    "question": "Follow NEXT_PLANET from Mars to Neptune. Give every planet in the path, including Mars and Neptune.",
+    "gold_answer": "Mars → Jupiter → Saturn → Uranus → Neptune (4 NEXT_PLANET hops).",
+    "source": "explicit"
+  },
+  {
+    "id": "P3",
+    "type": "Path-finding",
+    "question": "From Phobos, follow ORBITS to its host, then NEXT_PLANET twice, then HAS_MOON to Titan. Which five bodies are on this path?",
+    "gold_answer": "Phobos → Mars → Jupiter → Saturn → Titan (4 hops).",
+    "source": "explicit"
+  },
+  {
+    "id": "L1",
+    "type": "Listing",
+    "question": "Which planets in this graph are classified as ice giants?",
+    "gold_answer": "Uranus and Neptune.",
+    "source": "explicit"
+  },
+  {
+    "id": "L2",
+    "type": "Listing",
+    "question": "Which moons of Haumea are represented in this graph?",
+    "gold_answer": "The graph lists Namaka and Hi'iaka as moons of Haumea.",
+    "source": "explicit"
+  },
+  {
+    "id": "L3",
+    "type": "Listing",
+    "question": "Which moons in this graph orbit the Sun indirectly via a terrestrial planet?",
+    "gold_answer": "The Moon, Phobos and Deimos orbit the Sun indirectly via terrestrial planets in this graph.",
+    "source": "inferred"
+  },
+  {
+    "id": "C1",
+    "type": "Comparison",
+    "question": "Which is larger in diameter, Venus or Mercury? Give both diameters in kilometres.",
+    "gold_answer": "Venus is larger. Its diameter is 12,104 km and Mercury's is 4,879 km.",
+    "source": "explicit"
+  },
+  {
+    "id": "C2",
+    "type": "Comparison",
+    "question": "Which has the smaller diameter, Jupiter or Saturn? Include both diameters in km.",
+    "gold_answer": "Saturn is smaller at 116,464 km in diameter. Jupiter measures 139,822 km.",
+    "source": "explicit"
+  },
+  {
+    "id": "C3",
+    "type": "Comparison",
+    "question": "Between Uranus and Neptune, which planet has the greater mean radius? Report both values in km.",
+    "gold_answer": "Uranus has the greater mean radius at 25,362 km. Neptune's is 24,622 km.",
+    "source": "explicit"
+  }
+]

@@ -1,0 +1,16 @@
+name,label,qid,url,description
+Ceres,SolarDwarfPlanet,Q596,https://www.wikidata.org/wiki/Q596,dwarf planet in the asteroid belt
+Earth,SolarPlanet,Q2,https://www.wikidata.org/wiki/Q2,third planet from the Sun in the Solar System
+Eris,SolarDwarfPlanet,Q611,https://www.wikidata.org/wiki/Q611,dwarf planet in the scattered disc
+Europa,SolarMoon,Q3143,https://www.wikidata.org/wiki/Q3143,Galilean moon of Jupiter
+Haumea,SolarDwarfPlanet,Q601,https://www.wikidata.org/wiki/Q601,dwarf planet in the Kuiper belt
+Jupiter,SolarPlanet,Q319,https://www.wikidata.org/wiki/Q319,fifth planet in the Solar System and largest among all; gaseous giant mainly composed of hydrogen and helium
+Makemake,SolarDwarfPlanet,Q604,https://www.wikidata.org/wiki/Q604,dwarf planet in the Kuiper belt
+Mars,SolarPlanet,Q111,https://www.wikidata.org/wiki/Q111,"fourth planet from the Sun, tellurian and orange-red due to iron oxide"
+Mercury,SolarPlanet,Q308,https://www.wikidata.org/wiki/Q308,"first planet from the Sun and smallest among all, tellurian and with extreme temperatures"
+Neptune,SolarPlanet,Q332,https://www.wikidata.org/wiki/Q332,"eighth and farthest planet from the Sun in the Solar System, mainly composed of ice and rock"
+Pluto,SolarDwarfPlanet,Q339,https://www.wikidata.org/wiki/Q339,dwarf planet in the Kuiper belt
+Saturn,SolarPlanet,Q193,https://www.wikidata.org/wiki/Q193,"sixth planet in the Solar System, with a ring system mainly composed of ice particles"
+Sun,SolarStar,Q525,https://www.wikidata.org/wiki/Q525,star at the centre of the Solar System
+Uranus,SolarPlanet,Q324,https://www.wikidata.org/wiki/Q324,"seventh planet in the Solar System, mainly composed of hydrogen and helium"
+Venus,SolarPlanet,Q313,https://www.wikidata.org/wiki/Q313,"second planet from the Sun, tellurian and very similar to Earth"

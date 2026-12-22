@@ -1,0 +1,16 @@
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT DISTINCT ?item ?prop ?value ?title WHERE {
+  VALUES ?item {
+    wd:Q596 wd:Q2 wd:Q611 wd:Q3143 wd:Q601 wd:Q319 wd:Q604 wd:Q111
+    wd:Q308 wd:Q332 wd:Q339 wd:Q193 wd:Q525 wd:Q324 wd:Q313
+  }
+  VALUES ?prop { wdt:P18 wdt:P373 wdt:P528 wdt:P646 wdt:P138 wdt:P61 }
+  ?item ?prop ?value .
+  OPTIONAL {
+    ?value rdfs:label ?title .
+    FILTER(LANG(?title) = "en")
+  }
+}
+ORDER BY ?item ?prop ?value
